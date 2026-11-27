@@ -443,6 +443,44 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "id": "div-mwzjlv53-68",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "span-mwzjsmts-93",
+                          "tag": "span",
+                          "classes": [
+                            "hero-text__content--title"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "span"
+                          },
+                          "text": "Pinckard & Smith Family"
+                        },
+                        {
+                          "id": "br-mwzjsmts-94",
+                          "tag": "br"
+                        },
+                        {
+                          "id": "span-mwzjsmts-95",
+                          "tag": "span",
+                          "classes": [
+                            "hero-text__content--tagline"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "span"
+                          },
+                          "text": "What's happening with our family!"
+                        }
+                      ],
+                      "classes": [
+                        "hero-text-box"
+                      ]
                     }
                   ],
                   "classes": [
@@ -903,7 +941,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/layouts/MainLayout.astro": "5bb63e0d8de8b4d7",
+    "src/layouts/MainLayout.astro": "7f3030b84162d4e9",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/index.astro": "cf640d2be90daa1a+",
     "src/styles/generated/framework.css": "50d00b795d5ba616",
