@@ -789,7 +789,7 @@
             },
             {
               "selector": ".hero-text-box",
-              "css": "font-weight: 600;\nbackground-color: color-mix(in oklch, var(--neutral) 50%, transparent);\nposition: absolute;\ntop: 0;\nleft: 0;\nright: 0;\nbottom: 0;\npadding: var(--space-xxl);\ncolor: var(--white);\ndisplay: flex;\nalign-items: center;\njustify-content: center;\ntext-align: center;\nborder-radius: calc(var(--radius) / 2);\nflex-direction: column;\n& .hero-text__content--title {\n  font-size: clamp(2.4rem, 1.912vw + 1.788rem, 4.4rem);\n  font-family: Drawntastic, no-serif;\n  line-height: 1em;\n}\n& .hero-text__content--tagline {\n  font-size: clamp(1.8rem, 0.574vw + 1.616rem, 2.4rem);\n  font-family: Atkinson-Hyperlegible, no-serif;\n  font-weight: 500;\n  line-height: 1em;\n}"
+              "css": "font-weight: 600;\nbackground-color: color-mix(in oklch, var(--neutral) 50%, transparent);\nposition: absolute;\ntop: 0;\nleft: 0;\nright: 0;\nbottom: 0;\npadding: var(--space-xxl);\ncolor: var(--white);\ndisplay: flex;\nalign-items: center;\njustify-content: center;\ntext-align: center;\nborder-radius: calc(var(--radius) / 2);\nflex-direction: column;\ngap: 5px;\n& .hero-text__content--title {\n  font-size: clamp(2.4rem, 1.912vw + 1.788rem, 4.4rem);\n  font-family: Drawntastic, no-serif;\n  line-height: 1em;\n}\n& .hero-text__content--tagline {\n  font-size: clamp(1.8rem, 0.574vw + 1.616rem, 2.4rem);\n  font-family: Atkinson-Hyperlegible, no-serif;\n  font-weight: 500;\n  line-height: 1em;\n}"
             }
           ]
         }
@@ -874,6 +874,6 @@
     "src/pages/index.astro": "a94e69e70335383a",
     "src/styles/generated/framework.css": "50d00b795d5ba616",
     "src/styles/generated/global.css": "02547e242a72d9f0",
-    "src/styles/generated/templates/tpl-mwzigfx8-1.css": "16a6eb9c92db64e1"
+    "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b02022f0811de08b"
   }
 }
