@@ -437,7 +437,10 @@
                             "alt": "",
                             "data-image-widths": "auto",
                             "sizes": "100vw"
-                          }
+                          },
+                          "classes": [
+                            "hero-media"
+                          ]
                         }
                       ]
                     }
@@ -900,7 +903,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/layouts/MainLayout.astro": "cbccfc18b8151fed",
+    "src/layouts/MainLayout.astro": "5bb63e0d8de8b4d7",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/index.astro": "cf640d2be90daa1a+",
     "src/styles/generated/framework.css": "50d00b795d5ba616",
