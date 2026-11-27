@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sitereal": {
+      "command": "/bin/sh",
+      "args": [
+        "/Applications/sitereal.app/Contents/Resources/sitereal-mcp",
+        "/Applications/sitereal.app/Contents/Resources/app.asar/dist/mcp.mjs"
+      ]
+    }
+  }
+}

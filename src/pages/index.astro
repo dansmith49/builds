@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/PlainBase.astro';
+import MainLayout from '../layouts/MainLayout.astro';
+import '../styles/generated/framework.css';
+import '../styles/generated/global.css';
+---
+<Base title="Home" siteName="theodore" lang="en-CA">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
+    <meta property="og:locale" content="en_CA" />
+    <meta name="author" content="theodore" />
+  </Fragment>
+  <MainLayout>
+<header class="hero-section" builder-data-element="section">
+	<div class="hero-wrapper" builder-data-element="container">
+		<div class="hero-block" builder-data-element="div">
+			<img class="hero-media" builder-data-element="image" src="/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp" alt="A winter photo of the train bridge across the river in Huntsville" style="height: 340px; object-position: 0% 50%" fetchpriority="high" />
+			<div class="hero-text-box" builder-data-element="div">
+				<p class="hero-text__content" builder-data-element="text">
+					<span class="hero-text__content--title" builder-data-element="span">Pinckard &amp; Smith Family</span
+					><br /><span class="hero-text__content--tagline" builder-data-element="span">What's happening with our family!</span
+					>
+				</p>
+			</div>
+		</div>
+	</div>
+ </header>
+  </MainLayout>
+</Base>
