@@ -452,30 +452,26 @@
                       },
                       "children": [
                         {
-                          "id": "span-mwzjsmts-93",
-                          "tag": "span",
+                          "id": "p-mwzjxlep-108",
+                          "tag": "p",
+                          "attrs": {
+                            "builder-data-element": "text"
+                          },
+                          "text": "Pinckard &amp; Smith Family",
                           "classes": [
                             "hero-text__content--title"
-                          ],
+                          ]
+                        },
+                        {
+                          "id": "p-mwzjxpbv-109",
+                          "tag": "p",
                           "attrs": {
-                            "builder-data-element": "span"
+                            "builder-data-element": "text"
                           },
-                          "text": "Pinckard & Smith Family"
-                        },
-                        {
-                          "id": "br-mwzjsmts-94",
-                          "tag": "br"
-                        },
-                        {
-                          "id": "span-mwzjsmts-95",
-                          "tag": "span",
+                          "text": "What's happening with our family!",
                           "classes": [
                             "hero-text__content--tagline"
-                          ],
-                          "attrs": {
-                            "builder-data-element": "span"
-                          },
-                          "text": "What's happening with our family!"
+                          ]
                         }
                       ],
                       "classes": [
@@ -771,7 +767,12 @@
         {
           "id": "tpl-sheet-mwzj2wag-4",
           "name": "Main",
-          "rules": []
+          "rules": [
+            {
+              "selector": ".hero-text-box",
+              "css": "font-weight: 600;\nbackground-color: color-mix(in oklch, var(--neutral) 50%, transparent);\nposition: absolute;\ntop: 0;\nleft: 0;\nright: 0;\nbottom: 0;\npadding: var(--space-xxl);\ncolor: var(--white);\ndisplay: block;\nalign-items: center;\njustify-content: center;\ntext-align: center;\nborder-radius: calc(var(--radius) / 2);"
+            }
+          ]
         }
       ],
       "applyTo": {
@@ -941,10 +942,11 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/layouts/MainLayout.astro": "7f3030b84162d4e9",
+    "src/layouts/MainLayout.astro": "f2b606d1cc60a76e",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/index.astro": "cf640d2be90daa1a+",
+    "src/pages/index.astro": "bc623ebe0aaf2c91+",
     "src/styles/generated/framework.css": "50d00b795d5ba616",
-    "src/styles/generated/global.css": "02547e242a72d9f0"
+    "src/styles/generated/global.css": "02547e242a72d9f0",
+    "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b0cb6a20ccddc168"
   }
 }
