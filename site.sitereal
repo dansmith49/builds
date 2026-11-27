@@ -433,7 +433,7 @@
                           "tag": "img",
                           "attrs": {
                             "builder-data-element": "image",
-                            "src": "/placeholder.svg",
+                            "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp",
                             "alt": "",
                             "data-image-widths": "auto",
                             "sizes": "100vw"
@@ -900,7 +900,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/layouts/MainLayout.astro": "0943ecc825318725",
+    "src/layouts/MainLayout.astro": "cbccfc18b8151fed",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/index.astro": "cf640d2be90daa1a+",
     "src/styles/generated/framework.css": "50d00b795d5ba616",
