@@ -17,3 +17,7 @@
   text-align: center;
   border-radius: calc(var(--radius) / 2);
 }
+
+.hero-media__wrapper {
+  block-size: 340px; max-block-size: 340px;
+}
