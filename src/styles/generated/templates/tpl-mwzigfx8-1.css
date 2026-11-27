@@ -37,6 +37,7 @@
   justify-content: center;
   text-align: center;
   border-radius: calc(var(--radius) / 2);
+  flex-direction: column;
   & .hero-text__content--title {
     font-size: clamp(2.4rem, 1.912vw + 1.788rem, 4.4rem);
     font-family: Drawntastic, no-serif;
