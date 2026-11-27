@@ -401,6 +401,256 @@
       "name": "Main",
       "root": [
         {
+          "id": "section-mwzja06u-33",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mwzja06u-34",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": []
+            },
+            {
+              "id": "nav-mwzjaugn-35",
+              "tag": "nav",
+              "attrs": {
+                "builder-data-element": "nav",
+                "aria-label": "Main",
+                "data-nav-part": "nav"
+              },
+              "children": [
+                {
+                  "id": "button-mwzjaugn-36",
+                  "tag": "button",
+                  "attrs": {
+                    "builder-data-element": "nav-toggle",
+                    "type": "button",
+                    "aria-expanded": "false",
+                    "aria-label": "Menu",
+                    "data-nav-part": "toggle"
+                  },
+                  "children": [
+                    {
+                      "id": "span-mwzjaugn-37",
+                      "tag": "span",
+                      "attrs": {
+                        "builder-data-element": "nav-burger",
+                        "aria-hidden": "true",
+                        "data-nav-part": "burger"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "div-mwzjaugn-38",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "nav-scrim",
+                    "data-nav-part": "scrim"
+                  }
+                },
+                {
+                  "id": "div-mwzjaugn-39",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "nav-panel",
+                    "data-nav-part": "panel"
+                  },
+                  "children": [
+                    {
+                      "id": "ul-mwzjaugn-40",
+                      "tag": "ul",
+                      "attrs": {
+                        "builder-data-element": "nav-list",
+                        "data-nav-part": "list"
+                      },
+                      "children": [
+                        {
+                          "id": "li-mwzjaugn-41",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "nav-item",
+                            "data-nav-part": "item"
+                          },
+                          "children": [
+                            {
+                              "id": "a-mwzjaugn-43",
+                              "tag": "a",
+                              "attrs": {
+                                "builder-data-element": "nav-link",
+                                "href": "/",
+                                "data-nav-part": "link"
+                              },
+                              "text": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "li-mwzjaugn-44",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "nav-dropdown",
+                            "data-nav-part": "item"
+                          },
+                          "children": [
+                            {
+                              "id": "button-mwzjaugn-45",
+                              "tag": "button",
+                              "attrs": {
+                                "builder-data-element": "nav-trigger",
+                                "type": "button",
+                                "aria-expanded": "false",
+                                "data-nav-part": "trigger"
+                              },
+                              "text": "Services",
+                              "children": [
+                                {
+                                  "id": "svg-mwzjaugn-46",
+                                  "tag": "svg",
+                                  "attrs": {
+                                    "builder-data-element": "nav-caret",
+                                    "xmlns": "http://www.w3.org/2000/svg",
+                                    "viewBox": "0 0 24 24",
+                                    "fill": "none",
+                                    "stroke": "currentColor",
+                                    "stroke-width": "2",
+                                    "stroke-linecap": "round",
+                                    "stroke-linejoin": "round",
+                                    "aria-hidden": "true",
+                                    "focusable": "false",
+                                    "data-nav-part": "caret"
+                                  },
+                                  "html": "<path d=\"m6 9 6 6 6-6\" />"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "ul-mwzjaugn-47",
+                              "tag": "ul",
+                              "attrs": {
+                                "builder-data-element": "nav-sub",
+                                "data-nav-part": "sub"
+                              },
+                              "children": [
+                                {
+                                  "id": "li-mwzjaugn-48",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mwzjaugn-50",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "/services/design",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Design"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mwzjaugn-51",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mwzjaugn-53",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "/services/development",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Development"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mwzjaugn-54",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mwzjaugn-56",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "/services/consulting",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Consulting"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "li-mwzjaugn-57",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "nav-item",
+                            "data-nav-part": "item"
+                          },
+                          "children": [
+                            {
+                              "id": "a-mwzjaugn-59",
+                              "tag": "a",
+                              "attrs": {
+                                "builder-data-element": "nav-link",
+                                "href": "/about",
+                                "data-nav-part": "link"
+                              },
+                              "text": "About"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "li-mwzjaugn-60",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "nav-item",
+                            "data-nav-part": "item"
+                          },
+                          "children": [
+                            {
+                              "id": "a-mwzjaugn-62",
+                              "tag": "a",
+                              "attrs": {
+                                "builder-data-element": "nav-link",
+                                "href": "/contact",
+                                "data-nav-part": "link"
+                              },
+                              "text": "Contact"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "name": "header"
+        },
+        {
           "id": "main-mwzigfx8-1",
           "tag": "main",
           "attrs": {
@@ -413,12 +663,37 @@
               "tag": "page-content",
               "attrs": {
                 "builder-data-element": "page-content"
-              }
+              },
+              "text": ""
             }
           ]
+        },
+        {
+          "id": "section-mwzjc1pl-63",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mwzjc1pl-64",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": []
+            }
+          ],
+          "name": "footer"
         }
       ],
-      "stylesheets": [],
+      "stylesheets": [
+        {
+          "id": "tpl-sheet-mwzj2wag-4",
+          "name": "Main",
+          "rules": []
+        }
+      ],
       "applyTo": {
         "all": true
       }
@@ -585,9 +860,10 @@
     }
   },
   "emitted": {
-    "src/layouts/MainLayout.astro": "b19ca08e272a4844",
+    "public/scripts/nav.js": "a72c00765ce02ef4",
+    "src/layouts/MainLayout.astro": "d02cb517cf8a0bbe",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/index.astro": "8aee61876910c5a8+",
+    "src/pages/index.astro": "cf640d2be90daa1a+",
     "src/styles/generated/framework.css": "50d00b795d5ba616",
     "src/styles/generated/global.css": "02547e242a72d9f0"
   }
