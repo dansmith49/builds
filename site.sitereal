@@ -8,6 +8,13 @@
     "seo": {
       "sitemap": true,
       "robots": true
+    },
+    "hosting": {
+      "actions": {
+        "github": true,
+        "host": false
+      },
+      "how": "git"
     }
   },
   "addons": {},
