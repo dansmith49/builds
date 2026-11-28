@@ -1,9 +1,13 @@
 ---
 import Base from '../layouts/PlainBase.astro';
 import MainLayout from '../layouts/MainLayout.astro';
+import SiterealImage from '../components/sitereal/Image.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mwzigfx8-1.css';
+import { news } from "../data/sources/news.js";
+let newsEntries: Record<string, any>[] = [...(await news())];
+newsEntries = newsEntries.slice().sort((a, b) => -1 * ((x, y) => typeof x === 'number' && typeof y === 'number' ? x - y : ((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(x).localeCompare(((x) => x instanceof Date ? x.toISOString() : String(x ?? ''))(y)))((a.data?.date ?? a.date), (b.data?.date ?? b.date)));
 ---
 <Base title="Home" siteName="theodore" canonical="https://staging.natterings.ca/" lang="en-CA">
   <Fragment slot="head">
@@ -13,6 +17,14 @@ import '../styles/generated/templates/tpl-mwzigfx8-1.css';
   </Fragment>
   <MainLayout>
     <h2 builder-data-element="heading">page heading</h2>
+    {newsEntries.map((item) => (
+      <>
+        <h3 builder-data-element="heading">{item.title}</h3>
+        <figure builder-data-element="figure">
+          <SiterealImage src={item.featured_image} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.featured_image_resolution} remoteSrcset={item?.featured_image_srcset || undefined} remoteWidth={item?.featured_image_width || undefined} remoteHeight={item?.featured_image_height || undefined} builder-data-element="image" sizes="100vw" alt={item?.featured_image_alt ?? ''} style={item?.featured_image_focus ? `object-position: ${item?.featured_image_focus}` : undefined} />
+        </figure>
+      </>
+    ))}
   </MainLayout>
   <script is:inline src="/scripts/nav.js" defer></script>
 </Base>

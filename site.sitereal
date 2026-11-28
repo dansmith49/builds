@@ -852,7 +852,66 @@
     "collections": [],
     "taxonomies": []
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "srcf2ffjzw",
+      "name": "news",
+      "slug": "news",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/news.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "slug",
+          "type": "text"
+        },
+        {
+          "key": "title",
+          "type": "text"
+        },
+        {
+          "key": "excerpt",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "url"
+        },
+        {
+          "key": "featured_image",
+          "type": "image"
+        },
+        {
+          "key": "date",
+          "type": "date"
+        },
+        {
+          "key": "date_text",
+          "type": "text"
+        },
+        {
+          "key": "author",
+          "type": "text"
+        },
+        {
+          "key": "people",
+          "type": "list"
+        },
+        {
+          "key": "places",
+          "type": "list"
+        },
+        {
+          "key": "tags",
+          "type": "list"
+        }
+      ]
+    }
+  ],
   "media": {
     "collections": [],
     "assets": {}
@@ -869,6 +928,52 @@
             "builder-data-element": "heading"
           },
           "text": "page heading"
+        },
+        {
+          "id": "loop-mx0pjcko-1",
+          "tag": "loop",
+          "attrs": {
+            "builder-data-element": "loop"
+          },
+          "children": [
+            {
+              "id": "h2-mx0pk9f3-182",
+              "tag": "h3",
+              "attrs": {
+                "builder-data-element": "heading"
+              },
+              "text": "{item.title}"
+            },
+            {
+              "id": "figure-mx0plcm6-778",
+              "tag": "figure",
+              "attrs": {
+                "builder-data-element": "figure"
+              },
+              "children": [
+                {
+                  "id": "img-mx0plcm6-777",
+                  "tag": "img",
+                  "attrs": {
+                    "builder-data-element": "image",
+                    "src": "{item.featured_image}",
+                    "alt": "",
+                    "data-image-widths": "auto",
+                    "sizes": "100vw"
+                  }
+                }
+              ]
+            }
+          ],
+          "loop": {
+            "source": "api",
+            "collection": "",
+            "itemName": "item",
+            "sortDir": "desc",
+            "api": "srcf2ffjzw",
+            "apiSlug": "news",
+            "sortBy": "date"
+          }
         }
       ],
       "stylesheets": [
@@ -883,9 +988,11 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
+    "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
+    "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "8ad9fef16b9d140c",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/index.astro": "0fb991775524df07",
+    "src/pages/index.astro": "af6f0cf22367fdd7",
     "src/styles/generated/framework.css": "50d00b795d5ba616",
     "src/styles/generated/global.css": "02547e242a72d9f0",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b02022f0811de08b"

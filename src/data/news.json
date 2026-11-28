@@ -1,0 +1,30 @@
+[
+  {
+    "id": "quebec-2026",
+    "slug": "quebec-2026",
+    "title": "Quebec 2026",
+    "excerpt": "Fantastic early fall vacation in Quebec with a visit to Quebec City and some great hikes in Beaupré.",
+    "permalink": "/news/quebec-2026/",
+    "featured_image": "https://theodore2000.com/wp-content/uploads/common/2026-09-11-quebec-vacation001.jpg",
+    "date": "2026-09-18",
+    "date_text": "September 18, 2026",
+    "author": "dansmith49",
+    "people": ["dan", "scenery"],
+    "places": ["quebec-city", "beaupré"],
+    "tags": ["scenery", "hiking", "fall"]
+  },
+  {
+    "id": "beat-the-heat",
+    "slug": "beat-the-heat",
+    "title": "Beat the Heat",
+    "excerpt": "Odessa with Cora, fun day at the beach, Arrowhead Park.",
+    "permalink": "/news/beat-the-heat/",
+    "featured_image": "https://theodore2000.com/wp-content/uploads/news/2024-06-15-odessa-at-arrowhead-park02.jpg",
+    "date": "2024-06-15",
+    "date_text": "June 15, 2024",
+    "author": "dansmith49",
+    "people": ["odessa", "cora", "scenery"],
+    "places": ["arrowhead-park"],
+    "tags": ["beach", "scenery"]
+  }
+]
