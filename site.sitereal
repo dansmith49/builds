@@ -12,10 +12,24 @@
     "hosting": {
       "actions": {
         "github": true,
-        "host": false
+        "host": true
       },
-      "how": "git"
-    }
+      "how": "upload",
+      "target": "apache",
+      "link": {
+        "host": "ftp",
+        "account": {
+          "id": "su941923@access-5021641931.webspace-host.com",
+          "name": "su941923@access-5021641931.webspace-host.com"
+        },
+        "protocol": "sftp",
+        "server": "access-5021641931.webspace-host.com",
+        "user": "su941923",
+        "folder": "/public/staging",
+        "auth": "password"
+      }
+    },
+    "url": "https://staging.natterings.ca"
   },
   "addons": {},
   "framework": {
@@ -871,7 +885,7 @@
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/layouts/MainLayout.astro": "8ad9fef16b9d140c",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/index.astro": "a94e69e70335383a",
+    "src/pages/index.astro": "0fb991775524df07",
     "src/styles/generated/framework.css": "50d00b795d5ba616",
     "src/styles/generated/global.css": "02547e242a72d9f0",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b02022f0811de08b"
