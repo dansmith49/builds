@@ -17,14 +17,26 @@ newsEntries = newsEntries.slice().sort((a, b) => -1 * ((x, y) => typeof x === 'n
   </Fragment>
   <MainLayout>
     <h2 builder-data-element="heading">page heading</h2>
-    {newsEntries.map((item) => (
-      <>
-        <h3 builder-data-element="heading">{item.title}</h3>
-        <figure builder-data-element="figure">
-          <SiterealImage src={item.featured_image} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.featured_image_resolution} remoteSrcset={item?.featured_image_srcset || undefined} remoteWidth={item?.featured_image_width || undefined} remoteHeight={item?.featured_image_height || undefined} builder-data-element="image" sizes="100vw" alt={item?.featured_image_alt ?? ''} style={item?.featured_image_focus ? `object-position: ${item?.featured_image_focus}` : undefined} />
-        </figure>
-      </>
-    ))}
+    <div class="categories__grid" builder-data-element="flex">
+      {newsEntries.map((item) => (
+        <>
+          <h3 builder-data-element="heading">{item.title}</h3>
+          <figure builder-data-element="figure">
+            <SiterealImage src={item.featured_image} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.featured_image_resolution} remoteSrcset={item?.featured_image_srcset || undefined} remoteWidth={item?.featured_image_width || undefined} remoteHeight={item?.featured_image_height || undefined} builder-data-element="image" sizes="100vw" alt={item?.featured_image_alt ?? ''} style={item?.featured_image_focus ? `object-position: ${item?.featured_image_focus}` : undefined} />
+          </figure>
+          <article class="categories__card categories__card--newest" builder-data-element="flex">
+            <div class="categories__content-wrapper" builder-data-element="div">
+              <div class="categories__date-categories-wrapper" builder-data-element="flex">
+                <div class="categories__date-cat-item" builder-data-element="flex">
+                  <svg builder-data-element="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M3 12h18" stroke-linecap="round" /></svg>
+                  <p builder-data-element="text">{item.date}</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </>
+      ))}
+    </div>
   </MainLayout>
   <script is:inline src="/scripts/nav.js" defer></script>
 </Base>
