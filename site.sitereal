@@ -377,7 +377,22 @@
       "themes": []
     }
   },
-  "variables": [],
+  "variables": [
+    {
+      "id": "var-mx0zb44s-1",
+      "name": "color",
+      "slug": "color",
+      "type": "color",
+      "value": "#0a84ff"
+    },
+    {
+      "id": "var-mx0zbdfy-2",
+      "name": "grid-1-3",
+      "slug": "grid-1-3",
+      "type": "text",
+      "value": "minmax(0, 1fr) minmax(0, 3fr);"
+    }
+  ],
   "styles": [
     {
       "id": "glob-sheet-mwziic7p-3",
@@ -963,7 +978,7 @@
           "attrs": {
             "builder-data-element": "heading"
           },
-          "text": "page heading"
+          "text": "Family News"
         },
         {
           "id": "div-mx0rxjig-28",
@@ -1173,8 +1188,8 @@
     "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "8ad9fef16b9d140c",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/index.astro": "f26caae13020c6fb",
-    "src/styles/generated/framework.css": "50d00b795d5ba616",
+    "src/pages/index.astro": "01bcf32ad70e08bc",
+    "src/styles/generated/framework.css": "47a1952f069eefb4",
     "src/styles/generated/global.css": "ba1dd60055e478eb",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b02022f0811de08b"
   }
