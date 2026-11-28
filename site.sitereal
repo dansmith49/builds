@@ -406,6 +406,26 @@
         {
           "selector": ".categories__card",
           "css": "will-change: transform;\ndisplay: grid;\npadding-block-end: 20px;\ngap: 0px;\n@media (inline-size >= 481px) {\n  grid-template-columns: var(--grid-1-3);\n  gap: calc(var(--grid-gap) / 2);\n  flex-grow: 1;\n}"
+        },
+        {
+          "selector": ".categories__card--newest",
+          "css": "position: relative;\n&::after {\n  content: '';\n  position: absolute;\n  left: 0;\n  bottom: 0;\n  width: 100%;\n  height: 1px;\n  margin: 0 0;\n  background: -webkit-gradient(linear, 0 0, 100% 0, from(rgba(0, 0, 0, 0)), color-stop(0.5, #333333), to(rgba(0, 0, 0, 0)));\n  /*    background: -webkit-linear-gradient(left, rgba(0, 0, 0, 0), #333333, rgba(0, 0, 0, 0));\n    background: -moz-linear-gradient(left, rgba(0, 0, 0, 0), #333333, rgba(0, 0, 0, 0));\n    background: -o-linear-gradient(left, rgba(0, 0, 0, 0), #333333, rgba(0, 0, 0, 0));   */\n}\n&:hover {\n  translate: -0.5em 0;\n  transition: all 0.25s ease-in-out;\n}"
+        },
+        {
+          "selector": ".categories__content-wrapper",
+          "css": "order: 1;\ngap: 0;\npadding: 5px 0 0 0;\n& h2 a {\n  font-weight: 500;\n  line-height: 1em;\n  text-decoration: none;\n}\n& a {\n  text-decoration: none;\n}\n& .categories__excerpt-wrapper {\n  padding: 20px 0 0 0;\n}"
+        },
+        {
+          "selector": ".categories__content-header--new",
+          "css": "font-size: clamp(1rem, 1.53vw + 0.694rem, 2rem);\npadding-block-end: to-rem(10px);"
+        },
+        {
+          "selector": ".categories__date-categories-wrapper",
+          "css": "display: flex;\nflex-direction: row;\nalign-items: center;\ninline-size: 100%;\ngap: 0px;\n& span, & a {\n  font-size: var(--site-page-date-cat-text);\n  text-decoration: none;\n}\n@media (inline-size < 768px) {\n  flex-direction: column;\n  align-items: start;\n  line-height: 1em;\n}"
+        },
+        {
+          "selector": ".categories__date-cat-item",
+          "css": "display: flex;\nflex-direction: row;\nalign-items: center;\nflex-basis: content;\ngap: 0px;\n& > span {\n  padding-inline-start: 5px;\n}\n&:nth-child(2) {\n  padding-inline: 8px;\n}\n@media (inline-size < 768px) {\n  &:nth-child(2) {\n    display: none;\n  }\n}"
         }
       ]
     }
@@ -948,14 +968,6 @@
               },
               "children": [
                 {
-                  "id": "h2-mx0pk9f3-182",
-                  "tag": "h3",
-                  "attrs": {
-                    "builder-data-element": "heading"
-                  },
-                  "text": "{item.title}"
-                },
-                {
                   "id": "div-mx0rznce-65",
                   "tag": "article",
                   "attrs": {
@@ -963,60 +975,98 @@
                   },
                   "children": [
                     {
-                      "id": "div-mx0s2cvo-498",
+                      "id": "div-mx0t4zrw-415",
                       "tag": "div",
                       "attrs": {
-                        "builder-data-element": "div"
+                        "builder-data-element": "flex"
                       },
                       "children": [
                         {
-                          "id": "div-mx0s3x2k-814",
+                          "id": "h2-mx0pk9f3-182",
+                          "tag": "h2",
+                          "attrs": {
+                            "builder-data-element": "heading"
+                          },
+                          "text": "{item.title}",
+                          "classes": [
+                            "categories__content-header--new"
+                          ],
+                          "name": "Content Header"
+                        },
+                        {
+                          "id": "div-mx0tau55-1703",
                           "tag": "div",
                           "attrs": {
                             "builder-data-element": "flex"
                           },
                           "children": [
                             {
-                              "id": "div-mx0s572n-1130",
+                              "id": "div-mx0s2cvo-498",
                               "tag": "div",
                               "attrs": {
-                                "builder-data-element": "flex"
+                                "builder-data-element": "div"
                               },
                               "children": [
                                 {
-                                  "id": "svg-mx0s5qc8-1320",
-                                  "tag": "svg",
+                                  "id": "div-mx0s3x2k-814",
+                                  "tag": "div",
                                   "attrs": {
-                                    "builder-data-element": "svg",
-                                    "xmlns": "http://www.w3.org/2000/svg",
-                                    "viewBox": "0 0 24 24",
-                                    "fill": "none",
-                                    "stroke": "currentColor",
-                                    "stroke-width": "1.5"
+                                    "builder-data-element": "flex"
                                   },
-                                  "html": "<path d=\"M12 3v18M3 12h18\" stroke-linecap=\"round\" />"
-                                },
-                                {
-                                  "id": "p-mx0s5vtp-1438",
-                                  "tag": "p",
-                                  "attrs": {
-                                    "builder-data-element": "text"
-                                  },
-                                  "text": "{item.date}"
+                                  "children": [
+                                    {
+                                      "id": "div-mx0s572n-1130",
+                                      "tag": "div",
+                                      "attrs": {
+                                        "builder-data-element": "flex"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "svg-mx0s5qc8-1320",
+                                          "tag": "svg",
+                                          "attrs": {
+                                            "builder-data-element": "svg",
+                                            "xmlns": "http://www.w3.org/2000/svg",
+                                            "viewBox": "0 0 24 24",
+                                            "fill": "none",
+                                            "stroke": "currentColor",
+                                            "stroke-width": "1.5"
+                                          },
+                                          "html": "<path d=\"M12 3v18M3 12h18\" stroke-linecap=\"round\" />"
+                                        },
+                                        {
+                                          "id": "p-mx0s5vtp-1438",
+                                          "tag": "p",
+                                          "attrs": {
+                                            "builder-data-element": "text"
+                                          },
+                                          "text": "{item.date}"
+                                        }
+                                      ],
+                                      "classes": [
+                                        "categories__date-cat-item"
+                                      ]
+                                    }
+                                  ],
+                                  "name": "Date Wrapper",
+                                  "classes": [
+                                    "categories__date-categories-wrapper"
+                                  ]
                                 }
                               ],
+                              "name": "dateCat Item",
                               "classes": [
                                 "categories__date-cat-item"
                               ]
                             }
                           ],
-                          "name": "Date Wrapper",
+                          "name": "Date Categories Wrapper",
                           "classes": [
                             "categories__date-categories-wrapper"
                           ]
                         }
                       ],
-                      "name": "Categories Wrapper",
+                      "name": "Content Wrapper",
                       "classes": [
                         "categories__content-wrapper"
                       ]
@@ -1111,9 +1161,9 @@
     "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "8ad9fef16b9d140c",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/index.astro": "a5276ea6238231cf",
+    "src/pages/index.astro": "0c2cfa260077d0cf",
     "src/styles/generated/framework.css": "50d00b795d5ba616",
-    "src/styles/generated/global.css": "8ce986afbca142e9",
+    "src/styles/generated/global.css": "21e7d466732e7698",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b02022f0811de08b"
   }
 }
