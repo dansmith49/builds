@@ -140,3 +140,24 @@
     }
   }
 }
+
+.categories__media-wrapper {
+  order: 0;
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 5px solid transparent;
+}
+
+.categories__media {
+  border-radius: var(--radius);
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.categories__grid {
+    display: grid;
+}
