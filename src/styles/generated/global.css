@@ -52,8 +52,10 @@
 
 .categories__card {
   will-change: transform;
+  max-inline-size: 95%;
   display: grid;
   padding-block-end: 20px;
+  padding-inline-start: 20px;
   gap: 0px;
   @media (width >= 481px) {
     grid-template-columns: var(--grid-1-3);

@@ -420,7 +420,7 @@
         },
         {
           "selector": ".categories__card",
-          "css": "will-change: transform;\ndisplay: grid;\npadding-block-end: 20px;\ngap: 0px;\n@media (width >= 481px) {\n  grid-template-columns: var(--grid-1-3);\n  gap: calc(var(--grid-gap) / 2);\n  flex-grow: 1;\n}"
+          "css": "will-change: transform;\nmax-inline-size: 95%;\ndisplay: grid;\npadding-block-end: 20px;\npadding-inline-start: 20px;\ngap: 0px;\n@media (width >= 481px) {\n  grid-template-columns: var(--grid-1-3);\n  gap: calc(var(--grid-gap) / 2);\n  flex-grow: 1;\n}"
         },
         {
           "selector": ".categories__card--newest",
@@ -1190,7 +1190,7 @@
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/index.astro": "01bcf32ad70e08bc",
     "src/styles/generated/framework.css": "47a1952f069eefb4",
-    "src/styles/generated/global.css": "0e89d73c28a2bed6",
+    "src/styles/generated/global.css": "61deb67b0ef2be97",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b02022f0811de08b"
   }
 }
