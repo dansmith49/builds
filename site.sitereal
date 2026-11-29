@@ -432,7 +432,7 @@
         },
         {
           "selector": ".categories__content-header--new",
-          "css": "font-size: clamp(1rem, 1.53vw + 0.694rem, 2rem);\npadding-block-end: 10px;"
+          "css": "font-size: clamp(1rem, 1.53vw + 0.694rem, 2rem);\nline-height: 1em;\npadding-block-end: 0px;"
         },
         {
           "selector": ".categories__date-categories-wrapper",
@@ -452,7 +452,11 @@
         },
         {
           "selector": ".categories__grid",
-          "css": "  display: grid;"
+          "css": "  display: grid; justify-items: stretch;"
+        },
+        {
+          "selector": ".categories-card__container",
+          "css": "flex-direction: column; text-align: center;"
         }
       ]
     }
@@ -973,202 +977,227 @@
       "title": "Home",
       "root": [
         {
-          "id": "h2-mwzkbuay-119",
-          "tag": "h2",
+          "id": "section-mx10t6ql-6798",
+          "tag": "section",
           "attrs": {
-            "builder-data-element": "heading"
-          },
-          "text": "Family News"
-        },
-        {
-          "id": "div-mx0rxjig-28",
-          "tag": "div",
-          "attrs": {
-            "builder-data-element": "flex"
+            "builder-data-element": "section"
           },
           "children": [
             {
-              "id": "loop-mx0pjcko-1",
-              "tag": "loop",
+              "id": "div-mx10t6ql-6799",
+              "tag": "div",
               "attrs": {
-                "builder-data-element": "loop"
+                "builder-data-element": "container"
               },
               "children": [
                 {
-                  "id": "div-mx0rznce-65",
-                  "tag": "article",
+                  "id": "h2-mwzkbuay-119",
+                  "tag": "h2",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Family News",
+                  "classes": []
+                },
+                {
+                  "id": "div-mx0rxjig-28",
+                  "tag": "div",
                   "attrs": {
                     "builder-data-element": "flex"
                   },
                   "children": [
                     {
-                      "id": "div-mx0t4zrw-415",
-                      "tag": "div",
+                      "id": "loop-mx0pjcko-1",
+                      "tag": "loop",
                       "attrs": {
-                        "builder-data-element": "flex"
+                        "builder-data-element": "loop"
                       },
                       "children": [
                         {
-                          "id": "h2-mx0pk9f3-182",
-                          "tag": "h2",
-                          "attrs": {
-                            "builder-data-element": "heading"
-                          },
-                          "text": "{item.title}",
-                          "classes": [
-                            "categories__content-header--new"
-                          ],
-                          "name": "Content Header"
-                        },
-                        {
-                          "id": "div-mx0tau55-1703",
-                          "tag": "div",
+                          "id": "div-mx0rznce-65",
+                          "tag": "article",
                           "attrs": {
                             "builder-data-element": "flex"
                           },
                           "children": [
                             {
-                              "id": "div-mx0s2cvo-498",
+                              "id": "div-mx0t4zrw-415",
                               "tag": "div",
                               "attrs": {
-                                "builder-data-element": "div"
+                                "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "div-mx0s3x2k-814",
+                                  "id": "h2-mx0pk9f3-182",
+                                  "tag": "h2",
+                                  "attrs": {
+                                    "builder-data-element": "heading"
+                                  },
+                                  "text": "{item.title}",
+                                  "classes": [
+                                    "categories__content-header--new"
+                                  ],
+                                  "name": "Content Header"
+                                },
+                                {
+                                  "id": "div-mx0tau55-1703",
                                   "tag": "div",
                                   "attrs": {
                                     "builder-data-element": "flex"
                                   },
                                   "children": [
                                     {
-                                      "id": "div-mx0s572n-1130",
+                                      "id": "div-mx0s2cvo-498",
                                       "tag": "div",
                                       "attrs": {
-                                        "builder-data-element": "flex"
+                                        "builder-data-element": "div"
                                       },
                                       "children": [
                                         {
-                                          "id": "svg-mx0s5qc8-1320",
-                                          "tag": "svg",
+                                          "id": "div-mx0s3x2k-814",
+                                          "tag": "div",
                                           "attrs": {
-                                            "builder-data-element": "svg",
-                                            "xmlns": "http://www.w3.org/2000/svg",
-                                            "viewBox": "0 0 24 24",
-                                            "fill": "none",
-                                            "stroke": "currentColor",
-                                            "stroke-width": "1.5"
+                                            "builder-data-element": "flex"
                                           },
-                                          "html": "<path d=\"M12 3v18M3 12h18\" stroke-linecap=\"round\" />"
-                                        },
-                                        {
-                                          "id": "p-mx0s5vtp-1438",
-                                          "tag": "p",
-                                          "attrs": {
-                                            "builder-data-element": "text"
-                                          },
-                                          "text": "{item.date}"
+                                          "children": [
+                                            {
+                                              "id": "div-mx0s572n-1130",
+                                              "tag": "div",
+                                              "attrs": {
+                                                "builder-data-element": "flex"
+                                              },
+                                              "children": [
+                                                {
+                                                  "id": "svg-mx0s5qc8-1320",
+                                                  "tag": "svg",
+                                                  "attrs": {
+                                                    "builder-data-element": "svg",
+                                                    "xmlns": "http://www.w3.org/2000/svg",
+                                                    "viewBox": "0 0 24 24",
+                                                    "fill": "none",
+                                                    "stroke": "currentColor",
+                                                    "stroke-width": "1.5"
+                                                  },
+                                                  "html": "<path d=\"M12 3v18M3 12h18\" stroke-linecap=\"round\" />"
+                                                },
+                                                {
+                                                  "id": "p-mx0s5vtp-1438",
+                                                  "tag": "p",
+                                                  "attrs": {
+                                                    "builder-data-element": "text"
+                                                  },
+                                                  "text": "{item.date}"
+                                                }
+                                              ],
+                                              "classes": [
+                                                "categories__date-cat-item"
+                                              ]
+                                            }
+                                          ],
+                                          "name": "Date Wrapper",
+                                          "classes": [
+                                            "categories__date-categories-wrapper"
+                                          ]
                                         }
                                       ],
+                                      "name": "dateCat Item",
                                       "classes": [
                                         "categories__date-cat-item"
                                       ]
                                     }
                                   ],
-                                  "name": "Date Wrapper",
+                                  "name": "Date Categories Wrapper",
                                   "classes": [
                                     "categories__date-categories-wrapper"
                                   ]
+                                },
+                                {
+                                  "id": "div-mx0s8kts-2195",
+                                  "tag": "div",
+                                  "attrs": {
+                                    "builder-data-element": "flex"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "p-mx0s9g9j-2502",
+                                      "tag": "p",
+                                      "attrs": {
+                                        "builder-data-element": "text"
+                                      },
+                                      "text": "{item.excerpt}",
+                                      "classes": [
+                                        "categories__excerpt-content"
+                                      ]
+                                    }
+                                  ],
+                                  "name": "Excerpt Wrapper",
+                                  "classes": [
+                                    "categories__excerpt-wrapper"
+                                  ]
                                 }
                               ],
-                              "name": "dateCat Item",
+                              "name": "Content Wrapper",
                               "classes": [
-                                "categories__date-cat-item"
+                                "categories__content-wrapper"
                               ]
-                            }
-                          ],
-                          "name": "Date Categories Wrapper",
-                          "classes": [
-                            "categories__date-categories-wrapper"
-                          ]
-                        },
-                        {
-                          "id": "div-mx0s8kts-2195",
-                          "tag": "div",
-                          "attrs": {
-                            "builder-data-element": "flex"
-                          },
-                          "children": [
+                            },
                             {
-                              "id": "p-mx0s9g9j-2502",
-                              "tag": "p",
+                              "id": "figure-mx0sbftq-3152",
+                              "tag": "figure",
                               "attrs": {
-                                "builder-data-element": "text"
+                                "builder-data-element": "figure"
                               },
-                              "text": "{item.excerpt}",
+                              "children": [
+                                {
+                                  "id": "img-mx0sbftq-3151",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "{item.featured_image}",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "classes": [
+                                    "categories__media"
+                                  ]
+                                }
+                              ],
                               "classes": [
-                                "categories__excerpt-content"
+                                "categories__media-wrapper"
                               ]
                             }
                           ],
-                          "name": "Excerpt Wrapper",
+                          "name": "Card",
                           "classes": [
-                            "categories__excerpt-wrapper"
+                            "categories__card",
+                            "categories__card--newest"
                           ]
                         }
                       ],
-                      "name": "Content Wrapper",
-                      "classes": [
-                        "categories__content-wrapper"
-                      ]
-                    },
-                    {
-                      "id": "figure-mx0sbftq-3152",
-                      "tag": "figure",
-                      "attrs": {
-                        "builder-data-element": "figure"
-                      },
-                      "children": [
-                        {
-                          "id": "img-mx0sbftq-3151",
-                          "tag": "img",
-                          "attrs": {
-                            "builder-data-element": "image",
-                            "src": "{item.featured_image}",
-                            "alt": "",
-                            "data-image-widths": "auto",
-                            "sizes": "100vw"
-                          },
-                          "classes": [
-                            "categories__media"
-                          ]
-                        }
-                      ],
-                      "classes": [
-                        "categories__media-wrapper"
-                      ]
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcf2ffjzw",
+                        "apiSlug": "news",
+                        "sortBy": "date"
+                      }
                     }
                   ],
-                  "name": "Card",
                   "classes": [
-                    "categories__card",
-                    "categories__card--newest"
+                    "categories__grid"
                   ]
                 }
               ],
-              "loop": {
-                "source": "api",
-                "collection": "",
-                "itemName": "item",
-                "sortDir": "desc",
-                "api": "srcf2ffjzw",
-                "apiSlug": "news",
-                "sortBy": "date"
-              }
+              "classes": [
+                "categories-card__container"
+              ]
             }
           ],
           "classes": [
-            "categories__grid"
+            "categories-card__section"
           ]
         }
       ],
@@ -1188,9 +1217,9 @@
     "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "8ad9fef16b9d140c",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/index.astro": "01bcf32ad70e08bc",
+    "src/pages/index.astro": "2d63dd7f1b97a729",
     "src/styles/generated/framework.css": "47a1952f069eefb4",
-    "src/styles/generated/global.css": "61deb67b0ef2be97",
+    "src/styles/generated/global.css": "ec2366a8b1381a63",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b02022f0811de08b"
   }
 }

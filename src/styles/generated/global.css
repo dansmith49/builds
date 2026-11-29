@@ -104,7 +104,8 @@
 
 .categories__content-header--new {
   font-size: clamp(1rem, 1.53vw + 0.694rem, 2rem);
-  padding-block-end: 10px;
+  line-height: 1em;
+  padding-block-end: 0px;
 }
 
 .categories__date-categories-wrapper {
@@ -161,5 +162,9 @@
 }
 
 .categories__grid {
-    display: grid;
+    display: grid; justify-items: stretch;
+}
+
+.categories-card__container {
+  flex-direction: column; text-align: center;
 }
