@@ -428,7 +428,7 @@
         },
         {
           "selector": ".categories__content-wrapper",
-          "css": "order: 1;\ngap: 0;\npadding: 5px 0 0 0;\n& h2 a {\n  font-weight: 500;\n  line-height: 1em;\n  text-decoration: none;\n}\n& a {\n  text-decoration: none;\n}\n& .categories__excerpt-wrapper {\n  padding: 20px 0 0 0;\n}"
+          "css": "order: 1;\ngap: 0;\npadding: 5px 0 0 0;\nflex-direction: column;\ntext-align: left;\n& h2 a {\n  font-weight: 500;\n  line-height: 1em;\n  text-decoration: none;\n}\n& a {\n  text-decoration: none;\n}\n& .categories__excerpt-wrapper {\n  padding: 20px 0 0 0;\n}"
         },
         {
           "selector": ".categories__content-header--new",
@@ -1219,7 +1219,7 @@
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/index.astro": "2d63dd7f1b97a729",
     "src/styles/generated/framework.css": "47a1952f069eefb4",
-    "src/styles/generated/global.css": "ec2366a8b1381a63",
+    "src/styles/generated/global.css": "25c8606fafb4d209",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b02022f0811de08b"
   }
 }
