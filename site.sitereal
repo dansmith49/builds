@@ -461,6 +461,10 @@
         {
           "selector": ".categories__calendar-svg",
           "css": "width: clamp(0.675rem, 0.306vw + 0.614rem, 0.875rem);\nheight: clamp(0.675rem, 0.306vw + 0.614rem, 0.875rem);"
+        },
+        {
+          "selector": ".people__item",
+          "css": "text-transform: capitalize;\n&:not(:last-child)::after {\n  content: \", \";\n}"
         }
       ]
     }
@@ -1242,11 +1246,14 @@
                                                   "children": [
                                                     {
                                                       "id": "p-mx19i9jn-9826",
-                                                      "tag": "p",
+                                                      "tag": "span",
                                                       "attrs": {
                                                         "builder-data-element": "text"
                                                       },
-                                                      "text": "{person}"
+                                                      "text": "{person}",
+                                                      "classes": [
+                                                        "people__item"
+                                                      ]
                                                     }
                                                   ],
                                                   "loop": {
@@ -1386,9 +1393,9 @@
     "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "8ad9fef16b9d140c",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/index.astro": "d06769ddeaa62ce3",
+    "src/pages/index.astro": "f59923b3e0adca30",
     "src/styles/generated/framework.css": "47a1952f069eefb4",
-    "src/styles/generated/global.css": "617964d2fee84bfe",
+    "src/styles/generated/global.css": "0fc0103fe2ccd3db",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b02022f0811de08b"
   }
 }

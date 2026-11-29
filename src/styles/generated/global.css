@@ -175,3 +175,10 @@
   width: clamp(0.675rem, 0.306vw + 0.614rem, 0.875rem);
   height: clamp(0.675rem, 0.306vw + 0.614rem, 0.875rem);
 }
+
+.people__item {
+  text-transform: capitalize;
+  &:not(:last-child)::after {
+    content: ", ";
+  }
+}
