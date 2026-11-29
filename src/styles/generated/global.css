@@ -117,7 +117,7 @@
   inline-size: 100%;
   gap: 0px;
   & span, & a {
-    font-size: var(--site-page-date-cat-text);
+    font-size: clamp(0.6rem, 0.306vw + 0.539rem, 0.8rem);
     text-decoration: none;
   }
   @media (inline-size < 768px) {
@@ -132,7 +132,7 @@
   flex-direction: row;
   align-items: center;
   flex-basis: content;
-  gap: 0px;
+  gap: 10px;
   & > span {
     padding-inline-start: 5px;
   }
