@@ -682,7 +682,7 @@
                                     "aria-expanded": "false",
                                     "data-nav-part": "trigger"
                                   },
-                                  "text": "Services",
+                                  "text": "Early",
                                   "children": [
                                     {
                                       "id": "svg-mwzjaugn-46",
@@ -815,7 +815,7 @@
                                     "aria-expanded": "false",
                                     "data-nav-part": "trigger"
                                   },
-                                  "text": "Services",
+                                  "text": "Archived",
                                   "children": [
                                     {
                                       "id": "svg-mx2og66y-3",
@@ -1619,7 +1619,7 @@
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "d373057a44908a64",
-    "src/layouts/MainLayout.astro": "faad1b874fa61fe3",
+    "src/layouts/MainLayout.astro": "10fa562c003d16d6",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/index.astro": "f59923b3e0adca30",
     "src/pages/news.astro": "aa18de3333f4c589",
