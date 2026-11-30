@@ -995,7 +995,7 @@
             },
             {
               "selector": ".site-nav__wrapper",
-              "css": "background: oklch(32.1% 0 0);"
+              "css": "background: oklch(32.1% 0 0); max-inline-size: 100%;"
             }
           ]
         }
@@ -1627,6 +1627,6 @@
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
     "src/styles/generated/framework.css": "4cc279c2ca320ff0",
     "src/styles/generated/global.css": "0fc0103fe2ccd3db",
-    "src/styles/generated/templates/tpl-mwzigfx8-1.css": "2302afc7f4dda60c"
+    "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
   }
 }
