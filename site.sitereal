@@ -562,228 +562,353 @@
               ]
             },
             {
-              "id": "nav-mwzjaugn-35",
-              "tag": "nav",
+              "id": "div-mx2opsrg-11",
+              "tag": "div",
               "attrs": {
-                "builder-data-element": "nav",
-                "aria-label": "Main",
-                "data-nav-part": "nav"
+                "builder-data-element": "container"
               },
               "children": [
                 {
-                  "id": "button-mwzjaugn-36",
-                  "tag": "button",
+                  "id": "nav-mwzjaugn-35",
+                  "tag": "nav",
                   "attrs": {
-                    "builder-data-element": "nav-toggle",
-                    "type": "button",
-                    "aria-expanded": "false",
-                    "aria-label": "Menu",
-                    "data-nav-part": "toggle"
+                    "builder-data-element": "nav",
+                    "aria-label": "Main",
+                    "data-nav-part": "nav"
                   },
                   "children": [
                     {
-                      "id": "span-mwzjaugn-37",
-                      "tag": "span",
+                      "id": "button-mwzjaugn-36",
+                      "tag": "button",
                       "attrs": {
-                        "builder-data-element": "nav-burger",
-                        "aria-hidden": "true",
-                        "data-nav-part": "burger"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "id": "div-mwzjaugn-38",
-                  "tag": "div",
-                  "attrs": {
-                    "builder-data-element": "nav-scrim",
-                    "data-nav-part": "scrim"
-                  }
-                },
-                {
-                  "id": "div-mwzjaugn-39",
-                  "tag": "div",
-                  "attrs": {
-                    "builder-data-element": "nav-panel",
-                    "data-nav-part": "panel"
-                  },
-                  "children": [
-                    {
-                      "id": "ul-mwzjaugn-40",
-                      "tag": "ul",
-                      "attrs": {
-                        "builder-data-element": "nav-list",
-                        "data-nav-part": "list"
+                        "builder-data-element": "nav-toggle",
+                        "type": "button",
+                        "aria-expanded": "false",
+                        "aria-label": "Menu",
+                        "data-nav-part": "toggle"
                       },
                       "children": [
                         {
-                          "id": "li-mwzjaugn-41",
-                          "tag": "li",
+                          "id": "span-mwzjaugn-37",
+                          "tag": "span",
                           "attrs": {
-                            "builder-data-element": "nav-item",
-                            "data-nav-part": "item"
-                          },
-                          "children": [
-                            {
-                              "id": "a-mwzjaugn-43",
-                              "tag": "a",
-                              "attrs": {
-                                "builder-data-element": "nav-link",
-                                "href": "/",
-                                "data-nav-part": "link"
-                              },
-                              "text": "Home"
-                            }
-                          ]
-                        },
+                            "builder-data-element": "nav-burger",
+                            "aria-hidden": "true",
+                            "data-nav-part": "burger"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "div-mwzjaugn-38",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "nav-scrim",
+                        "data-nav-part": "scrim"
+                      }
+                    },
+                    {
+                      "id": "div-mwzjaugn-39",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "nav-panel",
+                        "data-nav-part": "panel"
+                      },
+                      "children": [
                         {
-                          "id": "li-mwzjaugn-44",
-                          "tag": "li",
+                          "id": "ul-mwzjaugn-40",
+                          "tag": "ul",
                           "attrs": {
-                            "builder-data-element": "nav-dropdown",
-                            "data-nav-part": "item"
+                            "builder-data-element": "nav-list",
+                            "data-nav-part": "list"
                           },
                           "children": [
                             {
-                              "id": "button-mwzjaugn-45",
-                              "tag": "button",
+                              "id": "li-mwzjaugn-41",
+                              "tag": "li",
                               "attrs": {
-                                "builder-data-element": "nav-trigger",
-                                "type": "button",
-                                "aria-expanded": "false",
-                                "data-nav-part": "trigger"
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
                               },
-                              "text": "Services",
                               "children": [
                                 {
-                                  "id": "svg-mwzjaugn-46",
-                                  "tag": "svg",
+                                  "id": "a-mwzjaugn-43",
+                                  "tag": "a",
                                   "attrs": {
-                                    "builder-data-element": "nav-caret",
-                                    "xmlns": "http://www.w3.org/2000/svg",
-                                    "viewBox": "0 0 24 24",
-                                    "fill": "none",
-                                    "stroke": "currentColor",
-                                    "stroke-width": "2",
-                                    "stroke-linecap": "round",
-                                    "stroke-linejoin": "round",
-                                    "aria-hidden": "true",
-                                    "focusable": "false",
-                                    "data-nav-part": "caret"
+                                    "builder-data-element": "nav-link",
+                                    "href": "/",
+                                    "data-nav-part": "link"
                                   },
-                                  "html": "<path d=\"m6 9 6 6 6-6\" />"
+                                  "text": "Home"
                                 }
-                              ]
+                              ],
+                              "name": "Nav Home"
                             },
                             {
-                              "id": "ul-mwzjaugn-47",
-                              "tag": "ul",
+                              "id": "li-mwzjaugn-57",
+                              "tag": "li",
                               "attrs": {
-                                "builder-data-element": "nav-sub",
-                                "data-nav-part": "sub"
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
                               },
                               "children": [
                                 {
-                                  "id": "li-mwzjaugn-48",
-                                  "tag": "li",
+                                  "id": "a-mwzjaugn-59",
+                                  "tag": "a",
                                   "attrs": {
-                                    "builder-data-element": "nav-item",
-                                    "data-nav-part": "item"
+                                    "builder-data-element": "nav-link",
+                                    "href": "/gallery",
+                                    "data-nav-part": "link"
                                   },
+                                  "text": "Gallery"
+                                }
+                              ],
+                              "name": "Nav Gallery"
+                            },
+                            {
+                              "id": "li-mwzjaugn-44",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-dropdown",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "button-mwzjaugn-45",
+                                  "tag": "button",
+                                  "attrs": {
+                                    "builder-data-element": "nav-trigger",
+                                    "type": "button",
+                                    "aria-expanded": "false",
+                                    "data-nav-part": "trigger"
+                                  },
+                                  "text": "Services",
                                   "children": [
                                     {
-                                      "id": "a-mwzjaugn-50",
-                                      "tag": "a",
+                                      "id": "svg-mwzjaugn-46",
+                                      "tag": "svg",
                                       "attrs": {
-                                        "builder-data-element": "nav-link",
-                                        "href": "/services/design",
-                                        "data-nav-part": "link"
+                                        "builder-data-element": "nav-caret",
+                                        "xmlns": "http://www.w3.org/2000/svg",
+                                        "viewBox": "0 0 24 24",
+                                        "fill": "none",
+                                        "stroke": "currentColor",
+                                        "stroke-width": "2",
+                                        "stroke-linecap": "round",
+                                        "stroke-linejoin": "round",
+                                        "aria-hidden": "true",
+                                        "focusable": "false",
+                                        "data-nav-part": "caret"
                                       },
-                                      "text": "Design"
+                                      "html": "<path d=\"m6 9 6 6 6-6\" />"
                                     }
                                   ]
                                 },
                                 {
-                                  "id": "li-mwzjaugn-51",
-                                  "tag": "li",
+                                  "id": "ul-mwzjaugn-47",
+                                  "tag": "ul",
                                   "attrs": {
-                                    "builder-data-element": "nav-item",
-                                    "data-nav-part": "item"
+                                    "builder-data-element": "nav-sub",
+                                    "data-nav-part": "sub"
                                   },
                                   "children": [
                                     {
-                                      "id": "a-mwzjaugn-53",
-                                      "tag": "a",
+                                      "id": "li-mwzjaugn-48",
+                                      "tag": "li",
                                       "attrs": {
-                                        "builder-data-element": "nav-link",
-                                        "href": "/services/development",
-                                        "data-nav-part": "link"
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
                                       },
-                                      "text": "Development"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "id": "li-mwzjaugn-54",
-                                  "tag": "li",
-                                  "attrs": {
-                                    "builder-data-element": "nav-item",
-                                    "data-nav-part": "item"
-                                  },
-                                  "children": [
+                                      "children": [
+                                        {
+                                          "id": "a-mwzjaugn-50",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/design",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Design"
+                                        }
+                                      ]
+                                    },
                                     {
-                                      "id": "a-mwzjaugn-56",
-                                      "tag": "a",
+                                      "id": "li-mwzjaugn-51",
+                                      "tag": "li",
                                       "attrs": {
-                                        "builder-data-element": "nav-link",
-                                        "href": "/services/consulting",
-                                        "data-nav-part": "link"
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
                                       },
-                                      "text": "Consulting"
+                                      "children": [
+                                        {
+                                          "id": "a-mwzjaugn-53",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/development",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Development"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "li-mwzjaugn-54",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mwzjaugn-56",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/consulting",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Consulting"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "id": "li-mwzjaugn-57",
-                          "tag": "li",
-                          "attrs": {
-                            "builder-data-element": "nav-item",
-                            "data-nav-part": "item"
-                          },
-                          "children": [
+                              ],
+                              "name": "Nav Early dropdown"
+                            },
                             {
-                              "id": "a-mwzjaugn-59",
-                              "tag": "a",
+                              "id": "li-mwzjaugn-60",
+                              "tag": "li",
                               "attrs": {
-                                "builder-data-element": "nav-link",
-                                "href": "/about",
-                                "data-nav-part": "link"
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
                               },
-                              "text": "About"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "li-mwzjaugn-60",
-                          "tag": "li",
-                          "attrs": {
-                            "builder-data-element": "nav-item",
-                            "data-nav-part": "item"
-                          },
-                          "children": [
+                              "children": [
+                                {
+                                  "id": "a-mwzjaugn-62",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "/cemeteries",
+                                    "data-nav-part": "link"
+                                  },
+                                  "text": "Cemeteries"
+                                }
+                              ],
+                              "name": "Nav Cemeteries"
+                            },
                             {
-                              "id": "a-mwzjaugn-62",
-                              "tag": "a",
+                              "id": "li-mx2og66y-1",
+                              "tag": "li",
                               "attrs": {
-                                "builder-data-element": "nav-link",
-                                "href": "/contact",
-                                "data-nav-part": "link"
+                                "builder-data-element": "nav-dropdown",
+                                "data-nav-part": "item"
                               },
-                              "text": "Contact"
+                              "children": [
+                                {
+                                  "id": "button-mx2og66y-2",
+                                  "tag": "button",
+                                  "attrs": {
+                                    "builder-data-element": "nav-trigger",
+                                    "type": "button",
+                                    "aria-expanded": "false",
+                                    "data-nav-part": "trigger"
+                                  },
+                                  "text": "Services",
+                                  "children": [
+                                    {
+                                      "id": "svg-mx2og66y-3",
+                                      "tag": "svg",
+                                      "attrs": {
+                                        "builder-data-element": "nav-caret",
+                                        "xmlns": "http://www.w3.org/2000/svg",
+                                        "viewBox": "0 0 24 24",
+                                        "fill": "none",
+                                        "stroke": "currentColor",
+                                        "stroke-width": "2",
+                                        "stroke-linecap": "round",
+                                        "stroke-linejoin": "round",
+                                        "aria-hidden": "true",
+                                        "focusable": "false",
+                                        "data-nav-part": "caret"
+                                      },
+                                      "html": "<path d=\"m6 9 6 6 6-6\" />"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "ul-mx2og66y-4",
+                                  "tag": "ul",
+                                  "attrs": {
+                                    "builder-data-element": "nav-sub",
+                                    "data-nav-part": "sub"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "li-mx2og66y-5",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mx2og66y-6",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/design",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Design"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "li-mx2og66y-7",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mx2og66y-8",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/development",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Development"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "li-mx2og66y-9",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mx2og66y-10",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/consulting",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Consulting"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "name": "Nav Archived dropdown"
                             }
                           ]
                         }
@@ -791,6 +916,9 @@
                     }
                   ]
                 }
+              ],
+              "classes": [
+                "site-nav__wrapper"
               ]
             }
           ],
@@ -843,7 +971,7 @@
           "rules": [
             {
               "selector": ".hero-section",
-              "css": "padding-block: 0px;\npadding-inline: 0px;"
+              "css": "padding-block: 0px;\npadding-inline: 0px;\ngap: 0;"
             },
             {
               "selector": ".hero-wrapper",
@@ -860,6 +988,14 @@
             {
               "selector": ".hero-text-box",
               "css": "font-weight: 600;\nbackground-color: color-mix(in oklch, var(--neutral) 50%, transparent);\nposition: absolute;\ntop: 0;\nleft: 0;\nright: 0;\nbottom: 0;\npadding: var(--space-xxl);\ncolor: var(--white);\ndisplay: flex;\nalign-items: center;\njustify-content: center;\ntext-align: center;\nborder-radius: calc(var(--radius) / 2);\nflex-direction: column;\ngap: 5px;\n& .hero-text__content--title {\n  font-size: clamp(2.4rem, 1.912vw + 1.788rem, 4.4rem);\n  font-family: Drawntastic, no-serif;\n  line-height: 1em;\n}\n& .hero-text__content--tagline {\n  font-size: clamp(1.8rem, 0.574vw + 1.616rem, 2.4rem);\n  font-family: Atkinson-Hyperlegible, no-serif;\n  font-weight: 500;\n  line-height: 1em;\n}"
+            },
+            {
+              "selector": "[builder-data-element=\"nav\"]",
+              "css": "block-size: 54px; background: oklch(32.1% 0 0); color: white; align-self: center;"
+            },
+            {
+              "selector": ".site-nav__wrapper",
+              "css": "background: oklch(32.1% 0 0);"
             }
           ]
         }
@@ -1483,7 +1619,7 @@
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "d373057a44908a64",
-    "src/layouts/MainLayout.astro": "8ad9fef16b9d140c",
+    "src/layouts/MainLayout.astro": "faad1b874fa61fe3",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/index.astro": "f59923b3e0adca30",
     "src/pages/news.astro": "aa18de3333f4c589",
@@ -1491,6 +1627,6 @@
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
     "src/styles/generated/framework.css": "4cc279c2ca320ff0",
     "src/styles/generated/global.css": "0fc0103fe2ccd3db",
-    "src/styles/generated/templates/tpl-mwzigfx8-1.css": "b02022f0811de08b"
+    "src/styles/generated/templates/tpl-mwzigfx8-1.css": "2302afc7f4dda60c"
   }
 }
