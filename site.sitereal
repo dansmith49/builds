@@ -1415,6 +1415,128 @@
               "classes": [
                 "gallery-wrapper"
               ]
+            },
+            {
+              "id": "div-mx4umczc-72",
+              "tag": "div",
+              "attrs": {
+                "role": "dialog",
+                "aria-label": "Lightbox"
+              },
+              "children": [
+                {
+                  "id": "r-div-b",
+                  "tag": "div",
+                  "classes": [
+                    "lightbox-description"
+                  ],
+                  "attrs": {
+                    "id": "lightbox-description",
+                    "aria-live": "polite"
+                  }
+                },
+                {
+                  "id": "r-button-c",
+                  "tag": "button",
+                  "classes": [
+                    "close"
+                  ],
+                  "attrs": {
+                    "aria-label": "Close lightbox"
+                  },
+                  "text": "×"
+                },
+                {
+                  "id": "r-div-d",
+                  "tag": "div",
+                  "classes": [
+                    "lightbox-media-wrapper"
+                  ],
+                  "children": [
+                    {
+                      "id": "r-img-e",
+                      "tag": "img",
+                      "classes": [
+                        "lightbox-content"
+                      ],
+                      "attrs": {
+                        "src": "",
+                        "alt": "",
+                        "decoding": "async"
+                      }
+                    },
+                    {
+                      "id": "r-video-f",
+                      "tag": "video",
+                      "classes": [
+                        "lightbox-video"
+                      ],
+                      "attrs": {
+                        "playsinline": "playsinline",
+                        "controls": "controls"
+                      }
+                    },
+                    {
+                      "id": "r-iframe-g",
+                      "tag": "iframe",
+                      "classes": [
+                        "lightbox-youtube"
+                      ],
+                      "attrs": {
+                        "src": "",
+                        "frameborder": "0",
+                        "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                        "allowfullscreen": "allowfullscreen"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "r-button-h",
+                  "tag": "button",
+                  "classes": [
+                    "nav",
+                    "prev"
+                  ],
+                  "attrs": {
+                    "aria-label": "Previous"
+                  },
+                  "children": [
+                    {
+                      "id": "r-span-i",
+                      "tag": "span",
+                      "classes": [
+                        "sr-only"
+                      ],
+                      "text": "Previous"
+                    }
+                  ]
+                },
+                {
+                  "id": "r-button-j",
+                  "tag": "button",
+                  "classes": [
+                    "nav",
+                    "next"
+                  ],
+                  "attrs": {
+                    "aria-label": "Next"
+                  },
+                  "children": [
+                    {
+                      "id": "r-span-k",
+                      "tag": "span",
+                      "classes": [
+                        "sr-only"
+                      ],
+                      "text": "Next"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                "lightbox"
+              ]
             }
           ],
           "classes": [
@@ -1847,7 +1969,7 @@
     "src/layouts/MainLayout.astro": "10fa562c003d16d6",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "d22a8f60aa181678",
-    "src/pages/gallery.astro": "f7f86d9ddbdeb67d",
+    "src/pages/gallery.astro": "b356178a7a151e67+",
     "src/pages/index.astro": "bc5981e2aef93186",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",

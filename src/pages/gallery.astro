@@ -29,6 +29,34 @@ import '../styles/generated/templates/tpl-mwzigfx8-1.css';
           </li>
         </ul>
       </div>
+      <div role="dialog" aria-label="Lightbox" class="lightbox">
+  <div
+    id="lightbox-description"
+    aria-live="polite"
+    class="lightbox-description"
+  ></div>
+  <button aria-label="Close lightbox" class="close">×</button>
+  <div class="lightbox-media-wrapper">
+    <img src="" alt="" decoding="async" class="lightbox-content" /><video
+      playsinline="playsinline"
+      controls="controls"
+      class="lightbox-video"
+    ></video
+    ><iframe
+      src=""
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen="allowfullscreen"
+      class="lightbox-youtube"
+    ></iframe>
+  </div>
+  <button aria-label="Previous" class="nav prev">
+    <span class="sr-only">Previous</span></button
+  ><button aria-label="Next" class="nav next">
+    <span class="sr-only">Next</span>
+  </button>
+</div>
+
     </section>
   </MainLayout>
   <script is:inline src="/scripts/nav.js" defer></script>
