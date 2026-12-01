@@ -1,7 +1,8 @@
 ---
+import SiterealImage from '../components/sitereal/Image.astro';
 ---
 <li class="gallery-item__wrapper" builder-data-element="flex">
   <figure class="gallery-item" builder-data-element="figure">
-    <slot />
+    <img class="gallery-item__media" builder-data-element="image" src="{props.src}" alt="" sizes="100vw" />
   </figure>
 </li>
