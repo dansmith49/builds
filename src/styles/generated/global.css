@@ -91,17 +91,7 @@
   padding: 10px 0 0 0;
   flex-direction: column;
   text-align: left;
-  & h2 a {
-    font-weight: 500;
-    line-height: 1em;
-    text-decoration: none;
-  }
-  & a {
-    text-decoration: none;
-  }
-  & .categories__excerpt-wrapper {
-    padding: 20px 0 0 0;
-  }
+  dding: 20px 0 0 0;
 }
 
 .categories__content-header--new {
@@ -183,4 +173,18 @@
   &:not(:last-child)::after {
     content: ", ";
   }
+}
+
+.categories__content-title {
+  font-size: var(--h3);
+  font-weight: 500;
+  line-height: 1em;
+  text-decoration: none;
+  & a {
+    text-decoration: none;
+  }
+}
+
+.categories__excerpt-wrapper {
+  padding: 20px 0 0 0;
 }
