@@ -2,6 +2,8 @@
 interface Props {
   src?: string;
   alt?: string;
+  description?: string;
+  showDescription?: boolean;
   caption?: string;
   showCaption?: boolean;
 }
@@ -9,11 +11,14 @@ interface Props {
 const {
   src = "",
   alt = "",
+  description = "",
+  showDescription = false,
   caption = "",
   showCaption = false
 } = Astro.props;
 
-const props = { src, alt, caption, showCaption };
+const props = { src, alt, description, showDescription, caption, showCaption };
+const hasDescription = props.showDescription && props.description.trim() !== "";
 const hasCaption = props.showCaption && props.caption.trim() !== "";
 ---
 <li class="gallery-item__wrapper" builder-data-element="flex">

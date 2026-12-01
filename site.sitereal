@@ -786,6 +786,16 @@
           "value": ""
         },
         {
+          "name": "description",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "name": "showDescription",
+          "type": "boolean",
+          "value": "false"
+        },
+        {
           "name": "caption",
           "type": "text",
           "value": ""
@@ -2169,7 +2179,7 @@
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
-    "src/components/GalleryItem.astro": "2e83fb29516147c7*1861480930141619",
+    "src/components/GalleryItem.astro": "e63c7dccf7d2596f*f42309c7dd4cc0de",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "d373057a44908a64",
