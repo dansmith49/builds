@@ -723,15 +723,6 @@
       "name": "Gallery Item",
       "root": [
         {
-          "id": "r-code-5x",
-          "tag": "astro-code",
-          "attrs": {
-            "builder-data-element": "code"
-          },
-          "children": [],
-          "html": "import SiterealImage from '../components/sitereal/Image.astro';\n---\n"
-        },
-        {
           "id": "li-mx4w0vvg-99",
           "tag": "li",
           "attrs": {
@@ -746,17 +737,13 @@
               },
               "children": [
                 {
-                  "id": "img-mx4xfi22-107",
-                  "tag": "img",
+                  "id": "r-code-87",
+                  "tag": "astro-code",
                   "attrs": {
-                    "builder-data-element": "image",
-                    "src": "{props.src}",
-                    "alt": "",
-                    "sizes": "100vw"
+                    "builder-data-element": "code"
                   },
-                  "classes": [
-                    "gallery-item__media"
-                  ]
+                  "children": [],
+                  "html": "{props.src && (\n      <img\n        class=\"gallery-item__media\"\n        builder-data-element=\"image\"\n        src={props.src}\n        alt={props.alt}\n        sizes=\"(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw\"\n        loading=\"lazy\"\n        decoding=\"async\"\n      />\n    )}"
                 }
               ],
               "classes": [
@@ -776,6 +763,18 @@
           "id": "cmpcss-sheet-mx4xfarw-5",
           "name": "Gallery Item",
           "rules": []
+        }
+      ],
+      "props": [
+        {
+          "name": "src",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "name": "alt",
+          "type": "text",
+          "value": ""
         }
       ]
     },
@@ -2116,7 +2115,7 @@
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
-    "src/components/GalleryItem.astro": "3f7fbc06557e4950*ad43b3b1637100da",
+    "src/components/GalleryItem.astro": "ebcb9fe3f5a922df+",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "d373057a44908a64",

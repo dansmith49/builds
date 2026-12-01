@@ -1,12 +1,24 @@
 ---
-interface Props { src?: string; }
-const props = { src };
-const { imagesrc } = Astro.props;
----
-import SiterealImage from '../components/sitereal/Image.astro';
+interface Props {
+  src?: string;
+  alt?: string;
+}
+
+const { src = "", alt = "" } = Astro.props;
+const props = { src, alt };
 ---
 <li class="gallery-item__wrapper" builder-data-element="flex">
   <figure class="gallery-item" builder-data-element="figure">
-    <img class="gallery-item__media" builder-data-element="image" src="{props.src}" alt="" sizes="100vw" />
+    {props.src && (
+      <img
+        class="gallery-item__media"
+        builder-data-element="image"
+        src={props.src}
+        alt={props.alt}
+        sizes="(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw"
+        loading="lazy"
+        decoding="async"
+      />
+    )}
   </figure>
 </li>
