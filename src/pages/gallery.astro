@@ -3,7 +3,6 @@ import Base from '../layouts/PlainBase.astro';
 import MainLayout from '../layouts/MainLayout.astro';
 import GalleryGridFour from '../components/GalleryGridFour.astro';
 import GalleryItem from '../components/GalleryItem.astro';
-import GalleryItemImage from '../components/GalleryItemImage.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mwzigfx8-1.css';
@@ -21,9 +20,7 @@ import '../styles/generated/templates/tpl-mwzigfx8-1.css';
       </div>
     </section>
     <GalleryGridFour>
-      <GalleryItem>
-        <GalleryItemImage src="/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp" />
-      </GalleryItem>
+      <GalleryItem src="/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp" />
     </GalleryGridFour>
   </MainLayout>
   <script is:inline src="/scripts/nav.js" defer></script>
