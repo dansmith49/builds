@@ -196,3 +196,8 @@
   line-height: var(--heading-line-height);
   letter-spacing: var(--heading-letter-spacing);
 }
+
+.gallery-grid {
+  max-width: 1366px;
+  margin: 0 auto;
+}
