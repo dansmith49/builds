@@ -2,11 +2,11 @@
 
 /* Fonts */
 @font-face {
-  font-family: 'Drawntastic';
-  font-style: italic;
+  font-family: 'DrawntasticBold';
+  font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url('/fonts/drawntastic/700i.woff2') format('woff2');
+  src: url('/fonts/drawntasticbold/700.woff2') format('woff2');
 }
 
 /* Variables */
@@ -547,7 +547,7 @@
 
 :where(h1) {
   font-size: var(--h1);
-  font-family: 'Drawntastic', sans-serif;
+  font-family: 'DrawntasticBold', sans-serif;
 }
 
 :where(h2) {

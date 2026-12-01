@@ -1,0 +1,1656 @@
+{
+  "format": "sitereal",
+  "version": 2,
+  "site": {
+    "name": "theodore",
+    "lang": "en-CA",
+    "favicon": "/favicon.svg",
+    "seo": {
+      "sitemap": true,
+      "robots": true
+    },
+    "hosting": {
+      "actions": {
+        "github": true,
+        "host": true
+      },
+      "how": "upload",
+      "target": "apache",
+      "link": {
+        "host": "ftp",
+        "account": {
+          "id": "su941923@access-5021641931.webspace-host.com",
+          "name": "su941923@access-5021641931.webspace-host.com"
+        },
+        "protocol": "sftp",
+        "server": "access-5021641931.webspace-host.com",
+        "user": "su941923",
+        "folder": "/public/staging",
+        "auth": "password"
+      }
+    },
+    "url": "https://staging.natterings.ca"
+  },
+  "addons": {},
+  "framework": {
+    "enabled": true,
+    "config": {
+      "modules": {},
+      "colors": {
+        "primary": {
+          "hex": "#5b8cff",
+          "on": true
+        },
+        "secondary": {
+          "hex": "#22c55e",
+          "on": false
+        },
+        "tertiary": {
+          "hex": "#a855f7",
+          "on": false
+        },
+        "accent": {
+          "hex": "#ff6a3d",
+          "on": true
+        },
+        "base": {
+          "hex": "#0e1220",
+          "on": true
+        },
+        "neutral": {
+          "hex": "#0b0b0d",
+          "on": true
+        },
+        "success": {
+          "hex": "#22c55e",
+          "on": false
+        },
+        "warning": {
+          "hex": "#f59e0b",
+          "on": false
+        },
+        "info": {
+          "hex": "#3b82f6",
+          "on": false
+        },
+        "danger": {
+          "hex": "#ef4444",
+          "on": false
+        },
+        "white": {
+          "hex": "#ffffff",
+          "on": true
+        },
+        "black": {
+          "hex": "#000000",
+          "on": true
+        }
+      },
+      "unifiedLightness": null,
+      "transparencyVars": true,
+      "shadeVars": true,
+      "shadeStops": {
+        "ultraLight": 95,
+        "light": 85,
+        "medium": 50,
+        "dark": 25,
+        "ultraDark": 10,
+        "hover": -8
+      },
+      "minVw": 375,
+      "maxVw": 1440,
+      "rootFontSize": 100,
+      "typeMinSize": 16,
+      "typeMinRatio": 1.2,
+      "typeMaxSize": 18,
+      "typeMaxRatio": 1.25,
+      "headingMinSize": 18,
+      "headingMinRatio": 1.25,
+      "headingMaxSize": 20,
+      "headingMaxRatio": 1.333,
+      "sizeOverrides": {},
+      "colorOverrides": {},
+      "headingFont": "system-ui, sans-serif",
+      "textFont": "system-ui, sans-serif",
+      "textSize": "var(--text-m)",
+      "textColor": "var(--base-400)",
+      "textWeight": 400,
+      "textLineHeight": "1.6",
+      "headingWeight": 700,
+      "headingLineHeight": "1.1",
+      "headingColor": "var(--base-400)",
+      "spaceMinSize": 16,
+      "spaceMinRatio": 1.5,
+      "spaceMaxSize": 24,
+      "spaceMaxRatio": 1.5,
+      "sectionMinSize": 48,
+      "sectionMinRatio": 1.5,
+      "sectionMaxSize": 80,
+      "sectionMaxRatio": 1.5,
+      "contentWidth": "80rem",
+      "containerSpacing": "var(--space-l)",
+      "contentSpacing": "var(--space-m)",
+      "layoutFluid": false,
+      "contentWidthMin": 640,
+      "contentWidthMax": 1280,
+      "borderWidth": "1px",
+      "borderLight": "var(--neutral-200)",
+      "borderDark": "var(--neutral-400)",
+      "elementStyles": {},
+      "buttons": {
+        "baseClass": "btn",
+        "tokens": {},
+        "variants": [
+          {
+            "id": "primary",
+            "label": "Primary",
+            "kind": "color",
+            "color": "primary",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "secondary",
+            "label": "Secondary",
+            "kind": "color",
+            "color": "secondary",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "tertiary",
+            "label": "Tertiary",
+            "kind": "color",
+            "color": "tertiary",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "accent",
+            "label": "Accent",
+            "kind": "color",
+            "color": "accent",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "base",
+            "label": "Base",
+            "kind": "color",
+            "color": "base",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "neutral",
+            "label": "Neutral",
+            "kind": "color",
+            "color": "neutral",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "success",
+            "label": "Success",
+            "kind": "color",
+            "color": "success",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "warning",
+            "label": "Warning",
+            "kind": "color",
+            "color": "warning",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "info",
+            "label": "Info",
+            "kind": "color",
+            "color": "info",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "danger",
+            "label": "Danger",
+            "kind": "color",
+            "color": "danger",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "white",
+            "label": "White",
+            "kind": "color",
+            "color": "white",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "black",
+            "label": "Black",
+            "kind": "color",
+            "color": "black",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "theme",
+            "label": "Theme",
+            "kind": "color",
+            "color": "primary",
+            "themed": true,
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "outline",
+            "label": "Outline",
+            "kind": "style",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "background": "transparent",
+              "text-color": "var(--btn-tone)",
+              "border-color": "var(--btn-tone)",
+              "background-hover": "var(--btn-tone)",
+              "text-color-hover": "var(--btn-tone-contrast)",
+              "border-color-hover": "var(--btn-tone)",
+              "shadow": "none"
+            }
+          },
+          {
+            "id": "soft",
+            "label": "Soft",
+            "kind": "style",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "background": "var(--btn-tone-soft)",
+              "text-color": "var(--btn-tone)",
+              "border-color": "transparent",
+              "background-hover": "var(--btn-tone)",
+              "text-color-hover": "var(--btn-tone-contrast)",
+              "shadow": "none"
+            }
+          },
+          {
+            "id": "text",
+            "label": "Text",
+            "kind": "style",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "background": "transparent",
+              "text-color": "var(--btn-tone)",
+              "border-color": "transparent",
+              "background-hover": "var(--btn-tone-soft)",
+              "text-color-hover": "var(--btn-tone-hover)",
+              "border-color-hover": "transparent",
+              "shadow": "none",
+              "padding-inline": "0.4em"
+            }
+          },
+          {
+            "id": "pill",
+            "label": "Pill",
+            "kind": "style",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "border-radius": "999px"
+            }
+          },
+          {
+            "id": "block",
+            "label": "Full width",
+            "kind": "style",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "width": "100%"
+            }
+          },
+          {
+            "id": "xs",
+            "label": "Extra small",
+            "kind": "size",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "font-size": "var(--text-xs)",
+              "padding-block": "0.5em",
+              "padding-inline": "0.9em"
+            }
+          },
+          {
+            "id": "s",
+            "label": "Small",
+            "kind": "size",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "font-size": "var(--text-s)",
+              "padding-block": "0.65em",
+              "padding-inline": "1.1em"
+            }
+          },
+          {
+            "id": "l",
+            "label": "Large",
+            "kind": "size",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "font-size": "var(--text-l)",
+              "padding-block": "0.9em",
+              "padding-inline": "1.6em"
+            }
+          },
+          {
+            "id": "xl",
+            "label": "Extra large",
+            "kind": "size",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "font-size": "var(--text-xl)",
+              "padding-block": "1em",
+              "padding-inline": "2em"
+            }
+          }
+        ]
+      },
+      "bodyBg": "var(--white)",
+      "radius": "8px",
+      "imageRadius": "0px",
+      "shadowStrength": 0.18,
+      "motionDuration": 700,
+      "motionEase": "smooth",
+      "motionDistance": "32px",
+      "motionStagger": 90,
+      "motionPerspective": "900px",
+      "textures": [],
+      "themes": [],
+      "headingSteps": {
+        "h1": {
+          "font": "'Drawntastic', sans-serif"
+        }
+      }
+    }
+  },
+  "variables": [
+    {
+      "id": "var-mx0zbdfy-2",
+      "name": "grid-1-3",
+      "slug": "grid-1-3",
+      "type": "text",
+      "value": "minmax(0, 1fr) minmax(0, 3fr);"
+    }
+  ],
+  "styles": [
+    {
+      "id": "glob-sheet-mwziic7p-3",
+      "name": "Global",
+      "rules": [
+        {
+          "selector": ".hero-section",
+          "css": "padding-block: 0px;\npadding-inline: 0px;"
+        },
+        {
+          "selector": ".hero-wrapper",
+          "css": "inline-size: 100%;\nmax-inline-size: 100%;"
+        },
+        {
+          "selector": ".hero-block",
+          "css": "position: relative;"
+        },
+        {
+          "selector": ".hero-media",
+          "css": "object-fit: cover;\nwidth: 100%;\nheight: 340px;\nobject-position: 0% 50%;"
+        },
+        {
+          "selector": ".hero-text-box",
+          "css": "font-weight: 600;\nbackground-color: color-mix(in oklch, var(--neutral) 50%, transparent);\nposition: absolute;\ntop: 0;\nleft: 0;\nright: 0;\nbottom: 0;\npadding: var(--space-xxl);\ncolor: var(--white);\ndisplay: flex;\nalign-items: center;\njustify-content: center;\ntext-align: center;\nborder-radius: calc(var(--radius) / 2);\n& .hero-text__content--title {\n  font-size: clamp(2.4rem, 1.912vw + 1.788rem, 4.4rem);\n  font-family: Drawntastic, no-serif;\n  line-height: 1em;\n}\n& .hero-text__content--tagline {\n  font-size: clamp(1.8rem, 0.574vw + 1.616rem, 2.4rem);\n  font-family: Atkinson-Hyperlegible, no-serif;\n  font-weight: 500;\n  line-height: 1em;\n}"
+        },
+        {
+          "selector": ".categories__card",
+          "css": "will-change: transform;\nmax-inline-size: 95%;\ndisplay: grid;\npadding-block-end: 20px;\npadding-inline-start: 20px;\ngap: 0px;\n@media (width >= 481px) {\n  grid-template-columns: var(--grid-1-3);\n  gap: calc(var(--grid-gap) / 2);\n  flex-grow: 1;\n}"
+        },
+        {
+          "selector": ".categories__card--newest",
+          "css": "position: relative;\n&::after {\n  content: '';\n  position: absolute;\n  left: 0;\n  bottom: 0;\n  width: 100%;\n  height: 1px;\n  margin: 0 0;\n  background: -webkit-gradient(linear, 0 0, 100% 0, from(rgba(0, 0, 0, 0)), color-stop(0.5, #333333), to(rgba(0, 0, 0, 0)));\n  /*    background: -webkit-linear-gradient(left, rgba(0, 0, 0, 0), #333333, rgba(0, 0, 0, 0));\n    background: -moz-linear-gradient(left, rgba(0, 0, 0, 0), #333333, rgba(0, 0, 0, 0));\n    background: -o-linear-gradient(left, rgba(0, 0, 0, 0), #333333, rgba(0, 0, 0, 0));   */\n}\n&:hover {\n  translate: -0.5em 0;\n  transition: all 0.25s ease-in-out;\n}"
+        },
+        {
+          "selector": ".categories__content-wrapper",
+          "css": "order: 1;\ngap: 0;\npadding: 10px 0 0 0;\nflex-direction: column;\ntext-align: left;\npadding: 20px 0 0 0;"
+        },
+        {
+          "selector": ".categories__content-header--new",
+          "css": "font-size: clamp(1rem, 1.53vw + 0.694rem, 2rem);\nline-height: 1em;\npadding-block-end: 0px;"
+        },
+        {
+          "selector": ".categories__date-categories-wrapper",
+          "css": "display: flex;\nflex-direction: row;\nalign-items: center;\ninline-size: 100%;\ngap: 0px;\n& span, & a {\n  font-size: clamp(0.6rem, 0.306vw + 0.539rem, 0.8rem);\n  text-decoration: none;\n}\n@media (inline-size < 768px) {\n  flex-direction: column;\n  align-items: start;\n  line-height: 1em;\n}"
+        },
+        {
+          "selector": ".categories__date-cat-item",
+          "css": "display: flex;\nflex-direction: row;\nalign-items: center;\nflex-basis: content;\ngap: 10px;\n& > span {\n  padding-inline-start: 5px;\n}\n&:nth-child(2) {\n  padding-inline: 8px;\n}\n@media (inline-size < 768px) {\n  &:nth-child(2) {\n    display: none;\n  }\n}"
+        },
+        {
+          "selector": ".categories__media-wrapper",
+          "css": "order: 0;\nposition: relative;\naspect-ratio: 1;\noverflow: hidden;\nborder: 5px solid transparent;"
+        },
+        {
+          "selector": ".categories__media",
+          "css": "border-radius: var(--radius);\nposition: absolute;\ninset: 0;\nwidth: 100%;\nheight: 100%;\nobject-fit: cover;\noverflow: hidden;\nborder-radius: 10px;"
+        },
+        {
+          "selector": ".categories__grid",
+          "css": "  display: grid; justify-items: stretch;"
+        },
+        {
+          "selector": ".categories-card__container",
+          "css": "flex-direction: column; text-align: center;"
+        },
+        {
+          "selector": ".categories__calendar-svg",
+          "css": "width: clamp(0.675rem, 0.306vw + 0.614rem, 0.875rem);\nheight: clamp(0.675rem, 0.306vw + 0.614rem, 0.875rem);"
+        },
+        {
+          "selector": ".people__item",
+          "css": "text-transform: capitalize;\n&:not(:last-child)::after {\n  content: \", \";\n}"
+        },
+        {
+          "selector": ".categories__content-title",
+          "css": "font-size: var(--h3);\nfont-weight: 500;\nline-height: 1em;\ntext-decoration: none;\n& a {\n  text-decoration: none;\n}"
+        },
+        {
+          "selector": ".categories__excerpt-wrapper",
+          "css": "padding: 20px 0 0 0;"
+        }
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "family": "Drawntastic",
+      "slug": "drawntastic",
+      "weights": [
+        "700"
+      ],
+      "files": 1,
+      "custom": true
+    }
+  ],
+  "icons": [],
+  "components": [],
+  "templates": [
+    {
+      "id": "tpl-mwzigfx8-1",
+      "name": "Main",
+      "root": [
+        {
+          "id": "section-mwzja06u-33",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mwzja06u-34",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "div-mwzjesu2-65",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "figure-mwzjfrcn-67",
+                      "tag": "figure",
+                      "attrs": {
+                        "builder-data-element": "figure"
+                      },
+                      "children": [
+                        {
+                          "id": "img-mwzjfrcn-66",
+                          "tag": "img",
+                          "attrs": {
+                            "builder-data-element": "image",
+                            "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp",
+                            "alt": "",
+                            "data-image-widths": "auto",
+                            "sizes": "100vw"
+                          },
+                          "classes": [
+                            "hero-media"
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "hero-media__wrapper"
+                      ]
+                    },
+                    {
+                      "id": "div-mwzjlv53-68",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "p-mwzjxlep-108",
+                          "tag": "p",
+                          "attrs": {
+                            "builder-data-element": "text"
+                          },
+                          "text": "Pinckard &amp; Smith Family",
+                          "classes": [
+                            "hero-text__content--title"
+                          ]
+                        },
+                        {
+                          "id": "p-mwzjxpbv-109",
+                          "tag": "p",
+                          "attrs": {
+                            "builder-data-element": "text"
+                          },
+                          "text": "What's happening with our family!",
+                          "classes": [
+                            "hero-text__content--tagline"
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "hero-text-box"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "hero-block"
+                  ]
+                }
+              ],
+              "classes": [
+                "hero-wrapper"
+              ]
+            },
+            {
+              "id": "div-mx2opsrg-11",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "nav-mwzjaugn-35",
+                  "tag": "nav",
+                  "attrs": {
+                    "builder-data-element": "nav",
+                    "aria-label": "Main",
+                    "data-nav-part": "nav"
+                  },
+                  "children": [
+                    {
+                      "id": "button-mwzjaugn-36",
+                      "tag": "button",
+                      "attrs": {
+                        "builder-data-element": "nav-toggle",
+                        "type": "button",
+                        "aria-expanded": "false",
+                        "aria-label": "Menu",
+                        "data-nav-part": "toggle"
+                      },
+                      "children": [
+                        {
+                          "id": "span-mwzjaugn-37",
+                          "tag": "span",
+                          "attrs": {
+                            "builder-data-element": "nav-burger",
+                            "aria-hidden": "true",
+                            "data-nav-part": "burger"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "div-mwzjaugn-38",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "nav-scrim",
+                        "data-nav-part": "scrim"
+                      }
+                    },
+                    {
+                      "id": "div-mwzjaugn-39",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "nav-panel",
+                        "data-nav-part": "panel"
+                      },
+                      "children": [
+                        {
+                          "id": "ul-mwzjaugn-40",
+                          "tag": "ul",
+                          "attrs": {
+                            "builder-data-element": "nav-list",
+                            "data-nav-part": "list"
+                          },
+                          "children": [
+                            {
+                              "id": "li-mwzjaugn-41",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mwzjaugn-43",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "/",
+                                    "data-nav-part": "link"
+                                  },
+                                  "text": "Home"
+                                }
+                              ],
+                              "name": "Nav Home"
+                            },
+                            {
+                              "id": "li-mwzjaugn-57",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mwzjaugn-59",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "/gallery",
+                                    "data-nav-part": "link"
+                                  },
+                                  "text": "Gallery"
+                                }
+                              ],
+                              "name": "Nav Gallery"
+                            },
+                            {
+                              "id": "li-mwzjaugn-44",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-dropdown",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "button-mwzjaugn-45",
+                                  "tag": "button",
+                                  "attrs": {
+                                    "builder-data-element": "nav-trigger",
+                                    "type": "button",
+                                    "aria-expanded": "false",
+                                    "data-nav-part": "trigger"
+                                  },
+                                  "text": "Early",
+                                  "children": [
+                                    {
+                                      "id": "svg-mwzjaugn-46",
+                                      "tag": "svg",
+                                      "attrs": {
+                                        "builder-data-element": "nav-caret",
+                                        "xmlns": "http://www.w3.org/2000/svg",
+                                        "viewBox": "0 0 24 24",
+                                        "fill": "none",
+                                        "stroke": "currentColor",
+                                        "stroke-width": "2",
+                                        "stroke-linecap": "round",
+                                        "stroke-linejoin": "round",
+                                        "aria-hidden": "true",
+                                        "focusable": "false",
+                                        "data-nav-part": "caret"
+                                      },
+                                      "html": "<path d=\"m6 9 6 6 6-6\" />"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "ul-mwzjaugn-47",
+                                  "tag": "ul",
+                                  "attrs": {
+                                    "builder-data-element": "nav-sub",
+                                    "data-nav-part": "sub"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "li-mwzjaugn-48",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mwzjaugn-50",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/design",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Design"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "li-mwzjaugn-51",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mwzjaugn-53",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/development",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Development"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "li-mwzjaugn-54",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mwzjaugn-56",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/consulting",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Consulting"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "name": "Nav Early dropdown"
+                            },
+                            {
+                              "id": "li-mwzjaugn-60",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mwzjaugn-62",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "/cemeteries",
+                                    "data-nav-part": "link"
+                                  },
+                                  "text": "Cemeteries"
+                                }
+                              ],
+                              "name": "Nav Cemeteries"
+                            },
+                            {
+                              "id": "li-mx2og66y-1",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-dropdown",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "button-mx2og66y-2",
+                                  "tag": "button",
+                                  "attrs": {
+                                    "builder-data-element": "nav-trigger",
+                                    "type": "button",
+                                    "aria-expanded": "false",
+                                    "data-nav-part": "trigger"
+                                  },
+                                  "text": "Archived",
+                                  "children": [
+                                    {
+                                      "id": "svg-mx2og66y-3",
+                                      "tag": "svg",
+                                      "attrs": {
+                                        "builder-data-element": "nav-caret",
+                                        "xmlns": "http://www.w3.org/2000/svg",
+                                        "viewBox": "0 0 24 24",
+                                        "fill": "none",
+                                        "stroke": "currentColor",
+                                        "stroke-width": "2",
+                                        "stroke-linecap": "round",
+                                        "stroke-linejoin": "round",
+                                        "aria-hidden": "true",
+                                        "focusable": "false",
+                                        "data-nav-part": "caret"
+                                      },
+                                      "html": "<path d=\"m6 9 6 6 6-6\" />"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "ul-mx2og66y-4",
+                                  "tag": "ul",
+                                  "attrs": {
+                                    "builder-data-element": "nav-sub",
+                                    "data-nav-part": "sub"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "li-mx2og66y-5",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mx2og66y-6",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/design",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Design"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "li-mx2og66y-7",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mx2og66y-8",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/development",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Development"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "li-mx2og66y-9",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mx2og66y-10",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/services/consulting",
+                                            "data-nav-part": "link"
+                                          },
+                                          "text": "Consulting"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "name": "Nav Archived dropdown"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                "site-nav__wrapper"
+              ]
+            }
+          ],
+          "name": "header",
+          "classes": [
+            "hero-section"
+          ]
+        },
+        {
+          "id": "main-mwzigfx8-1",
+          "tag": "main",
+          "attrs": {
+            "builder-data-element": "site-content",
+            "id": "main"
+          },
+          "children": [
+            {
+              "id": "page-content-mwzigfx8-2",
+              "tag": "page-content",
+              "attrs": {
+                "builder-data-element": "page-content"
+              },
+              "text": ""
+            }
+          ]
+        },
+        {
+          "id": "section-mwzjc1pl-63",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mwzjc1pl-64",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": []
+            }
+          ],
+          "name": "footer"
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "tpl-sheet-mwzj2wag-4",
+          "name": "Main",
+          "rules": [
+            {
+              "selector": ".hero-section",
+              "css": "padding-block: 0px;\npadding-inline: 0px;\ngap: 0;"
+            },
+            {
+              "selector": ".hero-wrapper",
+              "css": "inline-size: 100%;\nmax-inline-size: 100%;"
+            },
+            {
+              "selector": ".hero-block",
+              "css": "position: relative;"
+            },
+            {
+              "selector": ".hero-media",
+              "css": "object-fit: cover;\nwidth: 100%;\nheight: 340px;\nobject-position: 0% 50%;"
+            },
+            {
+              "selector": ".hero-text-box",
+              "css": "font-weight: 600;\nbackground-color: color-mix(in oklch, var(--neutral) 50%, transparent);\nposition: absolute;\ntop: 0;\nleft: 0;\nright: 0;\nbottom: 0;\npadding: var(--space-xxl);\ncolor: var(--white);\ndisplay: flex;\nalign-items: center;\njustify-content: center;\ntext-align: center;\nborder-radius: calc(var(--radius) / 2);\nflex-direction: column;\ngap: 5px;\n& .hero-text__content--title {\n  font-size: clamp(2.4rem, 1.912vw + 1.788rem, 4.4rem);\n  font-family: Drawntastic, no-serif;\n  line-height: 1em;\n}\n& .hero-text__content--tagline {\n  font-size: clamp(1.8rem, 0.574vw + 1.616rem, 2.4rem);\n  font-family: Atkinson-Hyperlegible, no-serif;\n  font-weight: 500;\n  line-height: 1em;\n}"
+            },
+            {
+              "selector": "[builder-data-element=\"nav\"]",
+              "css": "block-size: 54px; background: oklch(32.1% 0 0); color: white; align-self: center;"
+            },
+            {
+              "selector": ".site-nav__wrapper",
+              "css": "background: oklch(32.1% 0 0); max-inline-size: 100%;"
+            }
+          ]
+        }
+      ],
+      "applyTo": {
+        "all": true
+      }
+    },
+    {
+      "id": "tpl-mwzigfx8-2",
+      "name": "404",
+      "root": [
+        {
+          "id": "main-mwzigfx8-3",
+          "tag": "main",
+          "attrs": {
+            "builder-data-element": "site-content",
+            "id": "main"
+          },
+          "children": [
+            {
+              "id": "page-content-mwzigfx8-4",
+              "tag": "page-content",
+              "attrs": {
+                "builder-data-element": "page-content"
+              }
+            }
+          ]
+        }
+      ],
+      "stylesheets": [],
+      "applyTo": {
+        "routes": [
+          "404"
+        ]
+      }
+    }
+  ],
+  "popups": [],
+  "forms": {
+    "enabled": true,
+    "forms": []
+  },
+  "snippets": [],
+  "collections": {
+    "collections": [
+      {
+        "id": "pages",
+        "name": "Pages",
+        "slug": "pages",
+        "fields": [
+          {
+            "id": "title",
+            "name": "Title",
+            "type": "text",
+            "builtin": true
+          },
+          {
+            "id": "route",
+            "name": "Route",
+            "type": "text",
+            "builtin": true
+          }
+        ],
+        "items": [
+          {
+            "id": "index",
+            "status": "live",
+            "created": "2026-11-30T02:42:51.904Z",
+            "values": {
+              "title": "Home",
+              "route": "index"
+            }
+          },
+          {
+            "id": "news",
+            "status": "live",
+            "created": "2026-11-30T02:46:13.022Z",
+            "values": {
+              "title": "News",
+              "route": "news"
+            }
+          },
+          {
+            "id": "news/quebec-2026",
+            "status": "live",
+            "created": "2026-11-30T02:50:05.164Z",
+            "values": {
+              "title": "Quebec 2026",
+              "route": "news/quebec-2026"
+            }
+          },
+          {
+            "id": "news/beat-the-heat",
+            "status": "live",
+            "created": "2026-11-30T02:50:17.254Z",
+            "values": {
+              "title": "Beat the Heat",
+              "route": "news/beat-the-heat"
+            }
+          }
+        ],
+        "settings": {
+          "public": false,
+          "queryable": false,
+          "archive": false
+        }
+      }
+    ],
+    "taxonomies": []
+  },
+  "sources": [
+    {
+      "id": "srcf2ffjzw",
+      "name": "news",
+      "slug": "news",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/news.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "slug",
+          "type": "text"
+        },
+        {
+          "key": "title",
+          "type": "text"
+        },
+        {
+          "key": "excerpt",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "url"
+        },
+        {
+          "key": "featured_image",
+          "type": "image"
+        },
+        {
+          "key": "date",
+          "type": "date"
+        },
+        {
+          "key": "date_text",
+          "type": "text"
+        },
+        {
+          "key": "author",
+          "type": "text"
+        },
+        {
+          "key": "people",
+          "type": "list"
+        },
+        {
+          "key": "places",
+          "type": "list"
+        },
+        {
+          "key": "tags",
+          "type": "list"
+        }
+      ]
+    }
+  ],
+  "media": {
+    "collections": [
+      {
+        "id": "c-9f3uq2",
+        "name": "common"
+      }
+    ],
+    "assets": {
+      "favicon.svg": {
+        "collection": "c-9f3uq2"
+      },
+      "uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp": {
+        "collection": "c-9f3uq2"
+      },
+      "placeholder.svg": {
+        "collection": "c-9f3uq2"
+      },
+      "uploads/black-folder-open.svg": {
+        "collection": "c-9f3uq2"
+      },
+      "uploads/black-calendar.svg": {
+        "collection": "c-9f3uq2"
+      },
+      "uploads/favicon.png": {
+        "collection": "c-9f3uq2"
+      },
+      "uploads/white-calendar.svg": {
+        "collection": "c-9f3uq2"
+      },
+      "uploads/white-folder-open.svg": {
+        "collection": "c-9f3uq2"
+      },
+      "uploads/dot-filled.svg": {
+        "collection": "c-9f3uq2"
+      },
+      "uploads/calendar.svg": {
+        "collection": "c-9f3uq2"
+      }
+    }
+  },
+  "pages": {
+    "index": {
+      "route": "index",
+      "title": "Home",
+      "root": [
+        {
+          "id": "section-mx10t6ql-6798",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mx10t6ql-6799",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h2-mwzkbuay-119",
+                  "tag": "h2",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Family News",
+                  "classes": []
+                },
+                {
+                  "id": "div-mx0rxjig-28",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex"
+                  },
+                  "children": [
+                    {
+                      "id": "loop-mx0pjcko-1",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mx0rznce-65",
+                          "tag": "article",
+                          "attrs": {
+                            "builder-data-element": "flex"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mx0t4zrw-415",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mx42p90p-2152",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "link",
+                                    "href": "{item.permalink}"
+                                  },
+                                  "text": "{item.title}",
+                                  "classes": [
+                                    "categories__content-title"
+                                  ],
+                                  "name": "Content Header /w Link"
+                                },
+                                {
+                                  "id": "div-mx0tau55-1703",
+                                  "tag": "div",
+                                  "attrs": {
+                                    "builder-data-element": "flex"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "div-mx0s2cvo-498",
+                                      "tag": "div",
+                                      "attrs": {
+                                        "builder-data-element": "div"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "div-mx0s3x2k-814",
+                                          "tag": "div",
+                                          "attrs": {
+                                            "builder-data-element": "flex"
+                                          },
+                                          "children": [
+                                            {
+                                              "id": "div-mx0s572n-1130",
+                                              "tag": "div",
+                                              "attrs": {
+                                                "builder-data-element": "flex"
+                                              },
+                                              "children": [
+                                                {
+                                                  "id": "svg-mx0s5qc8-1320",
+                                                  "tag": "svg",
+                                                  "attrs": {
+                                                    "builder-data-element": "svg",
+                                                    "xmlns": "http://www.w3.org/2000/svg",
+                                                    "version": "1.1",
+                                                    "viewBox": "0 0 511.634 511.634",
+                                                    "style": "enable-background:new 0 0 511.634 511.634",
+                                                    "xml:space": "preserve"
+                                                  },
+                                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M482.513 83.942c-7.225-7.233-15.797-10.85-25.694-10.85h-36.541v-27.41c0-12.56-4.477-23.315-13.422-32.261C397.906 4.475 387.157 0 374.591 0h-18.268c-12.565 0-23.318 4.475-32.264 13.422-8.949 8.945-13.422 19.701-13.422 32.261v27.41h-109.63v-27.41c0-12.56-4.475-23.315-13.422-32.261C178.64 4.475 167.886 0 155.321 0H137.05c-12.562 0-23.317 4.475-32.264 13.422-8.945 8.945-13.421 19.701-13.421 32.261v27.41H54.823c-9.9 0-18.464 3.617-25.697 10.85-7.233 7.232-10.85 15.8-10.85 25.697v365.453c0 9.89 3.617 18.456 10.85 25.693 7.232 7.231 15.796 10.849 25.697 10.849h401.989c9.897 0 18.47-3.617 25.694-10.849 7.234-7.234 10.852-15.804 10.852-25.693V109.639c-.001-9.9-3.615-18.464-10.845-25.697zM137.047 475.088H54.823v-82.23h82.224v82.23zm0-100.498H54.823v-91.358h82.224v91.358zm0-109.639H54.823v-82.223h82.224v82.223zm-6.42-130.618c-1.809-1.809-2.712-3.946-2.712-6.423V45.686c0-2.474.903-4.617 2.712-6.423 1.809-1.809 3.946-2.712 6.423-2.712h18.271c2.474 0 4.617.903 6.423 2.712 1.809 1.807 2.714 3.949 2.714 6.423v82.224c0 2.478-.909 4.615-2.714 6.423-1.807 1.809-3.946 2.712-6.423 2.712H137.05c-2.474.001-4.614-.903-6.423-2.712zm116.056 340.755h-91.365v-82.23h91.365v82.23zm0-100.498h-91.365v-91.358h91.365v91.358zm0-109.639h-91.365v-82.223h91.365v82.223zm109.64 210.137h-91.364v-82.23h91.364v82.23zm0-100.498h-91.364v-91.358h91.364v91.358zm0-109.639h-91.364v-82.223h91.364v82.223zm-6.427-130.618c-1.807-1.809-2.707-3.946-2.707-6.423V45.686c0-2.474.9-4.617 2.707-6.423 1.808-1.809 3.949-2.712 6.427-2.712h18.268c2.478 0 4.617.903 6.427 2.712 1.808 1.807 2.707 3.949 2.707 6.423v82.224c0 2.478-.903 4.615-2.707 6.423-1.807 1.809-3.949 2.712-6.427 2.712h-18.268c-2.477.001-4.626-.903-6.427-2.712zm106.916 340.755h-82.228v-82.23h82.228v82.23zm0-100.498h-82.228v-91.358h82.228v91.358zm0-109.639h-82.228v-82.223h82.228v82.223z\"/>",
+                                                  "classes": [
+                                                    "categories__calendar-svg"
+                                                  ]
+                                                },
+                                                {
+                                                  "id": "p-mx0s5vtp-1438",
+                                                  "tag": "p",
+                                                  "attrs": {
+                                                    "builder-data-element": "text"
+                                                  },
+                                                  "text": "{item.date_text}"
+                                                }
+                                              ],
+                                              "classes": [
+                                                "categories__date-cat-item"
+                                              ]
+                                            }
+                                          ],
+                                          "name": "Date Wrapper",
+                                          "classes": [
+                                            "categories__date-categories-wrapper"
+                                          ]
+                                        }
+                                      ],
+                                      "name": "dateCat Item",
+                                      "classes": [
+                                        "categories__date-cat-item"
+                                      ]
+                                    },
+                                    {
+                                      "id": "div-mx19i6ke-9736",
+                                      "tag": "div",
+                                      "attrs": {
+                                        "builder-data-element": "div"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "div-mx19i6ke-9737",
+                                          "tag": "div",
+                                          "attrs": {
+                                            "builder-data-element": "flex"
+                                          },
+                                          "children": [
+                                            {
+                                              "id": "div-mx19i6ke-9738",
+                                              "tag": "div",
+                                              "attrs": {
+                                                "builder-data-element": "flex"
+                                              },
+                                              "children": [
+                                                {
+                                                  "id": "svg-mx19i6ke-9739",
+                                                  "tag": "svg",
+                                                  "attrs": {
+                                                    "builder-data-element": "svg",
+                                                    "xmlns": "http://www.w3.org/2000/svg",
+                                                    "viewBox": "0 0 15 15"
+                                                  },
+                                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" d=\"M9.875 7.5a2.375 2.375 0 1 1-4.75 0a2.375 2.375 0 0 1 4.75 0Z\"/>",
+                                                  "classes": [
+                                                    "categories__calendar-svg"
+                                                  ]
+                                                }
+                                              ],
+                                              "classes": [
+                                                "categories__date-cat-item"
+                                              ]
+                                            }
+                                          ],
+                                          "name": "Date Wrapper",
+                                          "classes": [
+                                            "categories__date-categories-wrapper"
+                                          ]
+                                        }
+                                      ],
+                                      "name": "dateCat Item",
+                                      "classes": [
+                                        "categories__date-cat-item"
+                                      ]
+                                    },
+                                    {
+                                      "id": "div-mx19i9jn-9822",
+                                      "tag": "div",
+                                      "attrs": {
+                                        "builder-data-element": "div"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "div-mx19i9jn-9823",
+                                          "tag": "div",
+                                          "attrs": {
+                                            "builder-data-element": "flex"
+                                          },
+                                          "children": [
+                                            {
+                                              "id": "div-mx19i9jn-9824",
+                                              "tag": "div",
+                                              "attrs": {
+                                                "builder-data-element": "flex"
+                                              },
+                                              "children": [
+                                                {
+                                                  "id": "svg-mx19i9jn-9825",
+                                                  "tag": "svg",
+                                                  "attrs": {
+                                                    "builder-data-element": "svg",
+                                                    "xmlns": "http://www.w3.org/2000/svg",
+                                                    "viewBox": "0 0 20 20"
+                                                  },
+                                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"#000000\" d=\"M2.282 3.828c-.35.063-.566.189-.691.374a1.33 1.33 0 0 0-.225.841v11.718L.002 15.82V5.072A2.6 2.6 0 0 1 .45 3.474c.357-.53.929-.85 1.666-.966l.108-.008h3.56c.742.038 1.355.35 1.783.917c.387.51.472.91.484 1.639c.002.088.003.15.006.201c.046 0 .109-.003.193-.01h5.636l.101.008a2.6 2.6 0 0 1 1.489.724c.435.431.632 1.028.614 1.734v1.799h-1.364V7.698c.01-.39-.073-.639-.224-.789a1.21 1.21 0 0 0-.671-.333l-5.516-.003c-.854.08-1.504-.252-1.601-1.018a3.953 3.953 0 0 1-.027-.478c-.008-.475-.043-.642-.218-.873a.908.908 0 0 0-.72-.376H2.281Zm15.772 5.504c.831.014 1.46.304 1.77.908c.294.574.21 1.226-.18 1.91l-.054.08l-2.843 3.626c-.34.448-.73.818-1.172 1.106c-.483.316-1.088.49-1.851.538H2.016c-.633 0-1.13-.141-1.472-.477c-.42-.414-.589-.85-.531-1.394c.035-.338.169-.668.415-1.022l3.445-3.833c.538-.558 1.02-.94 1.465-1.147c.404-.187.888-.282 1.444-.294h11.272ZM7.012 10.66c-.476-.009-.839.051-1.088.166c-.265.123-.624.409-1.013.807l-3.376 3.749a.858.858 0 0 0-.165.383c-.015.139.003.186.143.323c.04.039.2.084.503.084l11.663.002c.494-.032.87-.14 1.136-.314c.308-.201.585-.464.84-.801l2.82-3.594c.17-.311.191-.508.128-.631c-.05-.098-.202-.168-.56-.174H7.012Z\"/>",
+                                                  "classes": [
+                                                    "categories__calendar-svg"
+                                                  ]
+                                                },
+                                                {
+                                                  "id": "loop-mx1a8lak-11556",
+                                                  "tag": "loop",
+                                                  "attrs": {
+                                                    "builder-data-element": "loop"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "id": "p-mx19i9jn-9826",
+                                                      "tag": "span",
+                                                      "attrs": {
+                                                        "builder-data-element": "text"
+                                                      },
+                                                      "text": "{person}",
+                                                      "classes": [
+                                                        "people__item"
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "loop": {
+                                                    "source": "custom",
+                                                    "collection": "",
+                                                    "itemName": "person",
+                                                    "sortDir": "desc",
+                                                    "custom": "item.people"
+                                                  }
+                                                }
+                                              ],
+                                              "classes": [
+                                                "categories__date-cat-item"
+                                              ]
+                                            }
+                                          ],
+                                          "name": "Date Wrapper",
+                                          "classes": [
+                                            "categories__date-categories-wrapper"
+                                          ]
+                                        }
+                                      ],
+                                      "name": "dateCat Item",
+                                      "classes": [
+                                        "categories__date-cat-item"
+                                      ]
+                                    }
+                                  ],
+                                  "name": "Date Categories Wrapper",
+                                  "classes": [
+                                    "categories__date-categories-wrapper"
+                                  ]
+                                },
+                                {
+                                  "id": "div-mx0s8kts-2195",
+                                  "tag": "div",
+                                  "attrs": {
+                                    "builder-data-element": "flex"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "p-mx0s9g9j-2502",
+                                      "tag": "p",
+                                      "attrs": {
+                                        "builder-data-element": "text"
+                                      },
+                                      "text": "{item.excerpt}",
+                                      "classes": [
+                                        "categories__excerpt-content"
+                                      ]
+                                    }
+                                  ],
+                                  "name": "Excerpt Wrapper",
+                                  "classes": [
+                                    "categories__excerpt-wrapper"
+                                  ]
+                                }
+                              ],
+                              "name": "Content Wrapper",
+                              "classes": [
+                                "categories__content-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "figure-mx0sbftq-3152",
+                              "tag": "figure",
+                              "attrs": {
+                                "builder-data-element": "figure"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mx0sbftq-3151",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "{item.featured_image}",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "classes": [
+                                    "categories__media"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "categories__media-wrapper"
+                              ]
+                            }
+                          ],
+                          "name": "Card",
+                          "classes": [
+                            "categories__card",
+                            "categories__card--newest"
+                          ]
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcf2ffjzw",
+                        "apiSlug": "news",
+                        "sortBy": "date"
+                      }
+                    }
+                  ],
+                  "classes": [
+                    "categories__grid"
+                  ]
+                }
+              ],
+              "classes": [
+                "categories-card__container"
+              ]
+            }
+          ],
+          "classes": [
+            "categories-card__section"
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ],
+      "seo": {}
+    },
+    "news": {
+      "route": "news",
+      "title": "News",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "news/beat-the-heat": {
+      "route": "news/beat-the-heat",
+      "title": "Beat the Heat",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "news/quebec-2026": {
+      "route": "news/quebec-2026",
+      "title": "Quebec 2026",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    }
+  },
+  "emitted": {
+    "public/scripts/nav.js": "a72c00765ce02ef4",
+    "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
+    "src/data/sources/news.js": "d373057a44908a64",
+    "src/layouts/MainLayout.astro": "10fa562c003d16d6",
+    "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
+    "src/pages/index.astro": "d9e286dcc15f327d",
+    "src/pages/news.astro": "aa18de3333f4c589",
+    "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
+    "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
+    "src/styles/generated/framework.css": "c2ecb9d89db90698",
+    "src/styles/generated/global.css": "378428816f3e9a34",
+    "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
+  }
+}
