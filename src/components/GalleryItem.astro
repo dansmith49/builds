@@ -14,7 +14,7 @@ const {
 } = Astro.props;
 
 const props = { src, alt, caption, showCaption };
-
+const hasCaption = props.showCaption && props.caption.trim() !== "";
 ---
 <li class="gallery-item__wrapper" builder-data-element="flex">
   <figure class="gallery-item" builder-data-element="figure">
