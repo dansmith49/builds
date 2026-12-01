@@ -750,7 +750,7 @@
                   "tag": "img",
                   "attrs": {
                     "builder-data-element": "image",
-                    "src": "{imgesrc}",
+                    "src": "{props.src}",
                     "alt": "",
                     "sizes": "100vw"
                   },
@@ -2116,7 +2116,7 @@
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
-    "src/components/GalleryItem.astro": "720808055c268a7f*05cad8a7e31a273c",
+    "src/components/GalleryItem.astro": "3f7fbc06557e4950*ad43b3b1637100da",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "d373057a44908a64",
