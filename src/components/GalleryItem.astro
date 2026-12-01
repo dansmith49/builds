@@ -1,8 +1,10 @@
 ---
+const { imagesrc } = Astro.props;
+---
 import SiterealImage from '../components/sitereal/Image.astro';
 ---
 <li class="gallery-item__wrapper" builder-data-element="flex">
   <figure class="gallery-item" builder-data-element="figure">
-    <img class="gallery-item__media" builder-data-element="image" src="{props.src}" alt="" sizes="100vw" />
+    <img class="gallery-item__media" builder-data-element="image" src="{imgesrc}" alt="" sizes="100vw" />
   </figure>
 </li>
