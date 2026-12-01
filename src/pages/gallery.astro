@@ -2,7 +2,6 @@
 import Base from '../layouts/PlainBase.astro';
 import MainLayout from '../layouts/MainLayout.astro';
 import GalleryGridFour from '../components/GalleryGridFour.astro';
-import GalleryItem from '../components/GalleryItem.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mwzigfx8-1.css';
@@ -19,10 +18,7 @@ import '../styles/generated/templates/tpl-mwzigfx8-1.css';
         <h1 class="page-title" builder-data-element="heading">Family Gallery</h1>
       </div>
     </section>
-    <GalleryGridFour>
-      <GalleryItem src="/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp" />
-      <GalleryItem src="/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp" />
-    </GalleryGridFour>
+    <GalleryGridFour />
   </MainLayout>
   <script is:inline src="/scripts/nav.js" defer></script>
 </Base>

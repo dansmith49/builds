@@ -744,6 +744,15 @@
                   },
                   "children": [],
                   "html": "{props.src && (\n      <img\n        class=\"gallery-item__media\"\n        builder-data-element=\"image\"\n        src={props.src}\n        alt={props.alt}\n        sizes=\"(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw\"\n        loading=\"lazy\"\n        decoding=\"async\"\n      />\n    )}"
+                },
+                {
+                  "id": "r-code-8g",
+                  "tag": "astro-code",
+                  "attrs": {
+                    "builder-data-element": "code"
+                  },
+                  "children": [],
+                  "html": "{hasCaption && (\n      <figcaption class=\"gallery-item__caption\" builder-data-element=\"text\">\n        {props.caption}\n      </figcaption>\n    )}"
                 }
               ],
               "classes": [
@@ -775,6 +784,16 @@
           "name": "alt",
           "type": "text",
           "value": ""
+        },
+        {
+          "name": "caption",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "name": "showCaption",
+          "type": "boolean",
+          "value": "false"
         }
       ]
     },
@@ -1539,6 +1558,10 @@
       {
         "id": "c-9f3uq2",
         "name": "common"
+      },
+      {
+        "id": "c-1tju5w",
+        "name": "recents"
       }
     ],
     "assets": {
@@ -1571,6 +1594,30 @@
       },
       "uploads/calendar.svg": {
         "collection": "c-9f3uq2"
+      },
+      "uploads/recents008.jpg": {
+        "collection": "c-1tju5w"
+      },
+      "uploads/recents007.jpg": {
+        "collection": "c-1tju5w"
+      },
+      "uploads/recents006.jpg": {
+        "collection": "c-1tju5w"
+      },
+      "uploads/recents005.jpg": {
+        "collection": "c-1tju5w"
+      },
+      "uploads/recents004.jpg": {
+        "collection": "c-1tju5w"
+      },
+      "uploads/recents003.jpg": {
+        "collection": "c-1tju5w"
+      },
+      "uploads/recents002.jpg": {
+        "collection": "c-1tju5w"
+      },
+      "uploads/recents001.jpg": {
+        "collection": "c-1tju5w"
       }
     }
   },
@@ -1674,24 +1721,7 @@
           "id": "cmp-mx4v8yca-73",
           "tag": "div",
           "component": "cmp-mx4v8yc9-1",
-          "children": [
-            {
-              "id": "cmp-mx500718-108",
-              "tag": "div",
-              "component": "cmp-mx4w0vvg-2",
-              "props": {
-                "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp"
-              }
-            },
-            {
-              "id": "div-mx501hgz-109",
-              "tag": "div",
-              "component": "cmp-mx4w0vvg-2",
-              "props": {
-                "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp"
-              }
-            }
-          ]
+          "children": []
         }
       ],
       "stylesheets": [
@@ -2116,14 +2146,14 @@
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
-    "src/components/GalleryItem.astro": "ebcb9fe3f5a922df+",
+    "src/components/GalleryItem.astro": "f087b6594d1198bc+",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "10fa562c003d16d6",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "d22a8f60aa181678",
-    "src/pages/gallery.astro": "21af3bd8252ab4d1",
+    "src/pages/gallery.astro": "aeedc80076ec058f",
     "src/pages/index.astro": "bc5981e2aef93186",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",

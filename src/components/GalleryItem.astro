@@ -2,10 +2,19 @@
 interface Props {
   src?: string;
   alt?: string;
+  caption?: string;
+  showCaption?: boolean;
 }
 
-const { src = "", alt = "" } = Astro.props;
-const props = { src, alt };
+const {
+  src = "",
+  alt = "",
+  caption = "",
+  showCaption = false
+} = Astro.props;
+
+const props = { src, alt, caption, showCaption };
+
 ---
 <li class="gallery-item__wrapper" builder-data-element="flex">
   <figure class="gallery-item" builder-data-element="figure">
@@ -19,6 +28,11 @@ const props = { src, alt };
         loading="lazy"
         decoding="async"
       />
+    )}
+    {hasCaption && (
+      <figcaption class="gallery-item__caption" builder-data-element="text">
+        {props.caption}
+      </figcaption>
     )}
   </figure>
 </li>
