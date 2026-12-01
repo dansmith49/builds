@@ -18,12 +18,12 @@ newsEntries = newsEntries.slice().sort((a, b) => -1 * ((x, y) => typeof x === 'n
   <MainLayout>
     <section class="categories-card__section" builder-data-element="section">
       <div class="categories-card__container" builder-data-element="container">
-        <h1 class="page-title" builder-data-element="heading">Family News</h1>
+        <h2 builder-data-element="heading">Family News</h2>
         <div class="categories__grid" builder-data-element="flex">
           {newsEntries.map((item) => (
             <article class="categories__card categories__card--newest" builder-data-element="flex">
               <div class="categories__content-wrapper" builder-data-element="flex">
-                <a class="categories__content-title" builder-data-element="link" href={item.permalink}>{item.title}</a>
+                <h2 class="categories__content-header--new" builder-data-element="heading">{item.title}</h2>
                 <div class="categories__date-categories-wrapper" builder-data-element="flex">
                   <div class="categories__date-cat-item" builder-data-element="div">
                     <div class="categories__date-categories-wrapper" builder-data-element="flex">
