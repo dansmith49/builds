@@ -256,4 +256,34 @@
     right: 30px;
     font-size: 3.5rem;
   }
+  .nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    /* Pijltjes implementatie */
+    /*font-size: 0;  Verberg originele tekst */
+    &::before {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    &.prev {
+      left: 20px;
+      &::before {
+        content: '‹';
+      }
+    }
+    &.next {
+      right: 20px;
+      &::before {
+        content: '›';
+      }
+    }
+    /* Mobiel aanpassingen */
+    @media (max-width: 768px) {
+      &::before {
+        font-size: 2rem;
+      }
+      padding: 8px;
+    }
+  }
 }
