@@ -1235,6 +1235,62 @@
     }
   },
   "pages": {
+    "cemeteries": {
+      "route": "cemeteries",
+      "title": "Cemeteries",
+      "root": [
+        {
+          "id": "section-mx4t7i0a-62",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mx4t7i0a-63",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mx4t7i0a-64",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Cemeteries",
+                  "classes": [
+                    "page-title"
+                  ]
+                },
+                {
+                  "id": "div-mx4t7i0a-65",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex"
+                  },
+                  "children": []
+                }
+              ],
+              "classes": [
+                "categories-card__container"
+              ]
+            }
+          ],
+          "classes": [
+            "categories-card__section"
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
     "gallery": {
       "route": "gallery",
       "title": "Gallery",
@@ -1707,6 +1763,7 @@
     "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "10fa562c003d16d6",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
+    "src/pages/cemeteries.astro": "d22a8f60aa181678",
     "src/pages/gallery.astro": "4fa7e606b148191e",
     "src/pages/index.astro": "bc5981e2aef93186",
     "src/pages/news.astro": "aa18de3333f4c589",
