@@ -229,4 +229,31 @@
     opacity: 0;
     transition: opacity 0.3s ease;
   }
+  &.active .lightbox-description {
+    opacity: 1;
+  }
+  &.active {
+    display: flex;
+  }
+  .lightbox-content {
+    max-width: 90%;
+    max-height: calc(90% - 7em);
+    object-fit: contain;
+  }
+  .close, .nav {
+    color: white;
+    cursor: pointer;
+    user-select: none;
+    padding: 10px;
+    &:focus {
+      outline: 2px solid #fff;
+      outline-offset: 2px;
+    }
+  }
+  .close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 3.5rem;
+  }
 }
