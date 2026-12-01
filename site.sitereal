@@ -540,14 +540,21 @@
                                 "alt": "",
                                 "data-image-widths": "auto",
                                 "sizes": "100vw"
-                              }
+                              },
+                              "classes": [
+                                "gallery-item__media"
+                              ]
                             }
+                          ],
+                          "classes": [
+                            "gallery-item"
                           ]
                         }
                       ],
                       "classes": [
                         "gallery-item__wrapper"
-                      ]
+                      ],
+                      "name": "Gallery item"
                     }
                   ],
                   "classes": [
@@ -724,6 +731,18 @@
             {
               "selector": ".gallery-grid__grid--four",
               "css": "  align-items: initial;\n  gap: 10px;\n  display: grid;\n  @media (width >= 380px) {\n    display: grid;\n    grid-template-columns: repeat(2, 1fr);\n  }\n\n  @media (width >= 500px) {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n  }\n\n  @media (width >= 768px) {\n    display: grid;\n    grid-template-columns: repeat(4, 1fr);\n  }"
+            },
+            {
+              "selector": ".gallery-item__wrapper",
+              "css": "display: flex;\n  justify-content: center;"
+            },
+            {
+              "selector": ".gallery-item",
+              "css": "  position: relative;\n  max-width: 300px;\n  inline-size: 100%;"
+            },
+            {
+              "selector": ".gallery-item__media",
+              "css": "  position: absolute;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  overflow: hidden;"
             }
           ]
         }
@@ -2014,7 +2033,7 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
-    "src/components/GalleryGridFour.astro": "2e3c7201a095c7e5*7db98e7f42beeca4",
+    "src/components/GalleryGridFour.astro": "6156c69300fd7748*2b50a0491927e85d",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "10fa562c003d16d6",
