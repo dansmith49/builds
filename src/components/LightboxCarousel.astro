@@ -69,8 +69,9 @@ const id = `lbc-${Math.random().toString(36).slice(2, 8)}`;
       </button>
     </div>
   </dialog>
+  </section>
   <script type="application/json" is:inline data-captions set:html={JSON.stringify(photos.map((p) => p.caption ?? p.alt))} />
-</section>
+
 
 <script>
   document.querySelectorAll<HTMLElement>('[data-lb-carousel]').forEach((root) => {
