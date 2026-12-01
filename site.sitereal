@@ -1238,7 +1238,51 @@
     "gallery": {
       "route": "gallery",
       "title": "Gallery",
-      "root": [],
+      "root": [
+        {
+          "id": "section-mx4t5d8y-29",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mx4t5d8y-30",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mx4t5d8y-31",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Family Gallery",
+                  "classes": [
+                    "page-title"
+                  ]
+                },
+                {
+                  "id": "div-mx4t62v8-57",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex"
+                  },
+                  "children": []
+                }
+              ],
+              "classes": [
+                "categories-card__container"
+              ]
+            }
+          ],
+          "classes": [
+            "categories-card__section"
+          ]
+        }
+      ],
       "stylesheets": [
         {
           "id": "global",
@@ -1663,7 +1707,7 @@
     "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "10fa562c003d16d6",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/gallery.astro": "dda0fdb89ed2fa08",
+    "src/pages/gallery.astro": "4fa7e606b148191e",
     "src/pages/index.astro": "bc5981e2aef93186",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
