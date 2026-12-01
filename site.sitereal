@@ -743,7 +743,7 @@
                     "builder-data-element": "code"
                   },
                   "children": [],
-                  "html": "{props.src && (\n      <img\n        class=\"gallery-item__media\"\n        builder-data-element=\"image\"\n        src={props.src}\n        alt={props.alt}\n        sizes=\"(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw\"\n        loading=\"lazy\"\n        decoding=\"async\"\n        data-description={props.caption}\n      />\n    )}"
+                  "html": "{props.src && (\n      <img\n        class=\"gallery-item__media\"\n        builder-data-element=\"image\"\n        src={props.src}\n        alt={props.alt}\n        sizes=\"(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw\"\n        loading=\"lazy\"\n        decoding=\"async\"\n        data-description={props.description}\n      />\n    )}"
                 },
                 {
                   "id": "r-code-8g",
@@ -1740,7 +1740,9 @@
                 "showCaption": "true",
                 "src": "/uploads/recents001.jpg",
                 "alt": "image number 1",
-                "caption": "Just another photo\\\\nJust another day"
+                "caption": "image number 1",
+                "showDescription": "true",
+                "description": "Just another photo\\\\nJust another day"
               }
             },
             {
@@ -1751,7 +1753,8 @@
                 "showCaption": "true",
                 "src": "/uploads/recents002.jpg",
                 "alt": "image number 2",
-                "caption": "Another photo\\\\nAnother day"
+                "caption": "image number 2",
+                "description": ""
               }
             }
           ]
@@ -2179,14 +2182,14 @@
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
-    "src/components/GalleryItem.astro": "e63c7dccf7d2596f*f42309c7dd4cc0de",
+    "src/components/GalleryItem.astro": "721968f011942a59*c18c5aa701d277c5",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "10fa562c003d16d6",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "d22a8f60aa181678",
-    "src/pages/gallery.astro": "b12f1a1d785d4394",
+    "src/pages/gallery.astro": "edabf7540ae59fab",
     "src/pages/index.astro": "bc5981e2aef93186",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
