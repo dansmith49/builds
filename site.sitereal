@@ -471,6 +471,10 @@
         {
           "selector": ".categories__excerpt-wrapper",
           "css": "padding: 20px 0 0 0;"
+        },
+        {
+          "selector": ".page-title",
+          "css": "font-size: var(--h2);\nfont-weight: var(--heading-weight);\nline-height: var(--heading-line-height);\nletter-spacing: var(--heading-letter-spacing);"
         }
       ]
     }
@@ -1251,12 +1255,14 @@
               "children": [
                 {
                   "id": "h2-mwzkbuay-119",
-                  "tag": "h2",
+                  "tag": "h1",
                   "attrs": {
                     "builder-data-element": "heading"
                   },
                   "text": "Family News",
-                  "classes": []
+                  "classes": [
+                    "page-title"
+                  ]
                 },
                 {
                   "id": "div-mx0rxjig-28",
@@ -1645,12 +1651,12 @@
     "src/data/sources/news.js": "d373057a44908a64",
     "src/layouts/MainLayout.astro": "10fa562c003d16d6",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/index.astro": "d9e286dcc15f327d",
+    "src/pages/index.astro": "bc5981e2aef93186",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
     "src/styles/generated/framework.css": "f5c6e0261cc22fff",
-    "src/styles/generated/global.css": "378428816f3e9a34",
+    "src/styles/generated/global.css": "8f5f4b36234d439a",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
   }
 }
