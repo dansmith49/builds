@@ -441,7 +441,7 @@
         },
         {
           "selector": ".categories__media",
-          "css": "border-radius: var(--radius);\nposition: absolute;\ninset: 0;\nwidth: 100%;\nheight: 100%;\nobject-fit: cover;"
+          "css": "border-radius: var(--radius);\nposition: absolute;\ninset: 0;\nwidth: 100%;\nheight: 100%;\nobject-fit: cover;\noverflow: hidden;\nborder-radius: 10px;"
         },
         {
           "selector": ".categories__grid",
@@ -1626,7 +1626,7 @@
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
     "src/styles/generated/framework.css": "4cc279c2ca320ff0",
-    "src/styles/generated/global.css": "0fc0103fe2ccd3db",
+    "src/styles/generated/global.css": "4afc0fa8a9f8224e",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
   }
 }
