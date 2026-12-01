@@ -29,19 +29,11 @@ import '../styles/generated/templates/tpl-mwzigfx8-1.css';
           </li>
         </ul>
       </div>
-      <div role="dialog" aria-label="Lightbox" class="lightbox">
-  <div
-    id="lightbox-description"
-    aria-live="polite"
-    class="lightbox-description"
-  ></div>
-  <button aria-label="Close lightbox" class="close">×</button>
-  <div class="lightbox-media-wrapper">
-    <img src="" alt="" decoding="async" class="lightbox-content" /><video
-      playsinline="playsinline"
-      controls="controls"
-      class="lightbox-video"
-    ></video
+      <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+  <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+  <button class="close" builder-data-element="button" aria-label="Close lightbox">×</button>
+  <div class="lightbox-media-wrapper" builder-data-element="div">
+    <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" /><video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video
     ><iframe
       src=""
       frameborder="0"
@@ -50,10 +42,10 @@ import '../styles/generated/templates/tpl-mwzigfx8-1.css';
       class="lightbox-youtube"
     ></iframe>
   </div>
-  <button aria-label="Previous" class="nav prev">
-    <span class="sr-only">Previous</span></button
-  ><button aria-label="Next" class="nav next">
-    <span class="sr-only">Next</span>
+  <button class="nav prev" builder-data-element="button" aria-label="Previous">
+    <span class="sr-only" builder-data-element="span">Previous</span></button
+  ><button class="nav next" builder-data-element="button" aria-label="Next">
+    <span class="sr-only" builder-data-element="span">Next</span>
   </button>
 </div>
 
