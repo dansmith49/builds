@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/PlainBase.astro';
 import MainLayout from '../layouts/MainLayout.astro';
+import { Image } from 'astro:assets';
+import _img_train_bridge_in_huntsvil_11gv6s2 from '../../public/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mwzigfx8-1.css';
@@ -19,7 +21,13 @@ import '../styles/generated/templates/tpl-mwzigfx8-1.css';
     </section>
     <section class="gallery-section" builder-data-element="section">
       <div class="gallery-wrapper" builder-data-element="container">
-        <ul class="gallery-grid gallery-grid__grid--four" builder-data-element="flex"></ul>
+        <ul class="gallery-grid gallery-grid__grid--four" builder-data-element="flex">
+          <li class="gallery-item__wrapper" builder-data-element="flex">
+            <figure builder-data-element="figure">
+              <Image src={_img_train_bridge_in_huntsvil_11gv6s2} widths={[480, 768, 1200, 1600, 2000]} builder-data-element="image" alt="" sizes="100vw" />
+            </figure>
+          </li>
+        </ul>
       </div>
     </section>
   </MainLayout>

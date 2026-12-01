@@ -1372,7 +1372,40 @@
                   "attrs": {
                     "builder-data-element": "flex"
                   },
-                  "children": [],
+                  "children": [
+                    {
+                      "id": "div-mx4uhofr-69",
+                      "tag": "li",
+                      "attrs": {
+                        "builder-data-element": "flex"
+                      },
+                      "children": [
+                        {
+                          "id": "figure-mx4uj0gg-71",
+                          "tag": "figure",
+                          "attrs": {
+                            "builder-data-element": "figure"
+                          },
+                          "children": [
+                            {
+                              "id": "img-mx4uj0gg-70",
+                              "tag": "img",
+                              "attrs": {
+                                "builder-data-element": "image",
+                                "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp",
+                                "alt": "",
+                                "data-image-widths": "auto",
+                                "sizes": "100vw"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item__wrapper"
+                      ]
+                    }
+                  ],
                   "classes": [
                     "gallery-grid",
                     "gallery-grid__grid--four"
@@ -1814,7 +1847,7 @@
     "src/layouts/MainLayout.astro": "10fa562c003d16d6",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "d22a8f60aa181678",
-    "src/pages/gallery.astro": "043e9eb50e675aa4",
+    "src/pages/gallery.astro": "f7f86d9ddbdeb67d",
     "src/pages/index.astro": "bc5981e2aef93186",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
