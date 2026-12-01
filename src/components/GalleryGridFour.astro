@@ -1,15 +1,9 @@
 ---
-import { Image } from 'astro:assets';
-import _img_train_bridge_in_huntsvil_11gv6s2 from '../../public/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp';
 ---
 <section class="gallery-section" builder-data-element="section">
   <div class="gallery-wrapper" builder-data-element="container">
     <ul class="gallery-grid gallery-grid__grid--four" builder-data-element="flex">
-      <li class="gallery-item__wrapper" builder-data-element="flex">
-        <figure class="gallery-item" builder-data-element="figure">
-          <Image src={_img_train_bridge_in_huntsvil_11gv6s2} widths={[480, 768, 1200, 1600, 2000]} class="gallery-item__media" builder-data-element="image" alt="" sizes="100vw" />
-        </figure>
-      </li>
+      <slot />
     </ul>
   </div>
   <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
