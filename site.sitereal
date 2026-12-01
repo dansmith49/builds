@@ -743,7 +743,7 @@
                     "builder-data-element": "code"
                   },
                   "children": [],
-                  "html": "{props.src && (\n      <img\n        class=\"gallery-item__media\"\n        builder-data-element=\"image\"\n        src={props.src}\n        alt={props.alt}\n        sizes=\"(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw\"\n        loading=\"lazy\"\n        decoding=\"async\"\n      />\n    )}"
+                  "html": "{props.src && (\n      <img\n        class=\"gallery-item__media\"\n        builder-data-element=\"image\"\n        src={props.src}\n        alt={props.alt}\n        sizes=\"(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw\"\n        loading=\"lazy\"\n        decoding=\"async\"\n        data-description={props.caption}\n      />\n    )}"
                 },
                 {
                   "id": "r-code-8g",
@@ -2158,7 +2158,7 @@
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
-    "src/components/GalleryItem.astro": "433acb0b6dcf4b84*9c7185cf28fe34b0",
+    "src/components/GalleryItem.astro": "2e83fb29516147c7*1861480930141619",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "d373057a44908a64",
