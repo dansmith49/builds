@@ -482,11 +482,7 @@
         },
         {
           "selector": ".lightbox",
-          "css": "display: none;\nposition: fixed;\ntop: 0;\nleft: 0;\nwidth: 100%;\nheight: 100%;\nbackground-color: rgba(0, 0, 0, 0.8);\njustify-content: center;\nalign-items: center;\nz-index: 1000;"
-        },
-        {
-          "selector": ".lightbox-description",
-          "css": "position: absolute;\nleft: 50%;\nbottom: 1.5rem;\ntransform: translateX(-50%);\nmax-width: 90%;\npadding: 0.75rem 1.25rem;\nbackground: rgba(0, 0, 0, 0.75);\ncolor: #fff;\nborder-radius: calc(var(--radius) * 2);\nfont-size: clamp(0.8rem, 0.306vw + 0.739rem, 1rem);\nline-height: 1.4;\ntext-align: center;\nopacity: 0;\ntransition: opacity 0.3s ease;"
+          "css": "display: none;\nposition: fixed;\ntop: 0;\nleft: 0;\nwidth: 100%;\nheight: 100%;\nbackground-color: rgba(0, 0, 0, 0.8);\njustify-content: center;\nalign-items: center;\nz-index: 1000;\n& .lightbox-description {\n  position: absolute;\n  left: 50%;\n  bottom: 1.5rem;\n  transform: translateX(-50%);\n  max-width: 90%;\n  padding: 0.75rem 1.25rem;\n  background: rgba(0, 0, 0, 0.75);\n  color: #fff;\n  border-radius: calc(var(--radius) * 2);\n  font-size: clamp(0.8rem, 0.306vw + 0.739rem, 1rem);\n  line-height: 1.4;\n  text-align: center;\n  opacity: 0;\n  transition: opacity 0.3s ease;\n}"
         }
       ]
     }
@@ -2002,7 +1998,7 @@
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
     "src/styles/generated/framework.css": "f5c6e0261cc22fff",
-    "src/styles/generated/global.css": "20f85abaa818b132",
+    "src/styles/generated/global.css": "d0e6a72d74972245",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
   }
 }

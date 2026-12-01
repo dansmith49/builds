@@ -213,21 +213,20 @@
   justify-content: center;
   align-items: center;
   z-index: 1000;
-}
-
-.lightbox-description {
-  position: absolute;
-  left: 50%;
-  bottom: 1.5rem;
-  transform: translateX(-50%);
-  max-width: 90%;
-  padding: 0.75rem 1.25rem;
-  background: rgba(0, 0, 0, 0.75);
-  color: #fff;
-  border-radius: calc(var(--radius) * 2);
-  font-size: clamp(0.8rem, 0.306vw + 0.739rem, 1rem);
-  line-height: 1.4;
-  text-align: center;
-  opacity: 0;
-  transition: opacity 0.3s ease;
+  & .lightbox-description {
+    position: absolute;
+    left: 50%;
+    bottom: 1.5rem;
+    transform: translateX(-50%);
+    max-width: 90%;
+    padding: 0.75rem 1.25rem;
+    background: rgba(0, 0, 0, 0.75);
+    color: #fff;
+    border-radius: calc(var(--radius) * 2);
+    font-size: clamp(0.8rem, 0.306vw + 0.739rem, 1rem);
+    line-height: 1.4;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
 }
