@@ -71,13 +71,13 @@ let news3Entries: Record<string, any>[] = [...(await news())];
     </section>
     <section class="categories-card__section" builder-data-element="section">
       <div class="categories-card__container" builder-data-element="container">
-        <div class="categories__grid" builder-data-element="flex">
+        <div class="categories__grid gallery__grid--oldies" builder-data-element="flex">
           {news3Entries.map((item) => (
             <>
               {(Number(item.date.slice(0, 4)) < 2026) && (
                 <>
-                  <article class="categories__card categories__card--oldies" builder-data-element="flex">
-                    <div class="categories__content-wrapper" builder-data-element="flex">
+                  <article class="categories__card--oldies" builder-data-element="flex">
+                    <div class="categories__content-wrapper--oldies" builder-data-element="flex">
                       <h2 class="categories__content-header--new" builder-data-element="heading">{item.title}</h2>
                       <div class="categories__date-categories-wrapper" builder-data-element="flex">
                         <div class="categories__date-cat-item" builder-data-element="div">
@@ -110,8 +110,8 @@ let news3Entries: Record<string, any>[] = [...(await news())];
                         <p class="categories__excerpt-content" builder-data-element="text">{item.excerpt}</p>
                       </div>
                     </div>
-                    <figure class="categories__media-wrapper" builder-data-element="figure">
-                      <SiterealImage src={item.featured_image} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.featured_image_resolution} remoteSrcset={item?.featured_image_srcset || undefined} remoteWidth={item?.featured_image_width || undefined} remoteHeight={item?.featured_image_height || undefined} class="categories__media" builder-data-element="image" sizes="100vw" alt={item?.featured_image_alt ?? ''} style={item?.featured_image_focus ? `object-position: ${item?.featured_image_focus}` : undefined} />
+                    <figure class="categories__media-wrapper--oldies" builder-data-element="figure">
+                      <SiterealImage src={item.featured_image} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.featured_image_resolution} remoteSrcset={item?.featured_image_srcset || undefined} remoteWidth={item?.featured_image_width || undefined} remoteHeight={item?.featured_image_height || undefined} class="categories__media--oldies" builder-data-element="image" sizes="100vw" alt={item?.featured_image_alt ?? ''} style={item?.featured_image_focus ? `object-position: ${item?.featured_image_focus}` : undefined} />
                     </figure>
                   </article>
                 </>

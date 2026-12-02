@@ -443,6 +443,14 @@
           "css": "order: 1;\ngap: 0;\npadding: 10px 0 0 0;\nflex-direction: column;\ntext-align: left;\npadding: 20px 0 0 0;"
         },
         {
+          "selector": ".categories__content-wrapper--copy",
+          "css": "order: 1;\ngap: 0;\npadding: 10px 0 0 0;\nflex-direction: column;\ntext-align: left;\npadding: 20px 0 0 0;"
+        },
+        {
+          "selector": ".categories__content-wrapper--oldies",
+          "css": "order: 1;\ngap: 0;\npadding: 10px 0 0 0;\nflex-direction: column;\ntext-align: left;\npadding: 20px 0 0 0;"
+        },
+        {
           "selector": ".categories__content-header--new",
           "css": "font-size: clamp(1rem, 1.53vw + 0.694rem, 2rem);\nline-height: 1em;\npadding-block-end: 0px;"
         },
@@ -459,8 +467,16 @@
           "css": "order: 0;\nposition: relative;\naspect-ratio: 1;\noverflow: hidden;\nborder: 5px solid transparent;"
         },
         {
+          "selector": ".categories__media-wrapper--oldies",
+          "css": "order: 0;\nposition: relative;\naspect-ratio: 1;\noverflow: hidden;\nborder: 5px solid transparent;"
+        },
+        {
           "selector": ".categories__media",
           "css": "border-radius: var(--radius);\nposition: absolute;\ninset: 0;\nwidth: 100%;\nheight: 100%;\nobject-fit: cover;\noverflow: hidden;\nborder-radius: 10px;"
+        },
+        {
+          "selector": ".categories__media--oldies",
+          "css": "border-radius: var(--radius);\ninset: 0;\nwidth: 100%;\nheight: 100%;\nobject-fit: cover;\noverflow: hidden;\nborder-radius: 10px;"
         },
         {
           "selector": ".categories__grid",
@@ -497,6 +513,14 @@
         {
           "selector": ".categories__card--oldies",
           "css": "display: flex;\npadding: 10px;\nborder: 2px solid;\nborder-color: grey;\nborder-radius: 10px;\nposition: relative;\n& .categories__date-cat-item {\n  flex-wrap: wrap;\n}\n&:hover {\n  transform: scale(0.98);\n}"
+        },
+        {
+          "selector": ".gallery__grid--four",
+          "css": "align-items: initial;\ngap: 10px;\ndisplay: grid;\n@media (width >= 380px) {\n  display: grid;\n  grid-template-columns: repeat(2, 1fr);\n}\n@media (width >= 500px) {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n}\n@media (width >= 768px) {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n}"
+        },
+        {
+          "selector": ".gallery__grid--oldies",
+          "css": "align-items: initial;\ngap: 10px;\ndisplay: grid;\n@media (width >= 420px) {\n  display: grid;\n  grid-template-columns: repeat(2, 1fr);\n}\n@media (width >= 500px) {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n}\n@media (width >= 768px) {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n}"
         }
       ]
     }
@@ -2452,7 +2476,7 @@
                                   ],
                                   "name": "Content Wrapper",
                                   "classes": [
-                                    "categories__content-wrapper"
+                                    "categories__content-wrapper--oldies"
                                   ]
                                 },
                                 {
@@ -2473,18 +2497,17 @@
                                         "sizes": "100vw"
                                       },
                                       "classes": [
-                                        "categories__media"
+                                        "categories__media--oldies"
                                       ]
                                     }
                                   ],
                                   "classes": [
-                                    "categories__media-wrapper"
+                                    "categories__media-wrapper--oldies"
                                   ]
                                 }
                               ],
                               "name": "Card",
                               "classes": [
-                                "categories__card",
                                 "categories__card--oldies"
                               ]
                             }
@@ -2506,7 +2529,8 @@
                     }
                   ],
                   "classes": [
-                    "categories__grid"
+                    "categories__grid",
+                    "gallery__grid--oldies"
                   ],
                   "name": "Oldies"
                 }
@@ -2578,12 +2602,12 @@
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "d22a8f60aa181678",
     "src/pages/gallery.astro": "5ea78c134e08c39a",
-    "src/pages/index.astro": "29052deb9f7935d1+",
+    "src/pages/index.astro": "8aa5e262b8ff2f4b+",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
     "src/styles/generated/framework.css": "dcbc1a0160a463c8",
-    "src/styles/generated/global.css": "649eec5f3e436ab6",
+    "src/styles/generated/global.css": "3f65237fe673f7ad",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
   }
 }
