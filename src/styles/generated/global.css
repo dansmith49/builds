@@ -196,7 +196,12 @@
   justify-items: stretch;
 }
 
-.categories-card__container {
+.categories__grid--oldies {
+  display: grid;
+  justify-items: stretch;
+}
+
+.site-page-upper__container {
   flex-direction: column;
   text-align: center;
   inline-size: var(--site-page-width);
@@ -236,7 +241,7 @@
   letter-spacing: var(--heading-letter-spacing);
 }
 
-.categories-card__section {
+.site-page-upper__section {
   padding-inline: 0px;
 }
 
