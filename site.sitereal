@@ -1617,6 +1617,10 @@
       {
         "id": "c-1tju5w",
         "name": "recents"
+      },
+      {
+        "id": "c-2weaha",
+        "name": "news"
       }
     ],
     "assets": {
@@ -1673,6 +1677,18 @@
       },
       "uploads/recents001.jpg": {
         "collection": "c-1tju5w"
+      },
+      "uploads/2024-05-09-walk-arrowhead-park001.jpg": {
+        "collection": "c-2weaha"
+      },
+      "uploads/2024-06-15-odessa-at-arrowhead-park02.jpg": {
+        "collection": "c-2weaha"
+      },
+      "uploads/2026-09-11-quebec-vacation001.jpg": {
+        "collection": "c-2weaha"
+      },
+      "uploads/2024-04-30-pei-vacation001.jpg": {
+        "collection": "c-2weaha"
       }
     }
   },
