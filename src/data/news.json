@@ -28,5 +28,35 @@
     "people": ["odessa", "cora", "scenery"],
     "places": ["arrowhead-park"],
     "tags": ["beach", "scenery"]
+  },
+  {
+    "id": "may-walk-in-arrowhead-park",
+    "slug": "may-walk-in-arrowhead-park",
+    "title": "May Walk in Arrowhead Park",
+    "excerpt": "May Walk in Arrowhead Park",
+    "permalink": "/news/may-walk-in-arrowhead-park/",
+    "featured_image": "https://theodore2000.com/wp-content/uploads/news/2024-06-15-odessa-at-arrowhead-park02.jpg",
+    "date": "2024-05-09",
+    "year": "2024",
+    "date_text": "May 09, 2024",
+    "author": "dansmith49",
+    "people": ["odessa", "dan", "judy"],
+    "places": ["arrowhead-park"],
+    "tags": ["hike", "scenery"]
+  },
+  {
+    "id": "prince-edward-island",
+    "slug": "prince-edward-island",
+    "title": "Prince Edward Island",
+    "excerpt": "May Walk in Arrowhead Park",
+    "permalink": "/news/prince-edward-island/",
+    "featured_image": "https://theodore2000.com/wp-content/uploads/news/2024-06-15-odessa-at-arrowhead-park02.jpg",
+    "date": "2024-04-30",
+    "year": "2024",
+    "date_text": "April 30, 2024",
+    "author": "dansmith49",
+    "people": ["cate", "dan", "judy", "meeda", "odessa", "theodore", "william"],
+    "places": ["arrowhead-park"],
+    "tags": ["vacation", "scenery"]
   }
 ]
