@@ -26,7 +26,7 @@ let news3Entries: Record<string, any>[] = [...(await news())];
                 <>
                   <article class="categories__card categories__card--newest" builder-data-element="flex">
                     <div class="categories__content-wrapper" builder-data-element="flex">
-                      <h2 class="categories__content-header--new" builder-data-element="heading">{item.title}</h2>
+                      <a class="categories__content-header--new" builder-data-element="link" href={item.permalink}>{item.title}</a>
                       <div class="categories__date-categories-wrapper" builder-data-element="flex">
                         <div class="categories__date-cat-item" builder-data-element="div">
                           <div class="categories__date-categories-wrapper" builder-data-element="flex">
@@ -78,7 +78,7 @@ let news3Entries: Record<string, any>[] = [...(await news())];
                 <>
                   <article class="categories__card--oldies" builder-data-element="flex">
                     <div class="categories__content-wrapper--oldies" builder-data-element="flex">
-                      <h2 class="categories__content-header--new" builder-data-element="heading">{item.title}</h2>
+                      <a class="categories__content-header--new" builder-data-element="link" href={item.permalink}>{item.title}</a>
                       <div class="categories__date-categories-wrapper" builder-data-element="flex">
                         <div class="categories__date-cat-item" builder-data-element="div">
                           <div class="categories__date-categories-wrapper" builder-data-element="flex">

@@ -58,5 +58,20 @@
     "people": ["cate", "dan", "judy", "meeda", "odessa", "theodore", "william"],
     "places": ["arrowhead-park"],
     "tags": ["vacation", "scenery"]
+  },
+  {
+    "id": "prince-edward-island",
+    "slug": "prince-edward-island",
+    "title": "Christmas Gather",
+    "excerpt": "We got together a fews days after Christmas, had a great supper, opened our presents, and had a fun time!",
+    "permalink": "/news/prince-edward-island/",
+    "featured_image": "/uploads/2023-12-28-christmas-gather001.jpg",
+    "date": "2023-12-28",
+    "year": "2023",
+    "date_text": "December 28, 2023",
+    "author": "dansmith49",
+    "people": ["cate", "dan", "johnny", "judy", "meeda", "odessa", "theodore", "william"],
+    "places": ["arrowhead-park"],
+    "tags": ["holiday", "christmas"]
   }
 ]

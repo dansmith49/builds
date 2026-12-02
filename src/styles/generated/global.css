@@ -116,6 +116,7 @@
   font-size: clamp(1rem, 1.53vw + 0.694rem, 2rem);
   line-height: 1em;
   padding-block-end: 0px;
+  text-decoration: none;
 }
 
 .categories__date-categories-wrapper {
