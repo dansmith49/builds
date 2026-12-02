@@ -62,6 +62,16 @@
     gap: calc(var(--grid-gap) / 2);
     flex-grow: 1;
   }
+  /* Begin Clickable Parent - Ensure this is placed on the clickable parent element. */
+  position: relative;
+  /* Configure your selector if you have more than one link */
+  a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+  }
+  /* End Clickable Parent */
 }
 
 .categories__card--newest {

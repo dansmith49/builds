@@ -432,7 +432,7 @@
         },
         {
           "selector": ".categories__card",
-          "css": "will-change: transform;\nmax-inline-size: 95%;\ndisplay: grid;\npadding-block-end: 20px;\npadding-inline-start: 20px;\ngap: 0px;\n@media (width >= 481px) {\n  grid-template-columns: var(--grid-1-3);\n  gap: calc(var(--grid-gap) / 2);\n  flex-grow: 1;\n}"
+          "css": "will-change: transform;\nmax-inline-size: 95%;\ndisplay: grid;\npadding-block-end: 20px;\npadding-inline-start: 20px;\ngap: 0px;\n@media (width >= 481px) {\n  grid-template-columns: var(--grid-1-3);\n  gap: calc(var(--grid-gap) / 2);\n  flex-grow: 1;\n}\n/* Begin Clickable Parent - Ensure this is placed on the clickable parent element. */\nposition: relative;\n/* Configure your selector if you have more than one link */\na::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: 10;\n}\n/* End Clickable Parent */"
         },
         {
           "selector": ".categories__card--newest",
@@ -2661,7 +2661,7 @@
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
     "src/styles/generated/framework.css": "69071aad5c4eae02",
-    "src/styles/generated/global.css": "c175b07e3eaf03f0",
+    "src/styles/generated/global.css": "cd2a4c2c3596eacc",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
   }
 }
