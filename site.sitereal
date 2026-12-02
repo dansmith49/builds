@@ -2183,7 +2183,8 @@
           ],
           "classes": [
             "categories-card__section"
-          ]
+          ],
+          "name": "Newest"
         },
         {
           "id": "section-mx65zgwp-5730",
@@ -2542,7 +2543,8 @@
           ],
           "classes": [
             "categories-card__section"
-          ]
+          ],
+          "name": "Oldies"
         }
       ],
       "stylesheets": [
