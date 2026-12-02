@@ -395,7 +395,7 @@
       "name": "site-page-width",
       "slug": "site-page-width",
       "type": "text",
-      "value": "1366px"
+      "value": "1206px"
     },
     {
       "id": "var-mx669b3x-2",
@@ -525,6 +525,10 @@
         {
           "selector": ".gallery__grid--oldies",
           "css": "align-items: initial;\ngap: 10px;\ndisplay: grid;\n@media (width >= 420px) {\n  display: grid;\n  grid-template-columns: repeat(2, 1fr);\n}\n@media (width >= 500px) {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n}\n@media (width >= 768px) {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n}"
+        },
+        {
+          "selector": ".gallery-oldies__title",
+          "css": "font-size: var(--h3)"
         }
       ]
     }
@@ -2192,7 +2196,7 @@
                           ],
                           "cond": {
                             "mode": "custom",
-                            "expr": "Number(item.year) >= 2026"
+                            "expr": "Number(item.year) >= 2024"
                           }
                         }
                       ],
@@ -2236,6 +2240,17 @@
                 "builder-data-element": "container"
               },
               "children": [
+                {
+                  "id": "h2-mx6bybze-13634",
+                  "tag": "h2",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Oh So Long Ago!",
+                  "classes": [
+                    "gallery-oldies__title"
+                  ]
+                },
                 {
                   "id": "div-mx65vf7t-5263",
                   "tag": "div",
@@ -2552,7 +2567,7 @@
                           ],
                           "cond": {
                             "mode": "custom",
-                            "expr": "Number(item.date.slice(0, 4)) < 2026"
+                            "expr": "Number(item.date.slice(0, 4)) < 2024"
                           }
                         }
                       ],
@@ -2641,12 +2656,12 @@
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "0044222013301102",
     "src/pages/gallery.astro": "f7fa8ea72226ae25",
-    "src/pages/index.astro": "2f0e026fe505afdf+",
+    "src/pages/index.astro": "7682e115a80dc63c+",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
-    "src/styles/generated/framework.css": "dcbc1a0160a463c8",
-    "src/styles/generated/global.css": "8d931ed22b4859b8",
+    "src/styles/generated/framework.css": "69071aad5c4eae02",
+    "src/styles/generated/global.css": "dfca5c153aa8968d",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
   }
 }

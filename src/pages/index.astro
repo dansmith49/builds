@@ -22,7 +22,7 @@ let news3Entries: Record<string, any>[] = [...(await news())];
         <div class="categories__grid" builder-data-element="flex">
           {newsEntries.map((item) => (
             <>
-                  {(Number(item.year) >= 2026) && (
+                  {(Number(item.year) >= 2024) && (
                 <>
                   <article class="categories__card categories__card--newest" builder-data-element="flex">
                     <div class="categories__content-wrapper" builder-data-element="flex">
@@ -71,10 +71,11 @@ let news3Entries: Record<string, any>[] = [...(await news())];
     </section>
     <section class="site-page-upper__section" builder-data-element="section">
       <div class="site-page-upper__container" builder-data-element="container">
+        <h2 class="gallery-oldies__title" builder-data-element="heading">Oh So Long Ago!</h2>
         <div class="categories__grid--oldies gallery__grid--oldies" builder-data-element="flex">
           {news3Entries.map((item) => (
             <>
-              {(Number(item.date.slice(0, 4)) < 2026) && (
+              {(Number(item.date.slice(0, 4)) < 2024) && (
                 <>
                   <article class="categories__card--oldies" builder-data-element="flex">
                     <div class="categories__content-wrapper--oldies" builder-data-element="flex">

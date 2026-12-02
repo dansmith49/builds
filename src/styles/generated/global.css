@@ -296,3 +296,7 @@
     grid-template-columns: repeat(4, 1fr);
   }
 }
+
+.gallery-oldies__title {
+  font-size: var(--h3)
+}
