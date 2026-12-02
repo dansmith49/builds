@@ -389,6 +389,20 @@
       "slug": "grid-1-3",
       "type": "text",
       "value": "minmax(0, 1fr) minmax(0, 3fr);"
+    },
+    {
+      "id": "var-mx665vy7-1",
+      "name": "site-page-width",
+      "slug": "site-page-width",
+      "type": "text",
+      "value": "1366px"
+    },
+    {
+      "id": "var-mx669b3x-2",
+      "name": "site-page-max-width",
+      "slug": "site-page-max-width",
+      "type": "text",
+      "value": "95%"
     }
   ],
   "styles": [
@@ -450,11 +464,11 @@
         },
         {
           "selector": ".categories__grid",
-          "css": "  display: grid; justify-items: stretch;"
+          "css": "display: grid;\njustify-items: stretch;"
         },
         {
           "selector": ".categories-card__container",
-          "css": "flex-direction: column;\ntext-align: center;"
+          "css": "flex-direction: column;\ntext-align: center;\ninline-size: var(--site-page-width);\nmax-inline-size: var(--site-page-max-width);"
         },
         {
           "selector": ".categories__calendar-svg",
@@ -475,6 +489,14 @@
         {
           "selector": ".page-title",
           "css": "font-size: var(--h2);\nfont-weight: var(--heading-weight);\nline-height: var(--heading-line-height);\nletter-spacing: var(--heading-letter-spacing);"
+        },
+        {
+          "selector": ".categories-card__section",
+          "css": "padding-inline: 0px;"
+        },
+        {
+          "selector": ".categories__card--oldies",
+          "css": "display: flex;\npadding: 10px;\nborder: 2px solid;\nborder-color: grey;\nborder-radius: 10px;\nposition: relative;\n& .categories__date-cat-item {\n  flex-wrap: wrap;\n}\n&:hover {\n  transform: scale(0.98);\n}"
         }
       ]
     }
@@ -1500,8 +1522,8 @@
   },
   "sources": [
     {
-      "id": "srcf2ffjzw",
-      "name": "news",
+      "id": "src83jxwjc",
+      "name": "News",
       "slug": "news",
       "kind": "file",
       "url": "",
@@ -1534,6 +1556,10 @@
         {
           "key": "date",
           "type": "date"
+        },
+        {
+          "key": "year",
+          "type": "text"
         },
         {
           "key": "date_text",
@@ -1798,311 +1824,316 @@
                   },
                   "children": [
                     {
-                      "id": "loop-mx0pjcko-1",
+                      "id": "loop-mx651m20-1649",
                       "tag": "loop",
                       "attrs": {
                         "builder-data-element": "loop"
                       },
                       "children": [
                         {
-                          "id": "p-mx58ome4-901",
-                          "tag": "p",
-                          "text": "{item.date.slice(0, 4)}",
+                          "id": "condition-mx65t8kb-4802",
+                          "tag": "condition",
                           "attrs": {
-                            "builder-data-element": "text"
-                          }
-                        },
-                        {
-                          "id": "div-mx0rznce-65",
-                          "tag": "article",
-                          "attrs": {
-                            "builder-data-element": "flex"
+                            "builder-data-element": "condition"
                           },
                           "children": [
                             {
-                              "id": "div-mx0t4zrw-415",
-                              "tag": "div",
+                              "id": "div-mx0rznce-65",
+                              "tag": "article",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "r-h2-7",
-                                  "tag": "h2",
-                                  "classes": [
-                                    "categories__content-header--new"
-                                  ],
-                                  "attrs": {
-                                    "builder-data-element": "heading"
-                                  },
-                                  "text": "{item.title}"
-                                },
-                                {
-                                  "id": "div-mx0tau55-1703",
+                                  "id": "div-mx0t4zrw-415",
                                   "tag": "div",
                                   "attrs": {
                                     "builder-data-element": "flex"
                                   },
                                   "children": [
                                     {
-                                      "id": "div-mx0s2cvo-498",
-                                      "tag": "div",
-                                      "attrs": {
-                                        "builder-data-element": "div"
-                                      },
-                                      "children": [
-                                        {
-                                          "id": "div-mx0s3x2k-814",
-                                          "tag": "div",
-                                          "attrs": {
-                                            "builder-data-element": "flex"
-                                          },
-                                          "children": [
-                                            {
-                                              "id": "div-mx0s572n-1130",
-                                              "tag": "div",
-                                              "attrs": {
-                                                "builder-data-element": "flex"
-                                              },
-                                              "children": [
-                                                {
-                                                  "id": "svg-mx0s5qc8-1320",
-                                                  "tag": "svg",
-                                                  "attrs": {
-                                                    "builder-data-element": "svg",
-                                                    "xmlns": "http://www.w3.org/2000/svg",
-                                                    "version": "1.1",
-                                                    "viewBox": "0 0 511.634 511.634",
-                                                    "style": "enable-background:new 0 0 511.634 511.634",
-                                                    "xml:space": "preserve"
-                                                  },
-                                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M482.513 83.942c-7.225-7.233-15.797-10.85-25.694-10.85h-36.541v-27.41c0-12.56-4.477-23.315-13.422-32.261C397.906 4.475 387.157 0 374.591 0h-18.268c-12.565 0-23.318 4.475-32.264 13.422-8.949 8.945-13.422 19.701-13.422 32.261v27.41h-109.63v-27.41c0-12.56-4.475-23.315-13.422-32.261C178.64 4.475 167.886 0 155.321 0H137.05c-12.562 0-23.317 4.475-32.264 13.422-8.945 8.945-13.421 19.701-13.421 32.261v27.41H54.823c-9.9 0-18.464 3.617-25.697 10.85-7.233 7.232-10.85 15.8-10.85 25.697v365.453c0 9.89 3.617 18.456 10.85 25.693 7.232 7.231 15.796 10.849 25.697 10.849h401.989c9.897 0 18.47-3.617 25.694-10.849 7.234-7.234 10.852-15.804 10.852-25.693V109.639c-.001-9.9-3.615-18.464-10.845-25.697zM137.047 475.088H54.823v-82.23h82.224v82.23zm0-100.498H54.823v-91.358h82.224v91.358zm0-109.639H54.823v-82.223h82.224v82.223zm-6.42-130.618c-1.809-1.809-2.712-3.946-2.712-6.423V45.686c0-2.474.903-4.617 2.712-6.423 1.809-1.809 3.946-2.712 6.423-2.712h18.271c2.474 0 4.617.903 6.423 2.712 1.809 1.807 2.714 3.949 2.714 6.423v82.224c0 2.478-.909 4.615-2.714 6.423-1.807 1.809-3.946 2.712-6.423 2.712H137.05c-2.474.001-4.614-.903-6.423-2.712zm116.056 340.755h-91.365v-82.23h91.365v82.23zm0-100.498h-91.365v-91.358h91.365v91.358zm0-109.639h-91.365v-82.223h91.365v82.223zm109.64 210.137h-91.364v-82.23h91.364v82.23zm0-100.498h-91.364v-91.358h91.364v91.358zm0-109.639h-91.364v-82.223h91.364v82.223zm-6.427-130.618c-1.807-1.809-2.707-3.946-2.707-6.423V45.686c0-2.474.9-4.617 2.707-6.423 1.808-1.809 3.949-2.712 6.427-2.712h18.268c2.478 0 4.617.903 6.427 2.712 1.808 1.807 2.707 3.949 2.707 6.423v82.224c0 2.478-.903 4.615-2.707 6.423-1.807 1.809-3.949 2.712-6.427 2.712h-18.268c-2.477.001-4.626-.903-6.427-2.712zm106.916 340.755h-82.228v-82.23h82.228v82.23zm0-100.498h-82.228v-91.358h82.228v91.358zm0-109.639h-82.228v-82.223h82.228v82.223z\"/>",
-                                                  "classes": [
-                                                    "categories__calendar-svg"
-                                                  ]
-                                                },
-                                                {
-                                                  "id": "p-mx0s5vtp-1438",
-                                                  "tag": "p",
-                                                  "attrs": {
-                                                    "builder-data-element": "text"
-                                                  },
-                                                  "text": "{item.date_text}"
-                                                }
-                                              ],
-                                              "classes": [
-                                                "categories__date-cat-item"
-                                              ]
-                                            }
-                                          ],
-                                          "name": "Date Wrapper",
-                                          "classes": [
-                                            "categories__date-categories-wrapper"
-                                          ]
-                                        }
-                                      ],
-                                      "name": "dateCat Item",
+                                      "id": "r-h2-7",
+                                      "tag": "h2",
                                       "classes": [
-                                        "categories__date-cat-item"
-                                      ]
+                                        "categories__content-header--new"
+                                      ],
+                                      "attrs": {
+                                        "builder-data-element": "heading"
+                                      },
+                                      "text": "{item.title}"
                                     },
                                     {
-                                      "id": "div-mx19i6ke-9736",
+                                      "id": "div-mx0tau55-1703",
                                       "tag": "div",
                                       "attrs": {
-                                        "builder-data-element": "div"
+                                        "builder-data-element": "flex"
                                       },
                                       "children": [
                                         {
-                                          "id": "div-mx19i6ke-9737",
+                                          "id": "div-mx0s2cvo-498",
                                           "tag": "div",
                                           "attrs": {
-                                            "builder-data-element": "flex"
+                                            "builder-data-element": "div"
                                           },
                                           "children": [
                                             {
-                                              "id": "div-mx19i6ke-9738",
+                                              "id": "div-mx0s3x2k-814",
                                               "tag": "div",
                                               "attrs": {
                                                 "builder-data-element": "flex"
                                               },
                                               "children": [
                                                 {
-                                                  "id": "svg-mx19i6ke-9739",
-                                                  "tag": "svg",
+                                                  "id": "div-mx0s572n-1130",
+                                                  "tag": "div",
                                                   "attrs": {
-                                                    "builder-data-element": "svg",
-                                                    "xmlns": "http://www.w3.org/2000/svg",
-                                                    "viewBox": "0 0 15 15"
-                                                  },
-                                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" d=\"M9.875 7.5a2.375 2.375 0 1 1-4.75 0a2.375 2.375 0 0 1 4.75 0Z\"/>",
-                                                  "classes": [
-                                                    "categories__calendar-svg"
-                                                  ]
-                                                }
-                                              ],
-                                              "classes": [
-                                                "categories__date-cat-item"
-                                              ]
-                                            }
-                                          ],
-                                          "name": "Date Wrapper",
-                                          "classes": [
-                                            "categories__date-categories-wrapper"
-                                          ]
-                                        }
-                                      ],
-                                      "name": "dateCat Item",
-                                      "classes": [
-                                        "categories__date-cat-item"
-                                      ]
-                                    },
-                                    {
-                                      "id": "div-mx19i9jn-9822",
-                                      "tag": "div",
-                                      "attrs": {
-                                        "builder-data-element": "div"
-                                      },
-                                      "children": [
-                                        {
-                                          "id": "div-mx19i9jn-9823",
-                                          "tag": "div",
-                                          "attrs": {
-                                            "builder-data-element": "flex"
-                                          },
-                                          "children": [
-                                            {
-                                              "id": "div-mx19i9jn-9824",
-                                              "tag": "div",
-                                              "attrs": {
-                                                "builder-data-element": "flex"
-                                              },
-                                              "children": [
-                                                {
-                                                  "id": "svg-mx19i9jn-9825",
-                                                  "tag": "svg",
-                                                  "attrs": {
-                                                    "builder-data-element": "svg",
-                                                    "xmlns": "http://www.w3.org/2000/svg",
-                                                    "viewBox": "0 0 20 20"
-                                                  },
-                                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"#000000\" d=\"M2.282 3.828c-.35.063-.566.189-.691.374a1.33 1.33 0 0 0-.225.841v11.718L.002 15.82V5.072A2.6 2.6 0 0 1 .45 3.474c.357-.53.929-.85 1.666-.966l.108-.008h3.56c.742.038 1.355.35 1.783.917c.387.51.472.91.484 1.639c.002.088.003.15.006.201c.046 0 .109-.003.193-.01h5.636l.101.008a2.6 2.6 0 0 1 1.489.724c.435.431.632 1.028.614 1.734v1.799h-1.364V7.698c.01-.39-.073-.639-.224-.789a1.21 1.21 0 0 0-.671-.333l-5.516-.003c-.854.08-1.504-.252-1.601-1.018a3.953 3.953 0 0 1-.027-.478c-.008-.475-.043-.642-.218-.873a.908.908 0 0 0-.72-.376H2.281Zm15.772 5.504c.831.014 1.46.304 1.77.908c.294.574.21 1.226-.18 1.91l-.054.08l-2.843 3.626c-.34.448-.73.818-1.172 1.106c-.483.316-1.088.49-1.851.538H2.016c-.633 0-1.13-.141-1.472-.477c-.42-.414-.589-.85-.531-1.394c.035-.338.169-.668.415-1.022l3.445-3.833c.538-.558 1.02-.94 1.465-1.147c.404-.187.888-.282 1.444-.294h11.272ZM7.012 10.66c-.476-.009-.839.051-1.088.166c-.265.123-.624.409-1.013.807l-3.376 3.749a.858.858 0 0 0-.165.383c-.015.139.003.186.143.323c.04.039.2.084.503.084l11.663.002c.494-.032.87-.14 1.136-.314c.308-.201.585-.464.84-.801l2.82-3.594c.17-.311.191-.508.128-.631c-.05-.098-.202-.168-.56-.174H7.012Z\"/>",
-                                                  "classes": [
-                                                    "categories__calendar-svg"
-                                                  ]
-                                                },
-                                                {
-                                                  "id": "loop-mx1a8lak-11556",
-                                                  "tag": "loop",
-                                                  "attrs": {
-                                                    "builder-data-element": "loop"
+                                                    "builder-data-element": "flex"
                                                   },
                                                   "children": [
                                                     {
-                                                      "id": "p-mx19i9jn-9826",
-                                                      "tag": "span",
+                                                      "id": "svg-mx0s5qc8-1320",
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "builder-data-element": "svg",
+                                                        "xmlns": "http://www.w3.org/2000/svg",
+                                                        "version": "1.1",
+                                                        "viewBox": "0 0 511.634 511.634",
+                                                        "style": "enable-background:new 0 0 511.634 511.634",
+                                                        "xml:space": "preserve"
+                                                      },
+                                                      "html": "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M482.513 83.942c-7.225-7.233-15.797-10.85-25.694-10.85h-36.541v-27.41c0-12.56-4.477-23.315-13.422-32.261C397.906 4.475 387.157 0 374.591 0h-18.268c-12.565 0-23.318 4.475-32.264 13.422-8.949 8.945-13.422 19.701-13.422 32.261v27.41h-109.63v-27.41c0-12.56-4.475-23.315-13.422-32.261C178.64 4.475 167.886 0 155.321 0H137.05c-12.562 0-23.317 4.475-32.264 13.422-8.945 8.945-13.421 19.701-13.421 32.261v27.41H54.823c-9.9 0-18.464 3.617-25.697 10.85-7.233 7.232-10.85 15.8-10.85 25.697v365.453c0 9.89 3.617 18.456 10.85 25.693 7.232 7.231 15.796 10.849 25.697 10.849h401.989c9.897 0 18.47-3.617 25.694-10.849 7.234-7.234 10.852-15.804 10.852-25.693V109.639c-.001-9.9-3.615-18.464-10.845-25.697zM137.047 475.088H54.823v-82.23h82.224v82.23zm0-100.498H54.823v-91.358h82.224v91.358zm0-109.639H54.823v-82.223h82.224v82.223zm-6.42-130.618c-1.809-1.809-2.712-3.946-2.712-6.423V45.686c0-2.474.903-4.617 2.712-6.423 1.809-1.809 3.946-2.712 6.423-2.712h18.271c2.474 0 4.617.903 6.423 2.712 1.809 1.807 2.714 3.949 2.714 6.423v82.224c0 2.478-.909 4.615-2.714 6.423-1.807 1.809-3.946 2.712-6.423 2.712H137.05c-2.474.001-4.614-.903-6.423-2.712zm116.056 340.755h-91.365v-82.23h91.365v82.23zm0-100.498h-91.365v-91.358h91.365v91.358zm0-109.639h-91.365v-82.223h91.365v82.223zm109.64 210.137h-91.364v-82.23h91.364v82.23zm0-100.498h-91.364v-91.358h91.364v91.358zm0-109.639h-91.364v-82.223h91.364v82.223zm-6.427-130.618c-1.807-1.809-2.707-3.946-2.707-6.423V45.686c0-2.474.9-4.617 2.707-6.423 1.808-1.809 3.949-2.712 6.427-2.712h18.268c2.478 0 4.617.903 6.427 2.712 1.808 1.807 2.707 3.949 2.707 6.423v82.224c0 2.478-.903 4.615-2.707 6.423-1.807 1.809-3.949 2.712-6.427 2.712h-18.268c-2.477.001-4.626-.903-6.427-2.712zm106.916 340.755h-82.228v-82.23h82.228v82.23zm0-100.498h-82.228v-91.358h82.228v91.358zm0-109.639h-82.228v-82.223h82.228v82.223z\"/>",
+                                                      "classes": [
+                                                        "categories__calendar-svg"
+                                                      ]
+                                                    },
+                                                    {
+                                                      "id": "p-mx0s5vtp-1438",
+                                                      "tag": "p",
                                                       "attrs": {
                                                         "builder-data-element": "text"
                                                       },
-                                                      "text": "{person}",
-                                                      "classes": [
-                                                        "people__item"
-                                                      ]
+                                                      "text": "{item.date_text}"
                                                     }
                                                   ],
-                                                  "loop": {
-                                                    "source": "custom",
-                                                    "collection": "",
-                                                    "itemName": "person",
-                                                    "sortDir": "desc",
-                                                    "custom": "item.people"
-                                                  }
+                                                  "classes": [
+                                                    "categories__date-cat-item"
+                                                  ]
                                                 }
                                               ],
+                                              "name": "Date Wrapper",
                                               "classes": [
-                                                "categories__date-cat-item"
+                                                "categories__date-categories-wrapper"
                                               ]
                                             }
                                           ],
-                                          "name": "Date Wrapper",
+                                          "name": "dateCat Item",
                                           "classes": [
-                                            "categories__date-categories-wrapper"
+                                            "categories__date-cat-item"
+                                          ]
+                                        },
+                                        {
+                                          "id": "div-mx19i6ke-9736",
+                                          "tag": "div",
+                                          "attrs": {
+                                            "builder-data-element": "div"
+                                          },
+                                          "children": [
+                                            {
+                                              "id": "div-mx19i6ke-9737",
+                                              "tag": "div",
+                                              "attrs": {
+                                                "builder-data-element": "flex"
+                                              },
+                                              "children": [
+                                                {
+                                                  "id": "div-mx19i6ke-9738",
+                                                  "tag": "div",
+                                                  "attrs": {
+                                                    "builder-data-element": "flex"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "id": "svg-mx19i6ke-9739",
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "builder-data-element": "svg",
+                                                        "xmlns": "http://www.w3.org/2000/svg",
+                                                        "viewBox": "0 0 15 15"
+                                                      },
+                                                      "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" d=\"M9.875 7.5a2.375 2.375 0 1 1-4.75 0a2.375 2.375 0 0 1 4.75 0Z\"/>",
+                                                      "classes": [
+                                                        "categories__calendar-svg"
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "classes": [
+                                                    "categories__date-cat-item"
+                                                  ]
+                                                }
+                                              ],
+                                              "name": "Date Wrapper",
+                                              "classes": [
+                                                "categories__date-categories-wrapper"
+                                              ]
+                                            }
+                                          ],
+                                          "name": "dateCat Item",
+                                          "classes": [
+                                            "categories__date-cat-item"
+                                          ]
+                                        },
+                                        {
+                                          "id": "div-mx19i9jn-9822",
+                                          "tag": "div",
+                                          "attrs": {
+                                            "builder-data-element": "div"
+                                          },
+                                          "children": [
+                                            {
+                                              "id": "div-mx19i9jn-9823",
+                                              "tag": "div",
+                                              "attrs": {
+                                                "builder-data-element": "flex"
+                                              },
+                                              "children": [
+                                                {
+                                                  "id": "div-mx19i9jn-9824",
+                                                  "tag": "div",
+                                                  "attrs": {
+                                                    "builder-data-element": "flex"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "id": "svg-mx19i9jn-9825",
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "builder-data-element": "svg",
+                                                        "xmlns": "http://www.w3.org/2000/svg",
+                                                        "viewBox": "0 0 20 20"
+                                                      },
+                                                      "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"#000000\" d=\"M2.282 3.828c-.35.063-.566.189-.691.374a1.33 1.33 0 0 0-.225.841v11.718L.002 15.82V5.072A2.6 2.6 0 0 1 .45 3.474c.357-.53.929-.85 1.666-.966l.108-.008h3.56c.742.038 1.355.35 1.783.917c.387.51.472.91.484 1.639c.002.088.003.15.006.201c.046 0 .109-.003.193-.01h5.636l.101.008a2.6 2.6 0 0 1 1.489.724c.435.431.632 1.028.614 1.734v1.799h-1.364V7.698c.01-.39-.073-.639-.224-.789a1.21 1.21 0 0 0-.671-.333l-5.516-.003c-.854.08-1.504-.252-1.601-1.018a3.953 3.953 0 0 1-.027-.478c-.008-.475-.043-.642-.218-.873a.908.908 0 0 0-.72-.376H2.281Zm15.772 5.504c.831.014 1.46.304 1.77.908c.294.574.21 1.226-.18 1.91l-.054.08l-2.843 3.626c-.34.448-.73.818-1.172 1.106c-.483.316-1.088.49-1.851.538H2.016c-.633 0-1.13-.141-1.472-.477c-.42-.414-.589-.85-.531-1.394c.035-.338.169-.668.415-1.022l3.445-3.833c.538-.558 1.02-.94 1.465-1.147c.404-.187.888-.282 1.444-.294h11.272ZM7.012 10.66c-.476-.009-.839.051-1.088.166c-.265.123-.624.409-1.013.807l-3.376 3.749a.858.858 0 0 0-.165.383c-.015.139.003.186.143.323c.04.039.2.084.503.084l11.663.002c.494-.032.87-.14 1.136-.314c.308-.201.585-.464.84-.801l2.82-3.594c.17-.311.191-.508.128-.631c-.05-.098-.202-.168-.56-.174H7.012Z\"/>",
+                                                      "classes": [
+                                                        "categories__calendar-svg"
+                                                      ]
+                                                    },
+                                                    {
+                                                      "id": "loop-mx1a8lak-11556",
+                                                      "tag": "loop",
+                                                      "attrs": {
+                                                        "builder-data-element": "loop"
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "id": "p-mx19i9jn-9826",
+                                                          "tag": "span",
+                                                          "attrs": {
+                                                            "builder-data-element": "text"
+                                                          },
+                                                          "text": "{person}",
+                                                          "classes": [
+                                                            "people__item"
+                                                          ]
+                                                        }
+                                                      ],
+                                                      "loop": {
+                                                        "source": "custom",
+                                                        "collection": "",
+                                                        "itemName": "person",
+                                                        "sortDir": "desc",
+                                                        "custom": "item.people"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "classes": [
+                                                    "categories__date-cat-item"
+                                                  ]
+                                                }
+                                              ],
+                                              "name": "Date Wrapper",
+                                              "classes": [
+                                                "categories__date-categories-wrapper"
+                                              ]
+                                            }
+                                          ],
+                                          "name": "dateCat Item",
+                                          "classes": [
+                                            "categories__date-cat-item"
                                           ]
                                         }
                                       ],
-                                      "name": "dateCat Item",
+                                      "name": "Date Categories Wrapper",
                                       "classes": [
-                                        "categories__date-cat-item"
+                                        "categories__date-categories-wrapper"
+                                      ]
+                                    },
+                                    {
+                                      "id": "div-mx0s8kts-2195",
+                                      "tag": "div",
+                                      "attrs": {
+                                        "builder-data-element": "flex"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "p-mx0s9g9j-2502",
+                                          "tag": "p",
+                                          "attrs": {
+                                            "builder-data-element": "text"
+                                          },
+                                          "text": "{item.excerpt}",
+                                          "classes": [
+                                            "categories__excerpt-content"
+                                          ]
+                                        }
+                                      ],
+                                      "name": "Excerpt Wrapper",
+                                      "classes": [
+                                        "categories__excerpt-wrapper"
                                       ]
                                     }
                                   ],
-                                  "name": "Date Categories Wrapper",
+                                  "name": "Content Wrapper",
                                   "classes": [
-                                    "categories__date-categories-wrapper"
+                                    "categories__content-wrapper"
                                   ]
                                 },
                                 {
-                                  "id": "div-mx0s8kts-2195",
-                                  "tag": "div",
+                                  "id": "figure-mx0sbftq-3152",
+                                  "tag": "figure",
                                   "attrs": {
-                                    "builder-data-element": "flex"
+                                    "builder-data-element": "figure"
                                   },
                                   "children": [
                                     {
-                                      "id": "p-mx0s9g9j-2502",
-                                      "tag": "p",
+                                      "id": "img-mx0sbftq-3151",
+                                      "tag": "img",
                                       "attrs": {
-                                        "builder-data-element": "text"
+                                        "builder-data-element": "image",
+                                        "src": "{item.featured_image}",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
                                       },
-                                      "text": "{item.excerpt}",
                                       "classes": [
-                                        "categories__excerpt-content"
+                                        "categories__media"
                                       ]
                                     }
                                   ],
-                                  "name": "Excerpt Wrapper",
                                   "classes": [
-                                    "categories__excerpt-wrapper"
+                                    "categories__media-wrapper"
                                   ]
                                 }
                               ],
-                              "name": "Content Wrapper",
+                              "name": "Card",
                               "classes": [
-                                "categories__content-wrapper"
-                              ]
-                            },
-                            {
-                              "id": "figure-mx0sbftq-3152",
-                              "tag": "figure",
-                              "attrs": {
-                                "builder-data-element": "figure"
-                              },
-                              "children": [
-                                {
-                                  "id": "img-mx0sbftq-3151",
-                                  "tag": "img",
-                                  "attrs": {
-                                    "builder-data-element": "image",
-                                    "src": "{item.featured_image}",
-                                    "alt": "",
-                                    "data-image-widths": "auto",
-                                    "sizes": "100vw"
-                                  },
-                                  "classes": [
-                                    "categories__media"
-                                  ]
-                                }
-                              ],
-                              "classes": [
-                                "categories__media-wrapper"
+                                "categories__card",
+                                "categories__card--newest"
                               ]
                             }
                           ],
-                          "name": "Card",
-                          "classes": [
-                            "categories__card",
-                            "categories__card--newest"
-                          ]
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "Number(item.year) >= 2026"
+                          }
                         }
                       ],
                       "loop": {
@@ -2110,15 +2141,374 @@
                         "collection": "",
                         "itemName": "item",
                         "sortDir": "desc",
-                        "api": "srcf2ffjzw",
-                        "apiSlug": "news",
-                        "sortBy": "date"
+                        "api": "src83jxwjc",
+                        "apiSlug": "news"
                       }
                     }
                   ],
                   "classes": [
                     "categories__grid"
-                  ]
+                  ],
+                  "name": "Newest"
+                }
+              ],
+              "classes": [
+                "categories-card__container"
+              ]
+            }
+          ],
+          "classes": [
+            "categories-card__section"
+          ]
+        },
+        {
+          "id": "section-mx65zgwp-5730",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mx65y82d-5673",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "div-mx65vf7t-5263",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex"
+                  },
+                  "children": [
+                    {
+                      "id": "loop-mx65vf7t-5264",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mx65vf7t-5265",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "article-mx65vf7t-5266",
+                              "tag": "article",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "div-mx65vf7t-5267",
+                                  "tag": "div",
+                                  "attrs": {
+                                    "builder-data-element": "flex"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "h2-mx65vf7t-5268",
+                                      "tag": "h2",
+                                      "classes": [
+                                        "categories__content-header--new"
+                                      ],
+                                      "attrs": {
+                                        "builder-data-element": "heading"
+                                      },
+                                      "text": "{item.title}"
+                                    },
+                                    {
+                                      "id": "div-mx65vf7t-5269",
+                                      "tag": "div",
+                                      "attrs": {
+                                        "builder-data-element": "flex"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "div-mx65vf7t-5270",
+                                          "tag": "div",
+                                          "attrs": {
+                                            "builder-data-element": "div"
+                                          },
+                                          "children": [
+                                            {
+                                              "id": "div-mx65vf7t-5271",
+                                              "tag": "div",
+                                              "attrs": {
+                                                "builder-data-element": "flex"
+                                              },
+                                              "children": [
+                                                {
+                                                  "id": "div-mx65vf7t-5272",
+                                                  "tag": "div",
+                                                  "attrs": {
+                                                    "builder-data-element": "flex"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "id": "svg-mx65vf7t-5273",
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "builder-data-element": "svg",
+                                                        "xmlns": "http://www.w3.org/2000/svg",
+                                                        "version": "1.1",
+                                                        "viewBox": "0 0 511.634 511.634",
+                                                        "style": "enable-background:new 0 0 511.634 511.634",
+                                                        "xml:space": "preserve"
+                                                      },
+                                                      "html": "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M482.513 83.942c-7.225-7.233-15.797-10.85-25.694-10.85h-36.541v-27.41c0-12.56-4.477-23.315-13.422-32.261C397.906 4.475 387.157 0 374.591 0h-18.268c-12.565 0-23.318 4.475-32.264 13.422-8.949 8.945-13.422 19.701-13.422 32.261v27.41h-109.63v-27.41c0-12.56-4.475-23.315-13.422-32.261C178.64 4.475 167.886 0 155.321 0H137.05c-12.562 0-23.317 4.475-32.264 13.422-8.945 8.945-13.421 19.701-13.421 32.261v27.41H54.823c-9.9 0-18.464 3.617-25.697 10.85-7.233 7.232-10.85 15.8-10.85 25.697v365.453c0 9.89 3.617 18.456 10.85 25.693 7.232 7.231 15.796 10.849 25.697 10.849h401.989c9.897 0 18.47-3.617 25.694-10.849 7.234-7.234 10.852-15.804 10.852-25.693V109.639c-.001-9.9-3.615-18.464-10.845-25.697zM137.047 475.088H54.823v-82.23h82.224v82.23zm0-100.498H54.823v-91.358h82.224v91.358zm0-109.639H54.823v-82.223h82.224v82.223zm-6.42-130.618c-1.809-1.809-2.712-3.946-2.712-6.423V45.686c0-2.474.903-4.617 2.712-6.423 1.809-1.809 3.946-2.712 6.423-2.712h18.271c2.474 0 4.617.903 6.423 2.712 1.809 1.807 2.714 3.949 2.714 6.423v82.224c0 2.478-.909 4.615-2.714 6.423-1.807 1.809-3.946 2.712-6.423 2.712H137.05c-2.474.001-4.614-.903-6.423-2.712zm116.056 340.755h-91.365v-82.23h91.365v82.23zm0-100.498h-91.365v-91.358h91.365v91.358zm0-109.639h-91.365v-82.223h91.365v82.223zm109.64 210.137h-91.364v-82.23h91.364v82.23zm0-100.498h-91.364v-91.358h91.364v91.358zm0-109.639h-91.364v-82.223h91.364v82.223zm-6.427-130.618c-1.807-1.809-2.707-3.946-2.707-6.423V45.686c0-2.474.9-4.617 2.707-6.423 1.808-1.809 3.949-2.712 6.427-2.712h18.268c2.478 0 4.617.903 6.427 2.712 1.808 1.807 2.707 3.949 2.707 6.423v82.224c0 2.478-.903 4.615-2.707 6.423-1.807 1.809-3.949 2.712-6.427 2.712h-18.268c-2.477.001-4.626-.903-6.427-2.712zm106.916 340.755h-82.228v-82.23h82.228v82.23zm0-100.498h-82.228v-91.358h82.228v91.358zm0-109.639h-82.228v-82.223h82.228v82.223z\"/>",
+                                                      "classes": [
+                                                        "categories__calendar-svg"
+                                                      ]
+                                                    },
+                                                    {
+                                                      "id": "p-mx65vf7t-5274",
+                                                      "tag": "p",
+                                                      "attrs": {
+                                                        "builder-data-element": "text"
+                                                      },
+                                                      "text": "{item.date_text}"
+                                                    }
+                                                  ],
+                                                  "classes": [
+                                                    "categories__date-cat-item"
+                                                  ]
+                                                }
+                                              ],
+                                              "name": "Date Wrapper",
+                                              "classes": [
+                                                "categories__date-categories-wrapper"
+                                              ]
+                                            }
+                                          ],
+                                          "name": "dateCat Item",
+                                          "classes": [
+                                            "categories__date-cat-item"
+                                          ]
+                                        },
+                                        {
+                                          "id": "div-mx65vf7t-5275",
+                                          "tag": "div",
+                                          "attrs": {
+                                            "builder-data-element": "div"
+                                          },
+                                          "children": [
+                                            {
+                                              "id": "div-mx65vf7t-5276",
+                                              "tag": "div",
+                                              "attrs": {
+                                                "builder-data-element": "flex"
+                                              },
+                                              "children": [
+                                                {
+                                                  "id": "div-mx65vf7t-5277",
+                                                  "tag": "div",
+                                                  "attrs": {
+                                                    "builder-data-element": "flex"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "id": "svg-mx65vf7t-5278",
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "builder-data-element": "svg",
+                                                        "xmlns": "http://www.w3.org/2000/svg",
+                                                        "viewBox": "0 0 15 15"
+                                                      },
+                                                      "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" d=\"M9.875 7.5a2.375 2.375 0 1 1-4.75 0a2.375 2.375 0 0 1 4.75 0Z\"/>",
+                                                      "classes": [
+                                                        "categories__calendar-svg"
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "classes": [
+                                                    "categories__date-cat-item"
+                                                  ]
+                                                }
+                                              ],
+                                              "name": "Date Wrapper",
+                                              "classes": [
+                                                "categories__date-categories-wrapper"
+                                              ]
+                                            }
+                                          ],
+                                          "name": "dateCat Item",
+                                          "classes": [
+                                            "categories__date-cat-item"
+                                          ]
+                                        },
+                                        {
+                                          "id": "div-mx65vf7t-5279",
+                                          "tag": "div",
+                                          "attrs": {
+                                            "builder-data-element": "div"
+                                          },
+                                          "children": [
+                                            {
+                                              "id": "div-mx65vf7t-5280",
+                                              "tag": "div",
+                                              "attrs": {
+                                                "builder-data-element": "flex"
+                                              },
+                                              "children": [
+                                                {
+                                                  "id": "div-mx65vf7t-5281",
+                                                  "tag": "div",
+                                                  "attrs": {
+                                                    "builder-data-element": "flex"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "id": "svg-mx65vf7t-5282",
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "builder-data-element": "svg",
+                                                        "xmlns": "http://www.w3.org/2000/svg",
+                                                        "viewBox": "0 0 20 20"
+                                                      },
+                                                      "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"#000000\" d=\"M2.282 3.828c-.35.063-.566.189-.691.374a1.33 1.33 0 0 0-.225.841v11.718L.002 15.82V5.072A2.6 2.6 0 0 1 .45 3.474c.357-.53.929-.85 1.666-.966l.108-.008h3.56c.742.038 1.355.35 1.783.917c.387.51.472.91.484 1.639c.002.088.003.15.006.201c.046 0 .109-.003.193-.01h5.636l.101.008a2.6 2.6 0 0 1 1.489.724c.435.431.632 1.028.614 1.734v1.799h-1.364V7.698c.01-.39-.073-.639-.224-.789a1.21 1.21 0 0 0-.671-.333l-5.516-.003c-.854.08-1.504-.252-1.601-1.018a3.953 3.953 0 0 1-.027-.478c-.008-.475-.043-.642-.218-.873a.908.908 0 0 0-.72-.376H2.281Zm15.772 5.504c.831.014 1.46.304 1.77.908c.294.574.21 1.226-.18 1.91l-.054.08l-2.843 3.626c-.34.448-.73.818-1.172 1.106c-.483.316-1.088.49-1.851.538H2.016c-.633 0-1.13-.141-1.472-.477c-.42-.414-.589-.85-.531-1.394c.035-.338.169-.668.415-1.022l3.445-3.833c.538-.558 1.02-.94 1.465-1.147c.404-.187.888-.282 1.444-.294h11.272ZM7.012 10.66c-.476-.009-.839.051-1.088.166c-.265.123-.624.409-1.013.807l-3.376 3.749a.858.858 0 0 0-.165.383c-.015.139.003.186.143.323c.04.039.2.084.503.084l11.663.002c.494-.032.87-.14 1.136-.314c.308-.201.585-.464.84-.801l2.82-3.594c.17-.311.191-.508.128-.631c-.05-.098-.202-.168-.56-.174H7.012Z\"/>",
+                                                      "classes": [
+                                                        "categories__calendar-svg"
+                                                      ]
+                                                    },
+                                                    {
+                                                      "id": "loop-mx65vf7t-5283",
+                                                      "tag": "loop",
+                                                      "attrs": {
+                                                        "builder-data-element": "loop"
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "id": "span-mx65vf7t-5284",
+                                                          "tag": "span",
+                                                          "attrs": {
+                                                            "builder-data-element": "text"
+                                                          },
+                                                          "text": "{person}",
+                                                          "classes": [
+                                                            "people__item"
+                                                          ]
+                                                        }
+                                                      ],
+                                                      "loop": {
+                                                        "source": "custom",
+                                                        "collection": "",
+                                                        "itemName": "person",
+                                                        "sortDir": "desc",
+                                                        "custom": "item.people"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "classes": [
+                                                    "categories__date-cat-item"
+                                                  ]
+                                                }
+                                              ],
+                                              "name": "Date Wrapper",
+                                              "classes": [
+                                                "categories__date-categories-wrapper"
+                                              ]
+                                            }
+                                          ],
+                                          "name": "dateCat Item",
+                                          "classes": [
+                                            "categories__date-cat-item"
+                                          ]
+                                        }
+                                      ],
+                                      "name": "Date Categories Wrapper",
+                                      "classes": [
+                                        "categories__date-categories-wrapper"
+                                      ]
+                                    },
+                                    {
+                                      "id": "div-mx65vf7t-5285",
+                                      "tag": "div",
+                                      "attrs": {
+                                        "builder-data-element": "flex"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "p-mx65vf7t-5286",
+                                          "tag": "p",
+                                          "attrs": {
+                                            "builder-data-element": "text"
+                                          },
+                                          "text": "{item.excerpt}",
+                                          "classes": [
+                                            "categories__excerpt-content"
+                                          ]
+                                        }
+                                      ],
+                                      "name": "Excerpt Wrapper",
+                                      "classes": [
+                                        "categories__excerpt-wrapper"
+                                      ]
+                                    }
+                                  ],
+                                  "name": "Content Wrapper",
+                                  "classes": [
+                                    "categories__content-wrapper"
+                                  ]
+                                },
+                                {
+                                  "id": "figure-mx65vf7t-5287",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mx65vf7t-5288",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "{item.featured_image}",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      },
+                                      "classes": [
+                                        "categories__media"
+                                      ]
+                                    }
+                                  ],
+                                  "classes": [
+                                    "categories__media-wrapper"
+                                  ]
+                                }
+                              ],
+                              "name": "Card",
+                              "classes": [
+                                "categories__card",
+                                "categories__card--oldies"
+                              ]
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "Number(item.date.slice(0, 4)) < 2026"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "src83jxwjc",
+                        "apiSlug": "news"
+                      }
+                    }
+                  ],
+                  "classes": [
+                    "categories__grid"
+                  ],
+                  "name": "Oldies"
                 }
               ],
               "classes": [
@@ -2137,7 +2527,8 @@
           "name": "Global",
           "rules": []
         }
-      ]
+      ],
+      "seo": {}
     },
     "news": {
       "route": "news",
@@ -2182,17 +2573,17 @@
     "src/components/GalleryItem.astro": "d4444edcb421e002*f1c2bc570c73b6fd",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
-    "src/data/sources/news.js": "d373057a44908a64",
+    "src/data/sources/news.js": "8afa465aede6f82b",
     "src/layouts/MainLayout.astro": "10fa562c003d16d6",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "d22a8f60aa181678",
     "src/pages/gallery.astro": "5ea78c134e08c39a",
-    "src/pages/index.astro": "ebb1ae8750dd9e8a",
+    "src/pages/index.astro": "29052deb9f7935d1+",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
-    "src/styles/generated/framework.css": "f5c6e0261cc22fff",
-    "src/styles/generated/global.css": "66412eea2347200b",
+    "src/styles/generated/framework.css": "dcbc1a0160a463c8",
+    "src/styles/generated/global.css": "649eec5f3e436ab6",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
   }
 }

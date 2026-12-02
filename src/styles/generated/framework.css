@@ -12,6 +12,8 @@
 /* Variables */
 :root {
   --grid-1-3: minmax(0, 1fr) minmax(0, 3fr);;
+  --site-page-width: 1366px;
+  --site-page-max-width: 95%;
 }
 
 /* Framework */

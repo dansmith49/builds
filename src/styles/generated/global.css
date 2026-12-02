@@ -156,12 +156,15 @@
 }
 
 .categories__grid {
-    display: grid; justify-items: stretch;
+  display: grid;
+  justify-items: stretch;
 }
 
 .categories-card__container {
   flex-direction: column;
   text-align: center;
+  inline-size: var(--site-page-width);
+  max-inline-size: var(--site-page-max-width);
 }
 
 .categories__calendar-svg {
@@ -195,4 +198,23 @@
   font-weight: var(--heading-weight);
   line-height: var(--heading-line-height);
   letter-spacing: var(--heading-letter-spacing);
+}
+
+.categories-card__section {
+  padding-inline: 0px;
+}
+
+.categories__card--oldies {
+  display: flex;
+  padding: 10px;
+  border: 2px solid;
+  border-color: grey;
+  border-radius: 10px;
+  position: relative;
+  & .categories__date-cat-item {
+    flex-wrap: wrap;
+  }
+  &:hover {
+    transform: scale(0.98);
+  }
 }
