@@ -3,7 +3,8 @@
 /* Global */
 body {
   --heading-color: var(--site-global-text-color);
-  background-color: var(--site-background-color);
+  background-color: light-dark(white, blue);
+  /* var(--site-background-color); */
   color: var(--site-global-text-color);
   & a:link, & a:visited {
     color: var(--site-global-links);

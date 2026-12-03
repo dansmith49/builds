@@ -19,16 +19,6 @@ let news3Entries: Record<string, any>[] = [...(await news())];
     <section class="site-page-upper__section" builder-data-element="section">
       <div class="site-page-upper__container" builder-data-element="container">
         <h1 class="site-page-upper__title" builder-data-element="heading">Family News</h1>
-        <div class="scheme-switch-alpha" builder-data-element="div" data-scheme-switch-alpha="" style="--swatch-size: 1.5rem; --dark-swatch-color: black; --light-swatch-color: white;" data-alignment="Inline">
-  <button class="scheme-switch-alpha__button" builder-data-element="button" aria-label="Switch to Dark Scheme">
-    <span class="scheme-switch-alpha__button-label screen-reader-text" builder-data-element="span">Light</span
-    >
-  </button>
-  <button class="scheme-switch-alpha__button" builder-data-element="button" aria-label="Switch to Dark Scheme">
-    <span class="scheme-switch-alpha__button-label screen-reader-text" builder-data-element="span">Label</span
-    >
-  </button>
-</div>
         <div class="categories__grid" builder-data-element="flex">
           {newsEntries.map((item) => (
             <>

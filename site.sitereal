@@ -440,7 +440,7 @@
       "rules": [
         {
           "selector": "body",
-          "css": "--heading-color: var(--site-global-text-color);\nbackground-color: var(--site-background-color);\ncolor: var(--site-global-text-color);\n& a:link, & a:visited {\n  color: var(--site-global-links);\n}\n& a:hover {\n  color: var(--site-global-hover-links);\n}"
+          "css": "--heading-color: var(--site-global-text-color);\nbackground-color: light-dark(white, blue);\n/* var(--site-background-color); */\ncolor: var(--site-global-text-color);\n& a:link, & a:visited {\n  color: var(--site-global-links);\n}\n& a:hover {\n  color: var(--site-global-hover-links);\n}"
         },
         {
           "selector": ".hero-section",
@@ -926,6 +926,100 @@
           "value": ""
         }
       ]
+    },
+    {
+      "id": "cmp-mx7k9uco-1",
+      "name": "Scheme Switch",
+      "root": [
+        {
+          "id": "div-mx7k9uco-7153",
+          "tag": "div",
+          "attrs": {
+            "builder-data-element": "div",
+            "data-scheme-switch-alpha": "",
+            "style": "--swatch-size: 1.5rem; --dark-swatch-color: black; --light-swatch-color: white;",
+            "data-alignment": "Inline"
+          },
+          "children": [
+            {
+              "id": "button-mx7k9uco-7154",
+              "tag": "button",
+              "classes": [
+                "scheme-switch-alpha__button"
+              ],
+              "attrs": {
+                "builder-data-element": "button",
+                "aria-label": "Switch to Dark Scheme"
+              },
+              "children": [
+                {
+                  "id": "span-mx7k9uco-7155",
+                  "tag": "span",
+                  "classes": [
+                    "scheme-switch-alpha__button-label",
+                    "screen-reader-text"
+                  ],
+                  "text": "Light",
+                  "attrs": {
+                    "builder-data-element": "span"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "button-mx7k9uco-7156",
+              "tag": "button",
+              "classes": [
+                "scheme-switch-alpha__button"
+              ],
+              "attrs": {
+                "builder-data-element": "button",
+                "aria-label": "Switch to Dark Scheme"
+              },
+              "children": [
+                {
+                  "id": "span-mx7k9uco-7157",
+                  "tag": "span",
+                  "classes": [
+                    "scheme-switch-alpha__button-label",
+                    "screen-reader-text"
+                  ],
+                  "text": "Label",
+                  "attrs": {
+                    "builder-data-element": "span"
+                  }
+                }
+              ]
+            }
+          ],
+          "classes": [
+            "scheme-switch-alpha"
+          ],
+          "name": "Scheme Switch"
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-mx7ka0yg-1",
+          "name": "Scheme Switch",
+          "rules": [
+            {
+              "selector": ".scheme-switch-alpha",
+              "css": "display: flex;\nflex-direction: row;\ngap: 0.5ch;\nmax-inline-size: max-content;\nalign-items: center;\n&[data-alignment='vertical' i] {\n  display: flex;\n  flex-direction: column;\n}"
+            },
+            {
+              "selector": ".scheme-switch-alpha__button",
+              "css": "padding: 0;\nmargin: 0;\ninline-size: var(--swatch-size);\nblock-size: var(--swatch-size);\nbackground: var(--swatch-color);\naspect-ratio: 1;\nborder-radius: 50vw;\n&[aria-label*='dark' i] {\n  --swatch-color: var(--dark-swatch-color);\n  border: 1px solid color-mix(in hsl, white 30%, transparent);\n}\n&[aria-label*='light' i] {\n  --swatch-color: var(--light-swatch-color);\n  border: 1px solid color-mix(in hsl, black 30%, transparent);\n}"
+            },
+            {
+              "selector": ".screen-reader-text",
+              "css": "border: 0;\nclip-path: inset(50%);\nheight: 1px;\nmargin: -1px;\noverflow: hidden;\npadding: 0;\nposition: absolute;\nwidth: 1px;\nword-wrap: normal !important;"
+            }
+          ]
+        }
+      ],
+      "js": "const schemeSwitch = document.querySelector('[data-scheme-switch-alpha]');\n\nif (schemeSwitch) {\nconst STORAGE_KEY = 'color-scheme';\nconst buttons = schemeSwitch.querySelectorAll('button');\nconst lightButton = buttons[0];\nconst darkButton = buttons[1];\n\nfunction updateScheme(isDark) {\n  const scheme = isDark ? 'dark' : 'light';\n  \n  // Update button states\n  lightButton.setAttribute('aria-pressed', isDark ? 'false' : 'true');\n  darkButton.setAttribute('aria-pressed', isDark ? 'true' : 'false');\n  \n  lightButton.setAttribute('aria-label', isDark ? 'Switch to Light Scheme' : 'Light Scheme (active)');\n  darkButton.setAttribute('aria-label', isDark ? 'Dark Scheme (active)' : 'Switch to Dark Scheme');\n  \n  // Apply the scheme\n  document.documentElement.style.colorScheme = scheme;\n}\n\nfunction getPreference() {\n  const saved = localStorage.getItem(STORAGE_KEY);\n  if (saved) {\n    return saved === 'dark';\n  }\n  return window.matchMedia('(prefers-color-scheme: dark)').matches;\n}\n\nfunction setPreference(isDark) {\n  const scheme = isDark ? 'dark' : 'light';\n  localStorage.setItem(STORAGE_KEY, scheme);\n  updateScheme(isDark);\n}\n\n// Set initial state from saved preference or system preference\nupdateScheme(getPreference());\n\n// Listen for changes to system preference (only if no saved preference)\nwindow.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {\n  if (!localStorage.getItem(STORAGE_KEY)) {\n    updateScheme(e.matches);\n  }\n});\n\n// Handle button clicks\nlightButton.addEventListener('click', () => {\n  setPreference(false);\n});\n\ndarkButton.addEventListener('click', () => {\n  setPreference(true);\n});\n}"
     }
   ],
   "templates": [
@@ -1376,6 +1470,11 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "id": "cmp-mx7rebjk-7158",
+                      "tag": "div",
+                      "component": "cmp-mx7k9uco-1"
                     }
                   ]
                 }
@@ -1917,72 +2016,6 @@
                   "classes": [
                     "site-page-upper__title"
                   ]
-                },
-                {
-                  "id": "div-mx7jwo1t-7061",
-                  "tag": "div",
-                  "attrs": {
-                    "builder-data-element": "div",
-                    "data-scheme-switch-alpha": "",
-                    "style": "--swatch-size: 1.5rem; --dark-swatch-color: black; --light-swatch-color: white;",
-                    "data-alignment": "Inline"
-                  },
-                  "children": [
-                    {
-                      "id": "r-button-5",
-                      "tag": "button",
-                      "classes": [
-                        "scheme-switch-alpha__button"
-                      ],
-                      "attrs": {
-                        "builder-data-element": "button",
-                        "aria-label": "Switch to Dark Scheme"
-                      },
-                      "children": [
-                        {
-                          "id": "r-span-6",
-                          "tag": "span",
-                          "classes": [
-                            "scheme-switch-alpha__button-label",
-                            "screen-reader-text"
-                          ],
-                          "text": "Light",
-                          "attrs": {
-                            "builder-data-element": "span"
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "id": "r-button-7",
-                      "tag": "button",
-                      "classes": [
-                        "scheme-switch-alpha__button"
-                      ],
-                      "attrs": {
-                        "builder-data-element": "button",
-                        "aria-label": "Switch to Dark Scheme"
-                      },
-                      "children": [
-                        {
-                          "id": "r-span-8",
-                          "tag": "span",
-                          "classes": [
-                            "scheme-switch-alpha__button-label",
-                            "screen-reader-text"
-                          ],
-                          "text": "Label",
-                          "attrs": {
-                            "builder-data-element": "span"
-                          }
-                        }
-                      ]
-                    }
-                  ],
-                  "classes": [
-                    "scheme-switch-alpha"
-                  ],
-                  "name": "cheme Switch"
                 },
                 {
                   "id": "div-mx0rxjig-28",
@@ -2759,18 +2792,19 @@
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
     "src/components/GalleryItem.astro": "d4444edcb421e002*f1c2bc570c73b6fd",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
+    "src/components/SchemeSwitch.astro": "955c1a4733900693+",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "8afa465aede6f82b",
-    "src/layouts/MainLayout.astro": "10fa562c003d16d6",
+    "src/layouts/MainLayout.astro": "3098cce2d62dd8b6",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "0044222013301102",
     "src/pages/gallery.astro": "f7fa8ea72226ae25",
-    "src/pages/index.astro": "9bade26df937f88f+",
+    "src/pages/index.astro": "029b420f6e5f643f",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
     "src/styles/generated/framework.css": "d64c86300ebc8cfe",
-    "src/styles/generated/global.css": "2be9f1760c5892d3",
+    "src/styles/generated/global.css": "84ed2914e055cf02",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
   }
 }

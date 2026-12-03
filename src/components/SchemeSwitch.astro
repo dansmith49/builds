@@ -1,0 +1,111 @@
+---
+---
+<div class="scheme-switch-alpha" builder-data-element="div" data-scheme-switch-alpha="" style="--swatch-size: 1.5rem; --dark-swatch-color: black; --light-swatch-color: white;" data-alignment="Inline">
+  <button class="scheme-switch-alpha__button" builder-data-element="button" aria-label="Switch to Dark Scheme">
+    <span class="scheme-switch-alpha__button-label screen-reader-text" builder-data-element="span">Light</span>
+  </button>
+  <button class="scheme-switch-alpha__button" builder-data-element="button" aria-label="Switch to Dark Scheme">
+    <span class="scheme-switch-alpha__button-label screen-reader-text" builder-data-element="span">Label</span>
+  </button>
+</div>
+<style>
+  /* Scheme Switch */
+  .scheme-switch-alpha {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5ch;
+    max-inline-size: max-content;
+    align-items: center;
+    &[data-alignment='vertical' i] {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  .scheme-switch-alpha__button {
+    padding: 0;
+    margin: 0;
+    inline-size: var(--swatch-size);
+    block-size: var(--swatch-size);
+    background: var(--swatch-color);
+    aspect-ratio: 1;
+    border-radius: 50vw;
+    &[aria-label*='dark' i] {
+      --swatch-color: var(--dark-swatch-color);
+      border: 1px solid color-mix(in hsl, white 30%, transparent);
+    }
+    &[aria-label*='light' i] {
+      --swatch-color: var(--light-swatch-color);
+      border: 1px solid color-mix(in hsl, black 30%, transparent);
+    }
+  }
+
+  .screen-reader-text {
+    border: 0;
+    clip-path: inset(50%);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+    word-wrap: normal !important;
+  }
+</style>
+<script>
+  const schemeSwitch = document.querySelector('[data-scheme-switch-alpha]');
+
+if (schemeSwitch) {
+  const STORAGE_KEY = 'color-scheme';
+  const buttons = schemeSwitch.querySelectorAll('button');
+  const lightButton = buttons[0];
+  const darkButton = buttons[1];
+
+  function updateScheme(isDark) {
+    const scheme = isDark ? 'dark' : 'light';
+    
+    // Update button states
+    lightButton.setAttribute('aria-pressed', isDark ? 'false' : 'true');
+    darkButton.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+    
+    lightButton.setAttribute('aria-label', isDark ? 'Switch to Light Scheme' : 'Light Scheme (active)');
+    darkButton.setAttribute('aria-label', isDark ? 'Dark Scheme (active)' : 'Switch to Dark Scheme');
+    
+    // Apply the scheme
+    document.documentElement.style.colorScheme = scheme;
+  }
+
+  function getPreference() {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      return saved === 'dark';
+    }
+    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+
+  function setPreference(isDark) {
+    const scheme = isDark ? 'dark' : 'light';
+    localStorage.setItem(STORAGE_KEY, scheme);
+    updateScheme(isDark);
+  }
+
+  // Set initial state from saved preference or system preference
+  updateScheme(getPreference());
+
+  // Listen for changes to system preference (only if no saved preference)
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+    if (!localStorage.getItem(STORAGE_KEY)) {
+      updateScheme(e.matches);
+    }
+  });
+
+  // Handle button clicks
+  lightButton.addEventListener('click', () => {
+    setPreference(false);
+  });
+
+  darkButton.addEventListener('click', () => {
+    setPreference(true);
+  });
+}
+</script>
