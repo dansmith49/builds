@@ -1919,6 +1919,72 @@
                   ]
                 },
                 {
+                  "id": "div-mx7jwo1t-7061",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div",
+                    "data-scheme-switch-alpha": "",
+                    "style": "--swatch-size: 1.5rem; --dark-swatch-color: black; --light-swatch-color: white;",
+                    "data-alignment": "Inline"
+                  },
+                  "children": [
+                    {
+                      "id": "r-button-5",
+                      "tag": "button",
+                      "classes": [
+                        "scheme-switch-alpha__button"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "button",
+                        "aria-label": "Switch to Dark Scheme"
+                      },
+                      "children": [
+                        {
+                          "id": "r-span-6",
+                          "tag": "span",
+                          "classes": [
+                            "scheme-switch-alpha__button-label",
+                            "screen-reader-text"
+                          ],
+                          "text": "Light",
+                          "attrs": {
+                            "builder-data-element": "span"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "r-button-7",
+                      "tag": "button",
+                      "classes": [
+                        "scheme-switch-alpha__button"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "button",
+                        "aria-label": "Switch to Dark Scheme"
+                      },
+                      "children": [
+                        {
+                          "id": "r-span-8",
+                          "tag": "span",
+                          "classes": [
+                            "scheme-switch-alpha__button-label",
+                            "screen-reader-text"
+                          ],
+                          "text": "Label",
+                          "attrs": {
+                            "builder-data-element": "span"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "scheme-switch-alpha"
+                  ],
+                  "name": "cheme Switch"
+                },
+                {
                   "id": "div-mx0rxjig-28",
                   "tag": "div",
                   "attrs": {
@@ -2699,7 +2765,7 @@
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "0044222013301102",
     "src/pages/gallery.astro": "f7fa8ea72226ae25",
-    "src/pages/index.astro": "0923645d55121997+",
+    "src/pages/index.astro": "9bade26df937f88f+",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
