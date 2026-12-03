@@ -2,6 +2,7 @@
 
 /* Global */
 body {
+  /* Start CSS required for Color Scheme Component */
   --heading-color: var(--site-global-text-color);
   background-color: var(--site-background-color);
   color: var(--site-global-text-color);
@@ -11,6 +12,7 @@ body {
   & a:hover:not(.sitereal-nav__link) {
     color: var(--site-global-hover-links);
   }
+  /* End CSS required for Color Scheme Component */
 }
 
 .hero-section {
