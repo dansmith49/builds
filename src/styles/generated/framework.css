@@ -14,7 +14,7 @@
   --grid-1-3: minmax(0, 1fr) minmax(0, 3fr);;
   --site-page-width: 1206px;
   --site-page-max-width: 95%;
-  --site-background-color: var(--secondary);;
+  --site-background-color: light-dark(white, var(--secondary));;
   --site-global-links: var(--primary);;
   --site-global-hover-links: var(--primary);;
   --site-global-text-color: #ffffff;
