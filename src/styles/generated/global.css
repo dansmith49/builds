@@ -5,10 +5,10 @@ body {
   --heading-color: var(--site-global-text-color);
   background-color: var(--site-background-color);
   color: var(--site-global-text-color);
-  & a:link, & a:visited {
+  & a:link:not(.sitereal-nav__link), & a:visited:not(.sitereal-nav__link) {
     color: var(--site-global-links);
   }
-  & a:hover {
+  & a:hover:not(.sitereal-nav__link) {
     color: var(--site-global-hover-links);
   }
 }

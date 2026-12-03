@@ -416,21 +416,21 @@
       "name": "site-global-links",
       "slug": "site-global-links",
       "type": "color",
-      "value": "var(--primary);"
+      "value": "light-dark(red, var(--primary));"
     },
     {
       "id": "var-mx6u2c7z-2",
       "name": "site-global-hover-links",
       "slug": "site-global-hover-links",
       "type": "color",
-      "value": "var(--primary);"
+      "value": "light-dark(red, var(--primary));"
     },
     {
       "id": "var-mx6u4fdz-3",
       "name": "site-global-text-color",
       "slug": "site-global-text-color",
       "type": "color",
-      "value": "#ffffff"
+      "value": "light-dark(black, white)"
     }
   ],
   "styles": [
@@ -440,7 +440,7 @@
       "rules": [
         {
           "selector": "body",
-          "css": "--heading-color: var(--site-global-text-color);\nbackground-color: var(--site-background-color);\ncolor: var(--site-global-text-color);\n& a:link, & a:visited {\n  color: var(--site-global-links);\n}\n& a:hover {\n  color: var(--site-global-hover-links);\n}"
+          "css": "--heading-color: var(--site-global-text-color);\nbackground-color: var(--site-background-color);\ncolor: var(--site-global-text-color);\n& a:link:not(.sitereal-nav__link), & a:visited:not(.sitereal-nav__link) {\n  color: var(--site-global-links);\n}\n& a:hover:not(.sitereal-nav__link) {\n  color: var(--site-global-hover-links);\n}"
         },
         {
           "selector": ".hero-section",
@@ -1196,7 +1196,10 @@
                                     "href": "/",
                                     "data-nav-part": "link"
                                   },
-                                  "text": "Home"
+                                  "text": "Home",
+                                  "classes": [
+                                    "sitereal-nav__link"
+                                  ]
                                 }
                               ],
                               "name": "Nav Home"
@@ -1217,7 +1220,10 @@
                                     "href": "/gallery",
                                     "data-nav-part": "link"
                                   },
-                                  "text": "Gallery"
+                                  "text": "Gallery",
+                                  "classes": [
+                                    "sitereal-nav__link"
+                                  ]
                                 }
                               ],
                               "name": "Nav Gallery"
@@ -1285,7 +1291,10 @@
                                             "href": "/services/design",
                                             "data-nav-part": "link"
                                           },
-                                          "text": "Design"
+                                          "text": "Design",
+                                          "classes": [
+                                            "sitereal-nav__link"
+                                          ]
                                         }
                                       ]
                                     },
@@ -1305,7 +1314,10 @@
                                             "href": "/services/development",
                                             "data-nav-part": "link"
                                           },
-                                          "text": "Development"
+                                          "text": "Development",
+                                          "classes": [
+                                            "sitereal-nav__link"
+                                          ]
                                         }
                                       ]
                                     },
@@ -1325,7 +1337,10 @@
                                             "href": "/services/consulting",
                                             "data-nav-part": "link"
                                           },
-                                          "text": "Consulting"
+                                          "text": "Consulting",
+                                          "classes": [
+                                            "sitereal-nav__link"
+                                          ]
                                         }
                                       ]
                                     }
@@ -1350,7 +1365,10 @@
                                     "href": "/cemeteries",
                                     "data-nav-part": "link"
                                   },
-                                  "text": "Cemeteries"
+                                  "text": "Cemeteries",
+                                  "classes": [
+                                    "sitereal-nav__link"
+                                  ]
                                 }
                               ],
                               "name": "Nav Cemeteries"
@@ -1418,7 +1436,10 @@
                                             "href": "/services/design",
                                             "data-nav-part": "link"
                                           },
-                                          "text": "Design"
+                                          "text": "Design",
+                                          "classes": [
+                                            "sitereal-nav__link"
+                                          ]
                                         }
                                       ]
                                     },
@@ -1438,7 +1459,10 @@
                                             "href": "/services/development",
                                             "data-nav-part": "link"
                                           },
-                                          "text": "Development"
+                                          "text": "Development",
+                                          "classes": [
+                                            "sitereal-nav__link"
+                                          ]
                                         }
                                       ]
                                     },
@@ -1458,7 +1482,10 @@
                                             "href": "/services/consulting",
                                             "data-nav-part": "link"
                                           },
-                                          "text": "Consulting"
+                                          "text": "Consulting",
+                                          "classes": [
+                                            "sitereal-nav__link"
+                                          ]
                                         }
                                       ]
                                     }
@@ -2795,7 +2822,7 @@
     "src/components/SchemeSwitch.astro": "ae991a800bee7fce+",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "8afa465aede6f82b",
-    "src/layouts/MainLayout.astro": "3098cce2d62dd8b6",
+    "src/layouts/MainLayout.astro": "5ea3dd964ac9746c",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "0044222013301102",
     "src/pages/gallery.astro": "f7fa8ea72226ae25",
@@ -2803,8 +2830,8 @@
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
-    "src/styles/generated/framework.css": "5e3952ee6e6920b8",
-    "src/styles/generated/global.css": "2be9f1760c5892d3",
+    "src/styles/generated/framework.css": "8ab61544eb534999",
+    "src/styles/generated/global.css": "5d683d560abe5f9a",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "80d41524a206b00f"
   }
 }

@@ -15,9 +15,9 @@
   --site-page-width: 1206px;
   --site-page-max-width: 95%;
   --site-background-color: light-dark(white, var(--secondary));;
-  --site-global-links: var(--primary);;
-  --site-global-hover-links: var(--primary);;
-  --site-global-text-color: #ffffff;
+  --site-global-links: light-dark(red, var(--primary));;
+  --site-global-hover-links: light-dark(red, var(--primary));;
+  --site-global-text-color: light-dark(black, white);
 }
 
 /* Framework */
