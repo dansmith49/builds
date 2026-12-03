@@ -565,6 +565,22 @@
         {
           "selector": ".site-page-upper__section--oldies",
           "css": "padding-block-start: var(--section-space-s);\npadding-block-end: var(--section-space-m);"
+        },
+        {
+          "selector": ".site-page-upper__container--news",
+          "css": "text-align: left;\ninline-size: 900px;"
+        },
+        {
+          "selector": ".gallery-grid",
+          "css": "max-width: 1366px;\nmargin: 0 auto;"
+        },
+        {
+          "selector": ".gallery-grid__grid--four",
+          "css": "  align-items: initial;\n  gap: 10px;\n  display: grid;\n  @media (width >= 380px) {\n    display: grid;\n    grid-template-columns: repeat(2, 1fr);\n  }\n\n  @media (width >= 500px) {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n  }\n\n  @media (width >= 768px) {\n    display: grid;\n    grid-template-columns: repeat(4, 1fr);\n  }"
+        },
+        {
+          "selector": ".lightbox",
+          "css": "display: none;\nposition: fixed;\ntop: 0;\nleft: 0;\nwidth: 100%;\nheight: 100%;\nbackground-color: rgba(0, 0, 0, 0.8);\njustify-content: center;\nalign-items: center;\nz-index: 1000;\n& .lightbox-description {\n  position: absolute;\n  left: 50%;\n  bottom: 1.5rem;\n  transform: translateX(-50%);\n  max-width: 90%;\n  padding: 0.75rem 1.25rem;\n  background: rgba(0, 0, 0, 0.75);\n  color: #fff;\n  border-radius: calc(var(--radius) * 2);\n  font-size: clamp(0.8rem, 0.306vw + 0.739rem, 1rem);\n  line-height: 1.4;\n  text-align: center;\n  opacity: 0;\n  transition: opacity 0.3s ease;\n}\n&.active .lightbox-description {\n  opacity: 1;\n}\n&.active {\n  display: flex;\n}\n.lightbox-content {\n  max-width: 90%;\n  max-height: calc(90% - 7em);\n  object-fit: contain;\n}\n.close, .nav {\n  color: white;\n  cursor: pointer;\n  user-select: none;\n  padding: 10px;\n  &:focus {\n    outline: 2px solid #fff;\n    outline-offset: 2px;\n  }\n}\n.close {\n  position: absolute;\n  top: 20px;\n  right: 30px;\n  font-size: 3.5rem;\n}\n.nav {\n  position: absolute;\n  top: 50%;\n  transform: translateY(-50%);\n  /* Pijltjes implementatie */\n  /*font-size: 0;  Verberg originele tekst */\n  &::before {\n    font-size: 3rem;\n    font-weight: bold;\n  }\n  &.prev {\n    left: 20px;\n    &::before {\n      content: '‹';\n    }\n  }\n  &.next {\n    right: 20px;\n    &::before {\n      content: '›';\n    }\n  }\n  /* Mobiel aanpassingen */\n  @media (max-width: 768px) {\n    &::before {\n      font-size: 2rem;\n    }\n    padding: 8px;\n  }\n}\n& .sr-only {\n  position: absolute;\n  width: 1px;\n  height: 1px;\n  padding: 0;\n  margin: -1px;\n  overflow: hidden;\n  clip: rect(0, 0, 0, 0);\n  border: 0;\n}\n& .lightbox-media-wrapper {\n  position: relative;\n  max-width: 90vw;\n  max-height: calc(90% - 7em);\n  display: flex;\n}\n& .lightbox-media-wrapper iframe {\n  width: 900px !important;\n  height: calc(90vh - 7em)!important;\n  max-width: 90vw;\n  max-height: calc(90vh - 7em);\n  display: flex;\n}\n& .lightbox-content, & .lightbox-video, & .lightbox-youtube {\n  display: block;\n  max-width: 100%;\n  max-height: 80%;\n  object-fit: contain;\n}\n& .lightbox-video {\n  display: none;\n}\n/* hidden by default */"
         }
       ]
     }
@@ -1020,6 +1036,195 @@
         }
       ],
       "js": "const schemeSwitch = document.querySelector('[data-scheme-switch-alpha]');\n\nif (schemeSwitch) {\nconst STORAGE_KEY = 'color-scheme';\nconst buttons = schemeSwitch.querySelectorAll('button');\nconst lightButton = buttons[0];\nconst darkButton = buttons[1];\n\nfunction updateScheme(isDark) {\n  const scheme = isDark ? 'dark' : 'light';\n  \n  // Update button states\n  lightButton.setAttribute('aria-pressed', isDark ? 'false' : 'true');\n  darkButton.setAttribute('aria-pressed', isDark ? 'true' : 'false');\n  \n  lightButton.setAttribute('aria-label', isDark ? 'Switch to Light Scheme' : 'Light Scheme (active)');\n  darkButton.setAttribute('aria-label', isDark ? 'Dark Scheme (active)' : 'Switch to Dark Scheme');\n  \n  // Apply the scheme\n  document.documentElement.style.colorScheme = scheme;\n}\n\nfunction getPreference() {\n  const saved = localStorage.getItem(STORAGE_KEY);\n  if (saved) {\n    return saved === 'dark';\n  }\n  return window.matchMedia('(prefers-color-scheme: dark)').matches;\n}\n\nfunction setPreference(isDark) {\n  const scheme = isDark ? 'dark' : 'light';\n  localStorage.setItem(STORAGE_KEY, scheme);\n  updateScheme(isDark);\n}\n\n// Set initial state from saved preference or system preference\nupdateScheme(getPreference());\n\n// Listen for changes to system preference (only if no saved preference)\nwindow.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {\n  if (!localStorage.getItem(STORAGE_KEY)) {\n    updateScheme(e.matches);\n  }\n});\n\n// Handle button clicks\nlightButton.addEventListener('click', () => {\n  setPreference(false);\n});\n\ndarkButton.addEventListener('click', () => {\n  setPreference(true);\n});\n}"
+    },
+    {
+      "id": "cmp-mx80bu8x-2",
+      "name": "Gallery /wo Section",
+      "root": [
+        {
+          "id": "ul-mx80bu8y-7296",
+          "tag": "ul",
+          "attrs": {
+            "builder-data-element": "flex"
+          },
+          "children": [
+            {
+              "id": "slot-mx80bu8y-7297",
+              "tag": "slot",
+              "attrs": {
+                "builder-data-element": "slot"
+              },
+              "children": []
+            }
+          ],
+          "classes": [
+            "gallery-grid",
+            "gallery-grid__grid--four"
+          ]
+        },
+        {
+          "id": "div-mx80c8hr-7309",
+          "tag": "div",
+          "attrs": {
+            "builder-data-element": "div",
+            "role": "dialog",
+            "aria-label": "Lightbox"
+          },
+          "children": [
+            {
+              "id": "div-mx80c8hr-7310",
+              "tag": "div",
+              "classes": [
+                "lightbox-description"
+              ],
+              "attrs": {
+                "builder-data-element": "div",
+                "id": "lightbox-description",
+                "aria-live": "polite"
+              },
+              "name": "Description"
+            },
+            {
+              "id": "button-mx80c8hr-7311",
+              "tag": "button",
+              "classes": [
+                "close"
+              ],
+              "attrs": {
+                "builder-data-element": "button",
+                "aria-label": "Close lightbox"
+              },
+              "text": "×"
+            },
+            {
+              "id": "div-mx80c8hr-7312",
+              "tag": "div",
+              "classes": [
+                "lightbox-media-wrapper"
+              ],
+              "children": [
+                {
+                  "id": "img-mx80c8hr-7313",
+                  "tag": "img",
+                  "classes": [
+                    "lightbox-content"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "image",
+                    "src": "",
+                    "alt": "",
+                    "decoding": "async"
+                  }
+                },
+                {
+                  "id": "video-mx80c8hr-7314",
+                  "tag": "video",
+                  "classes": [
+                    "lightbox-video"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "video",
+                    "playsinline": "playsinline",
+                    "controls": "controls"
+                  }
+                },
+                {
+                  "id": "iframe-mx80c8hr-7315",
+                  "tag": "iframe",
+                  "classes": [
+                    "lightbox-youtube"
+                  ],
+                  "attrs": {
+                    "src": "",
+                    "frameborder": "0",
+                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                    "allowfullscreen": "allowfullscreen"
+                  }
+                }
+              ],
+              "attrs": {
+                "builder-data-element": "div"
+              }
+            },
+            {
+              "id": "button-mx80c8hr-7316",
+              "tag": "button",
+              "classes": [
+                "nav",
+                "prev"
+              ],
+              "attrs": {
+                "builder-data-element": "button",
+                "aria-label": "Previous"
+              },
+              "children": [
+                {
+                  "id": "span-mx80c8hr-7317",
+                  "tag": "span",
+                  "classes": [
+                    "sr-only"
+                  ],
+                  "text": "Previous",
+                  "attrs": {
+                    "builder-data-element": "span"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "button-mx80c8hr-7318",
+              "tag": "button",
+              "classes": [
+                "nav",
+                "next"
+              ],
+              "attrs": {
+                "builder-data-element": "button",
+                "aria-label": "Next"
+              },
+              "children": [
+                {
+                  "id": "span-mx80c8hr-7319",
+                  "tag": "span",
+                  "classes": [
+                    "sr-only"
+                  ],
+                  "text": "Next",
+                  "attrs": {
+                    "builder-data-element": "span"
+                  }
+                }
+              ]
+            }
+          ],
+          "classes": [
+            "lightbox"
+          ],
+          "name": "Lightbox"
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-mx80c55z-2",
+          "name": "Gallery /wo Section",
+          "rules": [
+            {
+              "selector": ".gallery-grid__grid--four",
+              "css": "  align-items: initial;\n  gap: 10px;\n  display: grid;\n  @media (width >= 380px) {\n    display: grid;\n    grid-template-columns: repeat(2, 1fr);\npadding-inline-start: 0px;\n  }\n\n  @media (width >= 500px) {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n  }\n\n  @media (width >= 768px) {\n    display: grid;\n    grid-template-columns: repeat(4, 1fr);\n  }"
+            }
+          ]
+        }
+      ],
+      "js": "const figures       = document.querySelectorAll('.gallery-item');\nconst lightbox      = document.querySelector('.lightbox');\nconst lightboxImg   = document.querySelector('.lightbox-content');\nconst lightboxVideo = document.querySelector('.lightbox-video');\nconst lightboxYt    = document.querySelector('.lightbox-youtube');\nconst closeBtn      = document.querySelector('.close');\nconst prevBtn       = document.querySelector('.prev');\nconst nextBtn       = document.querySelector('.next');\nconst descriptionEl = document.getElementById('lightbox-description');\n\nlet currentIndex = 0;\n\n/* helpers ------------------------------------------------------- */\nfunction disableScroll()  { document.body.style.overflow = 'hidden'; }\nfunction enableScroll()   { document.body.style.overflow = ''; }\n\nfunction updateDescription(index) {\nconst raw = figures[index].querySelector('img').dataset.description || '';\ndescriptionEl.innerHTML = raw.trim().replace(/\\\\n/g, '<br>');\ndescriptionEl.style.display = raw.trim() ? 'block' : 'none';\n}\n\nfunction stopAllMedia() {\nlightboxVideo.pause();\nlightboxVideo.src = '';\nlightboxYt.src = '';\n}\n\nfunction openLightbox(index) {\ncurrentIndex = index;\nconst figure   = figures[currentIndex];\nconst vSrc     = figure.dataset.videolink;\nconst ytSrc    = figure.dataset.ytubelink;\n\n// hide all three media containers\nlightboxImg.style.display   = 'none';\nlightboxVideo.style.display = 'none';\nlightboxYt.style.display    = 'none';\n\nif (vSrc) {                            // local video\n  lightboxVideo.src = vSrc;\n  lightboxVideo.autoplay = true;\n  lightboxVideo.load();\n  lightboxVideo.style.display = 'block';\n} else if (ytSrc) {                    // YouTube\n  lightboxYt.src = ytSrc + (ytSrc.includes('?') ? '&' : '?') + 'autoplay=1';\n  lightboxYt.style.display = 'block';\n} else {                               // plain image\n  lightboxImg.src = figure.querySelector('img').src;\n  lightboxImg.alt = figure.querySelector('img').alt;\n  lightboxImg.style.display = 'block';\n}\n\nupdateDescription(currentIndex);\nlightbox.classList.add('active');\ndisableScroll();\n}\n\nfunction closeLightbox() {\nlightbox.classList.remove('active');\nstopAllMedia();\nenableScroll();\n}\n\nfunction move(step) {\nstopAllMedia();\nconst next = (currentIndex + step + figures.length) % figures.length;\nopenLightbox(next);\n}\n\n/* events -------------------------------------------------------- */\nfigures.forEach((fig, idx) => {\nconst img = fig.querySelector('img');\n['click', 'keydown'].forEach(evt =>\n  img.addEventListener(evt, e => {\n    if (evt === 'click' || (e.key === 'Enter' || e.key === ' ')) {\n      e.preventDefault();\n      openLightbox(idx);\n    }\n  })\n);\n});\n\ncloseBtn.addEventListener('click', closeLightbox);\nprevBtn.addEventListener('click', () => move(-1));\nnextBtn.addEventListener('click', () => move(1));\n\nlightbox.addEventListener('click', e => {\nif (e.target === lightbox) closeLightbox();\n});\n\ndocument.addEventListener('keydown', e => {\nif (!lightbox.classList.contains('active')) return;\nif (e.key === 'ArrowLeft') move(-1);\nif (e.key === 'ArrowRight') move(1);\nif (e.key === 'Escape') closeLightbox();\n});",
+      "props": [
+        {
+          "name": "containerwidth",
+          "type": "text",
+          "value": "",
+          "label": "containerWidth"
+        }
+      ]
     }
   ],
   "templates": [
@@ -2878,7 +3083,44 @@
     "news/beat-the-heat": {
       "route": "news/beat-the-heat",
       "title": "Beat the Heat",
-      "root": [],
+      "root": [
+        {
+          "id": "section-mx7z5had-7164",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mx7z5had-7165",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mx7z5had-7166",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Beat the Heat",
+                  "classes": [
+                    "page-title"
+                  ]
+                }
+              ],
+              "classes": [
+                "site-page-upper__container",
+                "site-page-upper__container--news"
+              ]
+            }
+          ],
+          "classes": [
+            "site-page-upper__section"
+          ]
+        }
+      ],
       "stylesheets": [
         {
           "id": "global",
@@ -2890,7 +3132,302 @@
     "news/quebec-2026": {
       "route": "news/quebec-2026",
       "title": "Quebec 2026",
-      "root": [],
+      "root": [
+        {
+          "id": "section-mx7z5lro-7167",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mx7z5lro-7168",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mx7z5lro-7169",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Quebec 2026",
+                  "classes": [
+                    "page-title"
+                  ],
+                  "name": "Upper Title"
+                },
+                {
+                  "id": "div-mx7zc71z-7208",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mx7zc71z-7209",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mx7zc71z-7210",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "flex"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mx7zc71z-7211",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "svg-mx7zc71z-7212",
+                                  "tag": "svg",
+                                  "attrs": {
+                                    "builder-data-element": "svg",
+                                    "xmlns": "http://www.w3.org/2000/svg",
+                                    "version": "1.1",
+                                    "viewBox": "0 0 511.634 511.634",
+                                    "style": "enable-background:new 0 0 511.634 511.634",
+                                    "xml:space": "preserve"
+                                  },
+                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M482.513 83.942c-7.225-7.233-15.797-10.85-25.694-10.85h-36.541v-27.41c0-12.56-4.477-23.315-13.422-32.261C397.906 4.475 387.157 0 374.591 0h-18.268c-12.565 0-23.318 4.475-32.264 13.422-8.949 8.945-13.422 19.701-13.422 32.261v27.41h-109.63v-27.41c0-12.56-4.475-23.315-13.422-32.261C178.64 4.475 167.886 0 155.321 0H137.05c-12.562 0-23.317 4.475-32.264 13.422-8.945 8.945-13.421 19.701-13.421 32.261v27.41H54.823c-9.9 0-18.464 3.617-25.697 10.85-7.233 7.232-10.85 15.8-10.85 25.697v365.453c0 9.89 3.617 18.456 10.85 25.693 7.232 7.231 15.796 10.849 25.697 10.849h401.989c9.897 0 18.47-3.617 25.694-10.849 7.234-7.234 10.852-15.804 10.852-25.693V109.639c-.001-9.9-3.615-18.464-10.845-25.697zM137.047 475.088H54.823v-82.23h82.224v82.23zm0-100.498H54.823v-91.358h82.224v91.358zm0-109.639H54.823v-82.223h82.224v82.223zm-6.42-130.618c-1.809-1.809-2.712-3.946-2.712-6.423V45.686c0-2.474.903-4.617 2.712-6.423 1.809-1.809 3.946-2.712 6.423-2.712h18.271c2.474 0 4.617.903 6.423 2.712 1.809 1.807 2.714 3.949 2.714 6.423v82.224c0 2.478-.909 4.615-2.714 6.423-1.807 1.809-3.946 2.712-6.423 2.712H137.05c-2.474.001-4.614-.903-6.423-2.712zm116.056 340.755h-91.365v-82.23h91.365v82.23zm0-100.498h-91.365v-91.358h91.365v91.358zm0-109.639h-91.365v-82.223h91.365v82.223zm109.64 210.137h-91.364v-82.23h91.364v82.23zm0-100.498h-91.364v-91.358h91.364v91.358zm0-109.639h-91.364v-82.223h91.364v82.223zm-6.427-130.618c-1.807-1.809-2.707-3.946-2.707-6.423V45.686c0-2.474.9-4.617 2.707-6.423 1.808-1.809 3.949-2.712 6.427-2.712h18.268c2.478 0 4.617.903 6.427 2.712 1.808 1.807 2.707 3.949 2.707 6.423v82.224c0 2.478-.903 4.615-2.707 6.423-1.807 1.809-3.949 2.712-6.427 2.712h-18.268c-2.477.001-4.626-.903-6.427-2.712zm106.916 340.755h-82.228v-82.23h82.228v82.23zm0-100.498h-82.228v-91.358h82.228v91.358zm0-109.639h-82.228v-82.223h82.228v82.223z\"/>",
+                                  "classes": [
+                                    "categories__calendar-svg"
+                                  ]
+                                },
+                                {
+                                  "id": "p-mx7zc71z-7213",
+                                  "tag": "p",
+                                  "attrs": {
+                                    "builder-data-element": "text"
+                                  },
+                                  "text": "September 18, 2026"
+                                }
+                              ],
+                              "classes": [
+                                "categories__date-cat-item"
+                              ]
+                            }
+                          ],
+                          "name": "Date Wrapper",
+                          "classes": [
+                            "categories__date-categories-wrapper"
+                          ]
+                        }
+                      ],
+                      "name": "dateCat Item",
+                      "classes": [
+                        "categories__date-cat-item"
+                      ]
+                    },
+                    {
+                      "id": "div-mx7zc71z-7214",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mx7zc71z-7215",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "flex"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mx7zc720-7216",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "svg-mx7zc720-7217",
+                                  "tag": "svg",
+                                  "attrs": {
+                                    "builder-data-element": "svg",
+                                    "xmlns": "http://www.w3.org/2000/svg",
+                                    "viewBox": "0 0 15 15"
+                                  },
+                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" d=\"M9.875 7.5a2.375 2.375 0 1 1-4.75 0a2.375 2.375 0 0 1 4.75 0Z\"/>",
+                                  "classes": [
+                                    "categories__calendar-svg"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "categories__date-cat-item"
+                              ]
+                            }
+                          ],
+                          "name": "Date Wrapper",
+                          "classes": [
+                            "categories__date-categories-wrapper"
+                          ]
+                        }
+                      ],
+                      "name": "dateCat Item",
+                      "classes": [
+                        "categories__date-cat-item"
+                      ]
+                    },
+                    {
+                      "id": "div-mx7zc720-7218",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mx7zc720-7219",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "flex"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mx7zc720-7220",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "svg-mx7zc720-7221",
+                                  "tag": "svg",
+                                  "attrs": {
+                                    "builder-data-element": "svg",
+                                    "xmlns": "http://www.w3.org/2000/svg",
+                                    "viewBox": "0 0 1024 1024"
+                                  },
+                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M746 835.28L544.529 723.678c74.88-58.912 95.216-174.688 95.216-239.601v-135.12c0-89.472-118.88-189.12-238.288-189.12c-119.376 0-241.408 99.664-241.408 189.12v135.12c0 59.024 24.975 178.433 100.624 239.089L54 835.278S0 859.342 0 889.342v81.088c0 29.84 24.223 54.064 54 54.064h692c29.807 0 54.031-24.224 54.031-54.064v-81.087c0-31.808-54.032-54.064-54.032-54.064zm-9.967 125.215H64.002V903.28c4.592-3.343 11.008-7.216 16.064-9.536c1.503-.688 3.007-1.408 4.431-2.224l206.688-112.096c18.848-10.224 31.344-29.184 33.248-50.528s-7.008-42.256-23.712-55.664c-53.664-43.024-76.656-138.32-76.656-189.152V348.96c0-45.968 86.656-125.12 177.408-125.12c92.432 0 174.288 78.065 174.288 125.12v135.12c0 50.128-15.568 145.84-70.784 189.28a64.098 64.098 0 0 0-24.224 55.664a64.104 64.104 0 0 0 33.12 50.849l201.472 111.6c1.777.975 4.033 2.031 5.905 2.848c4.72 2 10.527 5.343 14.783 8.288v57.887zM969.97 675.936L765.505 564.335c74.88-58.912 98.224-174.688 98.224-239.601v-135.12c0-89.472-121.872-190.128-241.28-190.128c-77.6 0-156.943 42.192-203.12 96.225c26.337 1.631 55.377 1.664 80.465 9.664c33.711-26.256 76.368-41.872 122.656-41.872c92.431 0 177.278 79.055 177.278 126.128v135.12c0 50.127-18.56 145.84-73.775 189.28a64.098 64.098 0 0 0-24.224 55.664a64.104 64.104 0 0 0 33.12 50.848l204.465 111.6c1.776.976 4.032 2.032 5.904 2.848c4.72 2 10.527 5.344 14.783 8.288v56.912H830.817c19.504 14.72 25.408 35.776 32.977 64h106.192c29.807 0 54.03-24.224 54.03-54.064V730.03c-.015-31.84-54.047-54.096-54.047-54.096z\"/>",
+                                  "classes": [
+                                    "categories__calendar-svg"
+                                  ]
+                                },
+                                {
+                                  "id": "span-mx7zc720-7223",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "builder-data-element": "text"
+                                  },
+                                  "text": "Dan, Judy",
+                                  "classes": [
+                                    "people__item"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "categories__date-cat-item"
+                              ]
+                            }
+                          ],
+                          "name": "Date Wrapper",
+                          "classes": [
+                            "categories__date-categories-wrapper"
+                          ]
+                        }
+                      ],
+                      "name": "dateCat Item",
+                      "classes": [
+                        "categories__date-cat-item"
+                      ]
+                    }
+                  ],
+                  "name": "Date Categories Wrapper",
+                  "classes": [
+                    "categories__date-categories-wrapper"
+                  ]
+                },
+                {
+                  "id": "p-mx7zg69g-7224",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Fantastic early fall vacation in Quebec with a visit to Quebec City and some great hikes in Beaupré.",
+                  "name": "Description",
+                  "classes": [
+                    "news__description"
+                  ]
+                },
+                {
+                  "id": "p-mx7zgjbr-7225",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Day 1: On our way to Beaupré we stopped in at the old section of Quebec City which we found very busy with the Grands Prix Cyclistes De Québec bike race.",
+                  "name": "Text Content",
+                  "classes": [
+                    "new__text-content"
+                  ]
+                },
+                {
+                  "id": "cmp-mx80bu8y-7294",
+                  "tag": "div",
+                  "component": "cmp-mx80bu8x-2",
+                  "children": [
+                    {
+                      "id": "cmp-mx7zo5wx-7246",
+                      "tag": "div",
+                      "component": "cmp-mx4w0vvg-2",
+                      "props": {
+                        "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp"
+                      }
+                    },
+                    {
+                      "id": "div-mx81x28c-7321",
+                      "tag": "div",
+                      "component": "cmp-mx4w0vvg-2",
+                      "props": {
+                        "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp"
+                      }
+                    },
+                    {
+                      "id": "div-mx81x4el-7322",
+                      "tag": "div",
+                      "component": "cmp-mx4w0vvg-2",
+                      "props": {
+                        "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp"
+                      }
+                    },
+                    {
+                      "id": "div-mx81x6kd-7323",
+                      "tag": "div",
+                      "component": "cmp-mx4w0vvg-2",
+                      "props": {
+                        "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp"
+                      }
+                    }
+                  ],
+                  "props": {
+                    "inline_size": "700px",
+                    "containerwidth": "700px;"
+                  }
+                }
+              ],
+              "classes": [
+                "site-page-upper__container",
+                "site-page-upper__container--news"
+              ],
+              "name": "Upper Container"
+            }
+          ],
+          "classes": [
+            "site-page-upper__section"
+          ],
+          "name": "Upper Section"
+        }
+      ],
       "stylesheets": [
         {
           "id": "global",
@@ -2905,6 +3442,7 @@
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
     "src/components/GalleryItem.astro": "d4444edcb421e002*f1c2bc570c73b6fd",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
+    "src/components/GalleryWoSection.astro": "e686d0f21807feb0+",
     "src/components/SchemeSwitch.astro": "ae991a800bee7fce+",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "8afa465aede6f82b",
@@ -2914,10 +3452,10 @@
     "src/pages/gallery.astro": "f7fa8ea72226ae25",
     "src/pages/index.astro": "029b420f6e5f643f",
     "src/pages/news.astro": "aa18de3333f4c589",
-    "src/pages/news/beat-the-heat.astro": "2d1dd16f6045b894",
-    "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
+    "src/pages/news/beat-the-heat.astro": "2318142aa0ed9114",
+    "src/pages/news/quebec-2026.astro": "48c4bfca0d2b637e",
     "src/styles/generated/framework.css": "3fef1f10e009ebed",
-    "src/styles/generated/global.css": "34a17b939376db17",
+    "src/styles/generated/global.css": "9e4597d528b6b5b3",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "c84fdaf2ecf1f79f"
   }
 }
