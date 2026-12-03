@@ -54,7 +54,10 @@
 }
 
 [builder-data-element="nav"] {
-  block-size: 54px; background: oklch(32.1% 0 0); color: white; align-self: center;
+  block-size: 54px;
+  background: oklch(32.1% 0 0);
+  color: white;
+  align-self: center;
 }
 
 .site-nav__wrapper {

@@ -1006,7 +1006,7 @@
           "rules": [
             {
               "selector": ".scheme-switch-alpha",
-              "css": "display: flex;\nflex-direction: row;\ngap: 0.5ch;\nmax-inline-size: max-content;\nalign-items: center;\n&[data-alignment='vertical' i] {\n  display: flex;\n  flex-direction: column;\n}"
+              "css": "display: flex;\nflex-direction: row;\ngap: 0.5ch;\nmax-inline-size: max-content;\nalign-items: center;\n&[data-alignment='vertical' i] {\n  display: flex;\n  flex-direction: column;\n}\npadding-inline-start: 15px;"
             },
             {
               "selector": ".scheme-switch-alpha__button",
@@ -1553,7 +1553,7 @@
             },
             {
               "selector": "[builder-data-element=\"nav\"]",
-              "css": "block-size: 54px; background: oklch(32.1% 0 0); color: white; align-self: center;"
+              "css": "block-size: 54px;\nbackground: oklch(32.1% 0 0);\ncolor: white;\nalign-self: center;"
             },
             {
               "selector": ".site-nav__wrapper",
@@ -2792,7 +2792,7 @@
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
     "src/components/GalleryItem.astro": "d4444edcb421e002*f1c2bc570c73b6fd",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
-    "src/components/SchemeSwitch.astro": "955c1a4733900693+",
+    "src/components/SchemeSwitch.astro": "ae991a800bee7fce+",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "8afa465aede6f82b",
     "src/layouts/MainLayout.astro": "3098cce2d62dd8b6",
@@ -2805,6 +2805,6 @@
     "src/pages/news/quebec-2026.astro": "7ab2868f93beb2ab",
     "src/styles/generated/framework.css": "d64c86300ebc8cfe",
     "src/styles/generated/global.css": "84ed2914e055cf02",
-    "src/styles/generated/templates/tpl-mwzigfx8-1.css": "70c874fe9f351fbc"
+    "src/styles/generated/templates/tpl-mwzigfx8-1.css": "80d41524a206b00f"
   }
 }
