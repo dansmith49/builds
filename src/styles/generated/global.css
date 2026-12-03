@@ -12,6 +12,12 @@ body {
   & a:hover:not(.sitereal-nav__link) {
     color: var(--site-global-hover-links);
   }
+  .nav, .sitereal-nav__link {
+    color: #ffffff;
+  }
+  .sitereal-nav__link:hover {
+    color: #d5d5d5;
+  }
   /* End CSS required for Color Scheme Component */
 }
 

@@ -14,9 +14,9 @@
   --grid-1-3: minmax(0, 1fr) minmax(0, 3fr);;
   --site-page-width: 1206px;
   --site-page-max-width: 95%;
-  --site-background-color: light-dark(white, var(--secondary));;
-  --site-global-links: light-dark(red, var(--primary));;
-  --site-global-hover-links: light-dark(red, var(--primary));;
+  --site-background-color: light-dark(#E1E1E1, var(--secondary));;
+  --site-global-links: light-dark(#f23c30, var(--primary));;
+  --site-global-hover-links: light-dark(#ea8578, var(--primary-600));;
   --site-global-text-color: light-dark(black, white);
 }
 
