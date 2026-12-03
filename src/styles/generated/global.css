@@ -170,7 +170,7 @@
   flex-direction: row;
   align-items: center;
   flex-basis: content;
-  gap: 0px;
+  gap: 5px;
   & > span {
     padding-inline-start: 5px;
   }

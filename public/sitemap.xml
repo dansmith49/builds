@@ -3,32 +3,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://staging.natterings.ca/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://staging.natterings.ca/cemeteries</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://staging.natterings.ca/gallery</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://staging.natterings.ca/news</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://staging.natterings.ca/news/beat-the-heat</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://staging.natterings.ca/news/quebec-2026</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
