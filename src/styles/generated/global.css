@@ -58,8 +58,9 @@
   will-change: transform;
   max-inline-size: 95%;
   display: grid;
-  padding-block-end: 20px;
+  padding-block-end: 50px;
   padding-inline-start: 20px;
+  padding-inline-end: 20px;
   gap: 0px;
   @media (width >= 481px) {
     grid-template-columns: var(--grid-1-3);
@@ -275,6 +276,7 @@
 
 .site-page-upper__section {
   padding-inline: 0px;
+  padding-block-end: var(--section-space-s);
 }
 
 .categories__card--oldies {
@@ -342,4 +344,9 @@
 
 .gallery-oldies__title {
   font-size: var(--h3);
+}
+
+.site-page-upper__section--oldies {
+  padding-block-start: var(--section-space-s);
+  padding-block-end: var(--section-space-m);
 }
