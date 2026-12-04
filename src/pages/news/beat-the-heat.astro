@@ -8,6 +8,7 @@ import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mwzigfx8-1.css';
 import { beatTheHeat } from "../../data/sources/beat-the-heat.js";
 let beattheheatEntries: Record<string, any>[] = [...(await beatTheHeat())];
+let beattheheat2Entries: Record<string, any>[] = [...(await beatTheHeat())];
 ---
 <Base title="Beat the Heat" siteName="theodore" canonical="https://staging.natterings.ca/news/beat-the-heat" lang="en-CA">
   <Fragment slot="head">
@@ -58,7 +59,15 @@ let beattheheatEntries: Record<string, any>[] = [...(await beatTheHeat())];
         </GalleryList>
         <p class="news__text-content" builder-data-element="text">A couple of days later she was at Hutcheson Beach with Judy</p>
         <GalleryList maxWidth="700px">
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation002.jpg" focal="bottom" />
+          {beattheheat2Entries.map((item) => (
+            <>
+              {((item.group) === 'group002') && (
+                <>
+                  <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+                </>
+              )}
+            </>
+          ))}
         </GalleryList>
       </div>
     </section>
