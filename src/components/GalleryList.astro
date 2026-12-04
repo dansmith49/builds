@@ -1,0 +1,119 @@
+---
+---
+<ul class="gallery-grid gallery-grid__grid--four" builder-data-element="flex">
+  <slot />
+</ul>
+<div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+  <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+  <button class="close" builder-data-element="button" aria-label="Close lightbox">×</button>
+  <div class="lightbox-media-wrapper" builder-data-element="div">
+    <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+    <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+    <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+  </div>
+  <button class="nav prev" builder-data-element="button" aria-label="Previous">
+    <span class="sr-only" builder-data-element="span">Previous</span>
+  </button>
+  <button class="nav next" builder-data-element="button" aria-label="Next">
+    <span class="sr-only" builder-data-element="span">Next</span>
+  </button>
+</div>
+<script>
+const figures       = document.querySelectorAll('.gallery-item');
+const lightbox      = document.querySelector('.lightbox');
+const lightboxImg   = document.querySelector('.lightbox-content');
+const lightboxVideo = document.querySelector('.lightbox-video');
+const lightboxYt    = document.querySelector('.lightbox-youtube');
+const closeBtn      = document.querySelector('.close');
+const prevBtn       = document.querySelector('.prev');
+const nextBtn       = document.querySelector('.next');
+const descriptionEl = document.getElementById('lightbox-description');
+
+let currentIndex = 0;
+
+/* helpers ------------------------------------------------------- */
+function disableScroll()  { document.body.style.overflow = 'hidden'; }
+function enableScroll()   { document.body.style.overflow = ''; }
+
+function updateDescription(index) {
+  const raw = figures[index].querySelector('img').dataset.description || '';
+  descriptionEl.innerHTML = raw.trim().replace(/\\n/g, '<br>');
+  descriptionEl.style.display = raw.trim() ? 'block' : 'none';
+}
+
+function stopAllMedia() {
+  lightboxVideo.pause();
+  lightboxVideo.src = '';
+  lightboxYt.src = '';
+}
+
+function openLightbox(index) {
+  currentIndex = index;
+  const figure   = figures[currentIndex];
+  const vSrc     = figure.dataset.videolink;
+  const ytSrc    = figure.dataset.ytubelink;
+
+  // hide all three media containers
+  lightboxImg.style.display   = 'none';
+  lightboxVideo.style.display = 'none';
+  lightboxYt.style.display    = 'none';
+
+  if (vSrc) {                            // local video
+    lightboxVideo.src = vSrc;
+    lightboxVideo.autoplay = true;
+    lightboxVideo.load();
+    lightboxVideo.style.display = 'block';
+  } else if (ytSrc) {                    // YouTube
+    lightboxYt.src = ytSrc + (ytSrc.includes('?') ? '&' : '?') + 'autoplay=1';
+    lightboxYt.style.display = 'block';
+  } else {                               // plain image
+    lightboxImg.src = figure.querySelector('img').src;
+    lightboxImg.alt = figure.querySelector('img').alt;
+    lightboxImg.style.display = 'block';
+  }
+
+  updateDescription(currentIndex);
+  lightbox.classList.add('active');
+  disableScroll();
+}
+
+function closeLightbox() {
+  lightbox.classList.remove('active');
+  stopAllMedia();
+  enableScroll();
+}
+
+function move(step) {
+  stopAllMedia();
+  const next = (currentIndex + step + figures.length) % figures.length;
+  openLightbox(next);
+}
+
+/* events -------------------------------------------------------- */
+figures.forEach((fig, idx) => {
+  const img = fig.querySelector('img');
+  ['click', 'keydown'].forEach(evt =>
+    img.addEventListener(evt, e => {
+      if (evt === 'click' || (e.key === 'Enter' || e.key === ' ')) {
+        e.preventDefault();
+        openLightbox(idx);
+      }
+    })
+  );
+});
+
+closeBtn.addEventListener('click', closeLightbox);
+prevBtn.addEventListener('click', () => move(-1));
+nextBtn.addEventListener('click', () => move(1));
+
+lightbox.addEventListener('click', e => {
+  if (e.target === lightbox) closeLightbox();
+});
+
+document.addEventListener('keydown', e => {
+  if (!lightbox.classList.contains('active')) return;
+  if (e.key === 'ArrowLeft') move(-1);
+  if (e.key === 'ArrowRight') move(1);
+  if (e.key === 'Escape') closeLightbox();
+});
+</script>
