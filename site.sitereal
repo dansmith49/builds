@@ -1248,13 +1248,34 @@
           },
           "children": [
             {
-              "id": "r-code-44",
-              "tag": "astro-code",
+              "id": "r-figure-1f3",
+              "tag": "figure",
+              "classes": [
+                "gallery-item"
+              ],
               "attrs": {
-                "builder-data-element": "code"
+                "data-videolink": "{props.videoLink}",
+                "data-ytubelink": "{props.ytLink}",
+                "builder-data-element": "figure"
               },
-              "children": [],
-              "html": "{props.src && (\n   <figure data-videolink={props.videoLink} data-ytubelink={props.ytLink} class=\"gallery-item\" builder-data-element=\"figure\">\n      <img\n        class=\"gallery-item__media\"\n        builder-data-element=\"image\"\n        src={props.src}\n        alt={props.alt}\n        sizes=\"(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw\"\n        loading=\"lazy\"\n        decoding=\"async\"\n        data-description={props.description}\n      />\n   </figure>\n)}"
+              "children": [
+                {
+                  "id": "r-img-1f4",
+                  "tag": "img",
+                  "classes": [
+                    "gallery-item__media"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "image",
+                    "src": "{props.src}",
+                    "alt": "{props.alt}",
+                    "sizes": "(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw",
+                    "loading": "lazy",
+                    "decoding": "async",
+                    "data-description": "{props.description}"
+                  }
+                }
+              ]
             }
           ],
           "classes": [
@@ -1263,7 +1284,6 @@
           "name": "Gallery List Item"
         }
       ],
-      "shape": "plain",
       "stylesheets": [
         {
           "id": "cmpcss-sheet-mx901tve-2",
@@ -1275,7 +1295,7 @@
         {
           "name": "src",
           "type": "text",
-          "value": ""
+          "value": "/images/gallery-placeholder.jpg"
         },
         {
           "name": "alt",
@@ -3529,7 +3549,7 @@
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
     "src/components/GalleryItem.astro": "d4444edcb421e002*f1c2bc570c73b6fd",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
-    "src/components/GalleryItemSimple.astro": "612c785448965281+",
+    "src/components/GalleryItemSimple.astro": "e73d54669d4d3743+",
     "src/components/GalleryList.astro": "facfbd3c5a90be3d+",
     "src/components/SchemeSwitch.astro": "ae991a800bee7fce+",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",

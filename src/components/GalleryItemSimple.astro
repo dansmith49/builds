@@ -6,22 +6,25 @@ interface Props {
   videoLink?: string;
   ytLink?: string;
 }
-const { src = "", alt = "", description = "", videoLink = "", ytLink = "" } = Astro.props;
+const { src = "/images/gallery-placeholder.jpg", alt = "", description = "", videoLink = "", ytLink = "" } = Astro.props;
 const props = { src, alt, description, videoLink, ytLink };
 ---
 <li class="gallery-item__wrapper" builder-data-element="div">
-{props.src && (
-   <figure data-videolink={props.videoLink} data-ytubelink={props.ytLink} class="gallery-item" builder-data-element="figure">
-      <img
-        class="gallery-item__media"
-        builder-data-element="image"
-        src={props.src}
-        alt={props.alt}
-        sizes="(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw"
-        loading="lazy"
-        decoding="async"
-        data-description={props.description}
-      />
-   </figure>
-)}
+  <figure
+    data-videolink={props.videoLink}
+    data-ytubelink={props.ytLink}
+    class="gallery-item"
+    builder-data-element="figure"
+  >
+    <img
+      class="gallery-item__media"
+      builder-data-element="image"
+      src={props.src}
+      alt={props.alt}
+      sizes="(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw"
+      loading="lazy"
+      decoding="async"
+      data-description={props.description}
+    />
+  </figure>
 </li>
