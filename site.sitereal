@@ -520,7 +520,7 @@
         },
         {
           "selector": ".site-page-upper__container",
-          "css": "flex-direction: column;\ntext-align: center;\ninline-size: var(--site-page-width);\nmax-inline-size: var(--site-page-max-width);"
+          "css": "flex-direction: column;\ntext-align: center;\ninline-size: var(--site-page-width);\nmax-inline-size: var(--site-page-max-width);\n& ul {\n\n}"
         },
         {
           "selector": ".categories__calendar-svg",
@@ -1218,7 +1218,11 @@
           "rules": [
             {
               "selector": ".gallery-grid",
-              "css": "margin: 0 auto;\nlist-style: none;\n& .gallery-item {\n  aspect-ratio: 1;\n  overflow: hidden;\n  margin: 0;\n}\n/* Accessibility enhancements */\n& .gallery-item:focus-within {\n  outline: 3px solid #007bff;\n  outline-offset: 2px;\n}\n& figure {\n  display: block;\n  border-radius: calc(var(--radius) * 2);\n  margin-block-start: 1em;\n  margin-block-end: 0;\n  margin-inline-start: 40px;\n  margin-inline-end: 40px;\n  unicode-bidi: isolate;\n  will-change: transform;\n}\n& figure:hover {\n  transform: scale(0.98);\n  transition: transform 0.5s ease;\n}\n& img {\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  display: block;\n  transition: transform 0.3s ease;\n  cursor: pointer !important;\n  overflow: hidden;\n}\n/* play-icon overlay -------------------------------------------------- */\n.gallery-item[data-videolink], .gallery-item[data-ytubelink] {\n  position: relative;\n  cursor: pointer;\n}\n.gallery-item[data-videolink]::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/uploads/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n.gallery-item[data-ytubelink]::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/uploads/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n.gallery-item[data-videolink='']::before, .gallery-item:not([data-videolink])::before {\n  display: none;\n}\n.gallery-item[data-ytubelink='']::after, .gallery-item:not([data-ytubelink])::after {\n  display: none;\n}"
+              "css": "width: 100%;\nlist-style: none;\n\n& .gallery-item {\n  aspect-ratio: 1;\n  overflow: hidden;\n  margin: 0;\n}\n\n/* Accessibility enhancements */\n& .gallery-item:focus-within {\n  outline: 3px solid #007bff;\n  outline-offset: 2px;\n}\n\n& figure {\n  display: block;\n  border-radius: calc(var(--radius) * 2);\n  margin-block-start: 1em;\n  margin-block-end: 0;\n  margin-inline-start: 40px;\n  margin-inline-end: 40px;\n  unicode-bidi: isolate;\n  will-change: transform;\n}\n\n& figure:hover {\n  transform: scale(0.98);\n  transition: transform 0.5s ease;\n}\n\n& img {\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  display: block;\n  transition: transform 0.3s ease;\n  cursor: pointer !important;\n  overflow: hidden;\n}\n\n/* play-icon overlay -------------------------------------------------- */\n.gallery-item[data-videolink], .gallery-item[data-ytubelink] {\n  position: relative;\n  cursor: pointer;\n}\n\n.gallery-item[data-videolink]::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/uploads/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n\n.gallery-item[data-ytubelink]::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/uploads/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n\n.gallery-item[data-videolink='']::before, .gallery-item:not([data-videolink])::before {\n  display: none;\n}\n\n.gallery-item[data-ytubelink='']::after, .gallery-item:not([data-ytubelink])::after {\n  display: none;\n}"
+            },
+            {
+              "selector": ".gallery-grid__grid--four",
+              "css": "align-items: initial;\ngap: 10px;\ndisplay: grid;\n@media (width >= 380px) {\n  display: grid;\n  grid-template-columns: repeat(2, 1fr);\n}\n@media (width >= 500px) {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n}\n@media (width >= 768px) {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n}"
             }
           ]
         }
@@ -3515,7 +3519,7 @@
     "src/components/GalleryItem.astro": "d4444edcb421e002*f1c2bc570c73b6fd",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
     "src/components/GalleryItemSimple.astro": "612c785448965281+",
-    "src/components/GalleryList.astro": "a131d47fc523130d+",
+    "src/components/GalleryList.astro": "facfbd3c5a90be3d+",
     "src/components/SchemeSwitch.astro": "ae991a800bee7fce+",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "8afa465aede6f82b",
@@ -3528,7 +3532,7 @@
     "src/pages/news/beat-the-heat.astro": "2318142aa0ed9114",
     "src/pages/news/quebec-2026.astro": "67d5428a57159597",
     "src/styles/generated/framework.css": "3fef1f10e009ebed",
-    "src/styles/generated/global.css": "56adec22f35f5674",
+    "src/styles/generated/global.css": "7fdfe6c764264d93",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "c84fdaf2ecf1f79f"
   }
 }

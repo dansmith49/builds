@@ -26,18 +26,21 @@ const props = { maxWidth };
 <style>
   /* Gallery List */
   .gallery-grid {
-    margin: 0 auto;
+    width: 100%;
     list-style: none;
+
     & .gallery-item {
       aspect-ratio: 1;
       overflow: hidden;
       margin: 0;
     }
+
     /* Accessibility enhancements */
     & .gallery-item:focus-within {
       outline: 3px solid #007bff;
       outline-offset: 2px;
     }
+
     & figure {
       display: block;
       border-radius: calc(var(--radius) * 2);
@@ -48,10 +51,12 @@ const props = { maxWidth };
       unicode-bidi: isolate;
       will-change: transform;
     }
+
     & figure:hover {
       transform: scale(0.98);
       transition: transform 0.5s ease;
     }
+
     & img {
       width: 100%;
       height: 100%;
@@ -61,11 +66,13 @@ const props = { maxWidth };
       cursor: pointer !important;
       overflow: hidden;
     }
+
     /* play-icon overlay -------------------------------------------------- */
     .gallery-item[data-videolink], .gallery-item[data-ytubelink] {
       position: relative;
       cursor: pointer;
     }
+
     .gallery-item[data-videolink]::before {
       content: '';
       position: absolute;
@@ -75,6 +82,7 @@ const props = { maxWidth };
       pointer-events: none;
       /* let clicks reach the <img> */
     }
+
     .gallery-item[data-ytubelink]::after {
       content: '';
       position: absolute;
@@ -84,11 +92,31 @@ const props = { maxWidth };
       pointer-events: none;
       /* let clicks reach the <img> */
     }
+
     .gallery-item[data-videolink='']::before, .gallery-item:not([data-videolink])::before {
       display: none;
     }
+
     .gallery-item[data-ytubelink='']::after, .gallery-item:not([data-ytubelink])::after {
       display: none;
+    }
+  }
+
+  .gallery-grid__grid--four {
+    align-items: initial;
+    gap: 10px;
+    display: grid;
+    @media (width >= 380px) {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @media (width >= 500px) {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    @media (width >= 768px) {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
     }
   }
 </style>

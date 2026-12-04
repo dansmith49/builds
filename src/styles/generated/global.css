@@ -254,6 +254,9 @@ body {
   text-align: center;
   inline-size: var(--site-page-width);
   max-inline-size: var(--site-page-max-width);
+  & ul {
+
+  }
 }
 
 .categories__calendar-svg {
