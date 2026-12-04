@@ -518,11 +518,6 @@ body {
   /* hidden by default */
 }
 
-.gallery-item__wrapper {
-  position: relative;
-  inline-size: 100%;
-}
-
 .gallery-item__media {
 
   inset: 0;
@@ -530,4 +525,9 @@ body {
   height: 100%;
   object-fit: cover;
   overflow: hidden;
+}
+
+.gallery-item {
+  position: relative;
+  inline-size: 100%;
 }
