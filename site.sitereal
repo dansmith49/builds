@@ -4273,6 +4273,57 @@
                       }
                     }
                   ]
+                },
+                {
+                  "id": "p-mx9b57gi-122",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Day 3: Réserve nationale de faune du Cap-Tourmente",
+                  "name": "Text Content",
+                  "classes": [
+                    "news__text-content"
+                  ]
+                },
+                {
+                  "id": "cmp-mx9b5ox7-123",
+                  "tag": "div",
+                  "component": "cmp-mx8yncic-1",
+                  "children": [
+                    {
+                      "id": "cmp-mx9b5rhr-124",
+                      "tag": "div",
+                      "component": "cmp-mx8zz775-2",
+                      "props": {
+                        "src": "/tucked/2026/2026-09-11-quebec-vacation032.jpg"
+                      }
+                    },
+                    {
+                      "id": "div-mx9b6gx2-125",
+                      "tag": "div",
+                      "component": "cmp-mx8zz775-2",
+                      "props": {
+                        "src": "/tucked/2026/2026-09-11-quebec-vacation033.jpg"
+                      }
+                    },
+                    {
+                      "id": "div-mx9b6ixp-126",
+                      "tag": "div",
+                      "component": "cmp-mx8zz775-2",
+                      "props": {
+                        "src": "/tucked/2026/2026-09-11-quebec-vacation034.jpg"
+                      }
+                    },
+                    {
+                      "id": "div-mx9b6l7o-127",
+                      "tag": "div",
+                      "component": "cmp-mx8zz775-2",
+                      "props": {
+                        "src": "/tucked/2026/2026-09-11-quebec-vacation035.jpg"
+                      }
+                    }
+                  ]
                 }
               ],
               "classes": [
@@ -4315,7 +4366,7 @@
     "src/pages/index.astro": "029b420f6e5f643f",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2318142aa0ed9114",
-    "src/pages/news/quebec-2026.astro": "6a095c0d23ed3633",
+    "src/pages/news/quebec-2026.astro": "7011a6c491668e10",
     "src/styles/generated/framework.css": "3fef1f10e009ebed",
     "src/styles/generated/global.css": "b9d17aaad06810c3",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "c84fdaf2ecf1f79f"
