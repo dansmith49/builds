@@ -549,10 +549,7 @@ body {
   padding-block-end: calc(var(--container-spacing) / 2);
 }
 
-.news__description {
-  padding-block-end: calc(var(--container-spacing) / 2);
-}
-
-.new__text-content {
+.news__text-content {
+  padding-block-start: var(--container-spacing);
   padding-block-end: calc(var(--container-spacing) / 4);
 }
