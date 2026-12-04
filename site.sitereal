@@ -1050,26 +1050,25 @@
       "name": "Gallery List",
       "root": [
         {
-          "id": "ul-mx8yncid-28",
+          "id": "r-ul-173",
           "tag": "ul",
+          "classes": [
+            "gallery-grid",
+            "gallery-grid__grid--four"
+          ],
           "attrs": {
             "builder-data-element": "flex"
           },
           "children": [
             {
-              "id": "slot-mx8yncid-29",
+              "id": "r-slot-174",
               "tag": "slot",
               "attrs": {
                 "builder-data-element": "slot"
               },
               "children": []
             }
-          ],
-          "classes": [
-            "gallery-grid",
-            "gallery-grid__grid--four"
-          ],
-          "name": "Gallery List"
+          ]
         },
         {
           "id": "div-mx8yovsw-41",
@@ -1212,15 +1211,26 @@
           "name": "Lightbox"
         }
       ],
-      "shape": "plain",
       "stylesheets": [
         {
           "id": "cmpcss-sheet-mx8yngrj-1",
           "name": "Gallery List",
-          "rules": []
+          "rules": [
+            {
+              "selector": ".gallery-grid",
+              "css": "margin: 0 auto;\nlist-style: none;\n& .gallery-item {\n  aspect-ratio: 1;\n  overflow: hidden;\n  margin: 0;\n}\n/* Accessibility enhancements */\n& .gallery-item:focus-within {\n  outline: 3px solid #007bff;\n  outline-offset: 2px;\n}\n& figure {\n  display: block;\n  border-radius: calc(var(--radius) * 2);\n  margin-block-start: 1em;\n  margin-block-end: 0;\n  margin-inline-start: 40px;\n  margin-inline-end: 40px;\n  unicode-bidi: isolate;\n  will-change: transform;\n}\n& figure:hover {\n  transform: scale(0.98);\n  transition: transform 0.5s ease;\n}\n& img {\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  display: block;\n  transition: transform 0.3s ease;\n  cursor: pointer !important;\n  overflow: hidden;\n}\n/* play-icon overlay -------------------------------------------------- */\n.gallery-item[data-videolink], .gallery-item[data-ytubelink] {\n  position: relative;\n  cursor: pointer;\n}\n.gallery-item[data-videolink]::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/uploads/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n.gallery-item[data-ytubelink]::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/uploads/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n.gallery-item[data-videolink='']::before, .gallery-item:not([data-videolink])::before {\n  display: none;\n}\n.gallery-item[data-ytubelink='']::after, .gallery-item:not([data-ytubelink])::after {\n  display: none;\n}"
+            }
+          ]
         }
       ],
-      "js": "const figures       = document.querySelectorAll('.gallery-item');\nconst lightbox      = document.querySelector('.lightbox');\nconst lightboxImg   = document.querySelector('.lightbox-content');\nconst lightboxVideo = document.querySelector('.lightbox-video');\nconst lightboxYt    = document.querySelector('.lightbox-youtube');\nconst closeBtn      = document.querySelector('.close');\nconst prevBtn       = document.querySelector('.prev');\nconst nextBtn       = document.querySelector('.next');\nconst descriptionEl = document.getElementById('lightbox-description');\n\nlet currentIndex = 0;\n\n/* helpers ------------------------------------------------------- */\nfunction disableScroll()  { document.body.style.overflow = 'hidden'; }\nfunction enableScroll()   { document.body.style.overflow = ''; }\n\nfunction updateDescription(index) {\nconst raw = figures[index].querySelector('img').dataset.description || '';\ndescriptionEl.innerHTML = raw.trim().replace(/\\\\n/g, '<br>');\ndescriptionEl.style.display = raw.trim() ? 'block' : 'none';\n}\n\nfunction stopAllMedia() {\nlightboxVideo.pause();\nlightboxVideo.src = '';\nlightboxYt.src = '';\n}\n\nfunction openLightbox(index) {\ncurrentIndex = index;\nconst figure   = figures[currentIndex];\nconst vSrc     = figure.dataset.videolink;\nconst ytSrc    = figure.dataset.ytubelink;\n\n// hide all three media containers\nlightboxImg.style.display   = 'none';\nlightboxVideo.style.display = 'none';\nlightboxYt.style.display    = 'none';\n\nif (vSrc) {                            // local video\n  lightboxVideo.src = vSrc;\n  lightboxVideo.autoplay = true;\n  lightboxVideo.load();\n  lightboxVideo.style.display = 'block';\n} else if (ytSrc) {                    // YouTube\n  lightboxYt.src = ytSrc + (ytSrc.includes('?') ? '&' : '?') + 'autoplay=1';\n  lightboxYt.style.display = 'block';\n} else {                               // plain image\n  lightboxImg.src = figure.querySelector('img').src;\n  lightboxImg.alt = figure.querySelector('img').alt;\n  lightboxImg.style.display = 'block';\n}\n\nupdateDescription(currentIndex);\nlightbox.classList.add('active');\ndisableScroll();\n}\n\nfunction closeLightbox() {\nlightbox.classList.remove('active');\nstopAllMedia();\nenableScroll();\n}\n\nfunction move(step) {\nstopAllMedia();\nconst next = (currentIndex + step + figures.length) % figures.length;\nopenLightbox(next);\n}\n\n/* events -------------------------------------------------------- */\nfigures.forEach((fig, idx) => {\nconst img = fig.querySelector('img');\n['click', 'keydown'].forEach(evt =>\n  img.addEventListener(evt, e => {\n    if (evt === 'click' || (e.key === 'Enter' || e.key === ' ')) {\n      e.preventDefault();\n      openLightbox(idx);\n    }\n  })\n);\n});\n\ncloseBtn.addEventListener('click', closeLightbox);\nprevBtn.addEventListener('click', () => move(-1));\nnextBtn.addEventListener('click', () => move(1));\n\nlightbox.addEventListener('click', e => {\nif (e.target === lightbox) closeLightbox();\n});\n\ndocument.addEventListener('keydown', e => {\nif (!lightbox.classList.contains('active')) return;\nif (e.key === 'ArrowLeft') move(-1);\nif (e.key === 'ArrowRight') move(1);\nif (e.key === 'Escape') closeLightbox();\n});"
+      "js": "const figures       = document.querySelectorAll('.gallery-item');\nconst lightbox      = document.querySelector('.lightbox');\nconst lightboxImg   = document.querySelector('.lightbox-content');\nconst lightboxVideo = document.querySelector('.lightbox-video');\nconst lightboxYt    = document.querySelector('.lightbox-youtube');\nconst closeBtn      = document.querySelector('.close');\nconst prevBtn       = document.querySelector('.prev');\nconst nextBtn       = document.querySelector('.next');\nconst descriptionEl = document.getElementById('lightbox-description');\n\nlet currentIndex = 0;\n\n/* helpers ------------------------------------------------------- */\nfunction disableScroll()  { document.body.style.overflow = 'hidden'; }\nfunction enableScroll()   { document.body.style.overflow = ''; }\n\nfunction updateDescription(index) {\nconst raw = figures[index].querySelector('img').dataset.description || '';\ndescriptionEl.innerHTML = raw.trim().replace(/\\\\n/g, '<br>');\ndescriptionEl.style.display = raw.trim() ? 'block' : 'none';\n}\n\nfunction stopAllMedia() {\nlightboxVideo.pause();\nlightboxVideo.src = '';\nlightboxYt.src = '';\n}\n\nfunction openLightbox(index) {\ncurrentIndex = index;\nconst figure   = figures[currentIndex];\nconst vSrc     = figure.dataset.videolink;\nconst ytSrc    = figure.dataset.ytubelink;\n\n// hide all three media containers\nlightboxImg.style.display   = 'none';\nlightboxVideo.style.display = 'none';\nlightboxYt.style.display    = 'none';\n\nif (vSrc) {                            // local video\n  lightboxVideo.src = vSrc;\n  lightboxVideo.autoplay = true;\n  lightboxVideo.load();\n  lightboxVideo.style.display = 'block';\n} else if (ytSrc) {                    // YouTube\n  lightboxYt.src = ytSrc + (ytSrc.includes('?') ? '&' : '?') + 'autoplay=1';\n  lightboxYt.style.display = 'block';\n} else {                               // plain image\n  lightboxImg.src = figure.querySelector('img').src;\n  lightboxImg.alt = figure.querySelector('img').alt;\n  lightboxImg.style.display = 'block';\n}\n\nupdateDescription(currentIndex);\nlightbox.classList.add('active');\ndisableScroll();\n}\n\nfunction closeLightbox() {\nlightbox.classList.remove('active');\nstopAllMedia();\nenableScroll();\n}\n\nfunction move(step) {\nstopAllMedia();\nconst next = (currentIndex + step + figures.length) % figures.length;\nopenLightbox(next);\n}\n\n/* events -------------------------------------------------------- */\nfigures.forEach((fig, idx) => {\nconst img = fig.querySelector('img');\n['click', 'keydown'].forEach(evt =>\n  img.addEventListener(evt, e => {\n    if (evt === 'click' || (e.key === 'Enter' || e.key === ' ')) {\n      e.preventDefault();\n      openLightbox(idx);\n    }\n  })\n);\n});\n\ncloseBtn.addEventListener('click', closeLightbox);\nprevBtn.addEventListener('click', () => move(-1));\nnextBtn.addEventListener('click', () => move(1));\n\nlightbox.addEventListener('click', e => {\nif (e.target === lightbox) closeLightbox();\n});\n\ndocument.addEventListener('keydown', e => {\nif (!lightbox.classList.contains('active')) return;\nif (e.key === 'ArrowLeft') move(-1);\nif (e.key === 'ArrowRight') move(1);\nif (e.key === 'Escape') closeLightbox();\n});",
+      "props": [
+        {
+          "name": "maxWidth",
+          "type": "text",
+          "value": ""
+        }
+      ]
     },
     {
       "id": "cmp-mx8zz775-2",
@@ -2223,6 +2233,9 @@
         "collection": "c-2weaha"
       },
       "uploads/people.svg": {
+        "collection": "c-9f3uq2"
+      },
+      "uploads/video-play-icon-white.png": {
         "collection": "c-9f3uq2"
       }
     }
@@ -3463,10 +3476,15 @@
                         "showCaption": "false",
                         "caption": "and bingo was his name",
                         "description": "and bingo was his name",
-                        "videoLink": "https://staging.natterings.ca/tucked/2026-09-11-quebec-vacation004.mp4"
+                        "videoLink": "/tucked/2026-09-11-quebec-vacation004.mp4",
+                        "alt": "and bingo was his name"
                       }
                     }
-                  ]
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
                 }
               ],
               "classes": [
@@ -3496,8 +3514,8 @@
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
     "src/components/GalleryItem.astro": "d4444edcb421e002*f1c2bc570c73b6fd",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
-    "src/components/GalleryItemSimple.astro": "908cad56a9ca5857+",
-    "src/components/GalleryList.astro": "2578669dc8ac1de2+",
+    "src/components/GalleryItemSimple.astro": "612c785448965281+",
+    "src/components/GalleryList.astro": "a131d47fc523130d+",
     "src/components/SchemeSwitch.astro": "ae991a800bee7fce+",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/news.js": "8afa465aede6f82b",
@@ -3508,7 +3526,7 @@
     "src/pages/index.astro": "029b420f6e5f643f",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2318142aa0ed9114",
-    "src/pages/news/quebec-2026.astro": "671bbccbe7581df6",
+    "src/pages/news/quebec-2026.astro": "67d5428a57159597",
     "src/styles/generated/framework.css": "3fef1f10e009ebed",
     "src/styles/generated/global.css": "56adec22f35f5674",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "c84fdaf2ecf1f79f"

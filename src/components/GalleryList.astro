@@ -1,8 +1,13 @@
 ---
+interface Props {
+  maxWidth?: string;
+}
+const { maxWidth = "" } = Astro.props;
+const props = { maxWidth };
 ---
-<ul class="gallery-grid gallery-grid__grid--four" builder-data-element="flex">
-  <slot />
-</ul>
+  <ul class="gallery-grid gallery-grid__grid--four" builder-data-element="flex">
+    <slot />
+  </ul>
 <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
   <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
   <button class="close" builder-data-element="button" aria-label="Close lightbox">×</button>
@@ -18,6 +23,75 @@
     <span class="sr-only" builder-data-element="span">Next</span>
   </button>
 </div>
+<style>
+  /* Gallery List */
+  .gallery-grid {
+    margin: 0 auto;
+    list-style: none;
+    & .gallery-item {
+      aspect-ratio: 1;
+      overflow: hidden;
+      margin: 0;
+    }
+    /* Accessibility enhancements */
+    & .gallery-item:focus-within {
+      outline: 3px solid #007bff;
+      outline-offset: 2px;
+    }
+    & figure {
+      display: block;
+      border-radius: calc(var(--radius) * 2);
+      margin-block-start: 1em;
+      margin-block-end: 0;
+      margin-inline-start: 40px;
+      margin-inline-end: 40px;
+      unicode-bidi: isolate;
+      will-change: transform;
+    }
+    & figure:hover {
+      transform: scale(0.98);
+      transition: transform 0.5s ease;
+    }
+    & img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+      cursor: pointer !important;
+      overflow: hidden;
+    }
+    /* play-icon overlay -------------------------------------------------- */
+    .gallery-item[data-videolink], .gallery-item[data-ytubelink] {
+      position: relative;
+      cursor: pointer;
+    }
+    .gallery-item[data-videolink]::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.35) url('/uploads/video-play-icon-white.png') center / 24px no-repeat;
+      z-index: 1;
+      pointer-events: none;
+      /* let clicks reach the <img> */
+    }
+    .gallery-item[data-ytubelink]::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.35) url('/uploads/video-play-icon-white.png') center / 24px no-repeat;
+      z-index: 1;
+      pointer-events: none;
+      /* let clicks reach the <img> */
+    }
+    .gallery-item[data-videolink='']::before, .gallery-item:not([data-videolink])::before {
+      display: none;
+    }
+    .gallery-item[data-ytubelink='']::after, .gallery-item:not([data-ytubelink])::after {
+      display: none;
+    }
+  }
+</style>
 <script>
 const figures       = document.querySelectorAll('.gallery-item');
 const lightbox      = document.querySelector('.lightbox');

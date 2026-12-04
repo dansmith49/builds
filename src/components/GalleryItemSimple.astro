@@ -6,15 +6,7 @@ interface Props {
   videoLink?: string;
   ytLink?: string;
 }
-
-const {
-  src = "",
-  alt = "",
-  description = "",
-  videoLink = "",
-  ytLink = "",
-} = Astro.props;
-
+const { src = "", alt = "", description = "", videoLink = "", ytLink = "" } = Astro.props;
 const props = { src, alt, description, videoLink, ytLink };
 ---
 <li class="gallery-item__wrapper" builder-data-element="div">
