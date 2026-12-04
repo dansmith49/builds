@@ -2,8 +2,7 @@
 import Base from '../../layouts/PlainBase.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import GalleryList from '../../components/GalleryList.astro';
-import { Image } from 'astro:assets';
-import _img_recents006_zukzvr from '../../../public/uploads/recents006.jpg';
+import GalleryItemSimple from '../../components/GalleryItemSimple.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mwzigfx8-1.css';
@@ -46,11 +45,9 @@ import '../../styles/generated/templates/tpl-mwzigfx8-1.css';
         <p class="news__description" builder-data-element="text">Fantastic early fall vacation in Quebec with a visit to Quebec City and some great hikes in Beaupré.</p>
         <p class="new__text-content" builder-data-element="text">Day 1: On our way to Beaupré we stopped in at the old section of Quebec City which we found very busy with the Grands Prix Cyclistes De Québec bike race.</p>
         <GalleryList>
-          <li class="gallery-item__wrapper" builder-data-element="div">
-            <figure class="gallery-item" builder-data-element="figure">
-              <Image src={_img_recents006_zukzvr} widths={[480, 768, 1200, 1600, 2000]} class="gallery-item__media" builder-data-element="image" alt="" sizes="100vw" />
-            </figure>
-          </li>
+          <GalleryItemSimple src="/uploads/recents007.jpg" />
+          <GalleryItemSimple src="/uploads/recents006.jpg" description="and bingo was his name" />
+          <GalleryItemSimple src="/uploads/recents008.jpg" description="and bingo was his name" videoLink="https://staging.natterings.ca/tucked/2026-09-11-quebec-vacation004.mp4" />
         </GalleryList>
       </div>
     </section>

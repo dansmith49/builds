@@ -1221,6 +1221,69 @@
         }
       ],
       "js": "const figures       = document.querySelectorAll('.gallery-item');\nconst lightbox      = document.querySelector('.lightbox');\nconst lightboxImg   = document.querySelector('.lightbox-content');\nconst lightboxVideo = document.querySelector('.lightbox-video');\nconst lightboxYt    = document.querySelector('.lightbox-youtube');\nconst closeBtn      = document.querySelector('.close');\nconst prevBtn       = document.querySelector('.prev');\nconst nextBtn       = document.querySelector('.next');\nconst descriptionEl = document.getElementById('lightbox-description');\n\nlet currentIndex = 0;\n\n/* helpers ------------------------------------------------------- */\nfunction disableScroll()  { document.body.style.overflow = 'hidden'; }\nfunction enableScroll()   { document.body.style.overflow = ''; }\n\nfunction updateDescription(index) {\nconst raw = figures[index].querySelector('img').dataset.description || '';\ndescriptionEl.innerHTML = raw.trim().replace(/\\\\n/g, '<br>');\ndescriptionEl.style.display = raw.trim() ? 'block' : 'none';\n}\n\nfunction stopAllMedia() {\nlightboxVideo.pause();\nlightboxVideo.src = '';\nlightboxYt.src = '';\n}\n\nfunction openLightbox(index) {\ncurrentIndex = index;\nconst figure   = figures[currentIndex];\nconst vSrc     = figure.dataset.videolink;\nconst ytSrc    = figure.dataset.ytubelink;\n\n// hide all three media containers\nlightboxImg.style.display   = 'none';\nlightboxVideo.style.display = 'none';\nlightboxYt.style.display    = 'none';\n\nif (vSrc) {                            // local video\n  lightboxVideo.src = vSrc;\n  lightboxVideo.autoplay = true;\n  lightboxVideo.load();\n  lightboxVideo.style.display = 'block';\n} else if (ytSrc) {                    // YouTube\n  lightboxYt.src = ytSrc + (ytSrc.includes('?') ? '&' : '?') + 'autoplay=1';\n  lightboxYt.style.display = 'block';\n} else {                               // plain image\n  lightboxImg.src = figure.querySelector('img').src;\n  lightboxImg.alt = figure.querySelector('img').alt;\n  lightboxImg.style.display = 'block';\n}\n\nupdateDescription(currentIndex);\nlightbox.classList.add('active');\ndisableScroll();\n}\n\nfunction closeLightbox() {\nlightbox.classList.remove('active');\nstopAllMedia();\nenableScroll();\n}\n\nfunction move(step) {\nstopAllMedia();\nconst next = (currentIndex + step + figures.length) % figures.length;\nopenLightbox(next);\n}\n\n/* events -------------------------------------------------------- */\nfigures.forEach((fig, idx) => {\nconst img = fig.querySelector('img');\n['click', 'keydown'].forEach(evt =>\n  img.addEventListener(evt, e => {\n    if (evt === 'click' || (e.key === 'Enter' || e.key === ' ')) {\n      e.preventDefault();\n      openLightbox(idx);\n    }\n  })\n);\n});\n\ncloseBtn.addEventListener('click', closeLightbox);\nprevBtn.addEventListener('click', () => move(-1));\nnextBtn.addEventListener('click', () => move(1));\n\nlightbox.addEventListener('click', e => {\nif (e.target === lightbox) closeLightbox();\n});\n\ndocument.addEventListener('keydown', e => {\nif (!lightbox.classList.contains('active')) return;\nif (e.key === 'ArrowLeft') move(-1);\nif (e.key === 'ArrowRight') move(1);\nif (e.key === 'Escape') closeLightbox();\n});"
+    },
+    {
+      "id": "cmp-mx8zz775-2",
+      "name": "Gallery Item Simple",
+      "root": [
+        {
+          "id": "li-mx8zz775-63",
+          "tag": "li",
+          "attrs": {
+            "builder-data-element": "div"
+          },
+          "children": [
+            {
+              "id": "r-code-44",
+              "tag": "astro-code",
+              "attrs": {
+                "builder-data-element": "code"
+              },
+              "children": [],
+              "html": "{props.src && (\n   <figure data-videolink={props.videoLink} data-ytubelink={props.ytLink} class=\"gallery-item\" builder-data-element=\"figure\">\n      <img\n        class=\"gallery-item__media\"\n        builder-data-element=\"image\"\n        src={props.src}\n        alt={props.alt}\n        sizes=\"(min-width: 60rem) 33vw, (min-width: 40rem) 50vw, 100vw\"\n        loading=\"lazy\"\n        decoding=\"async\"\n        data-description={props.description}\n      />\n   </figure>\n)}"
+            }
+          ],
+          "classes": [
+            "gallery-item__wrapper"
+          ],
+          "name": "Gallery List Item"
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-mx901tve-2",
+          "name": "Gallery Item Simple",
+          "rules": []
+        }
+      ],
+      "props": [
+        {
+          "name": "src",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "name": "alt",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "name": "videoLink",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "name": "ytLink",
+          "type": "text",
+          "value": ""
+        }
+      ]
     }
   ],
   "templates": [
@@ -3373,45 +3436,35 @@
                   "component": "cmp-mx8yncic-1",
                   "children": [
                     {
-                      "id": "div-mx8zg9h7-60",
-                      "tag": "li",
-                      "attrs": {
-                        "builder-data-element": "div"
-                      },
-                      "children": [
-                        {
-                          "id": "figure-mx8ypfvd-53",
-                          "tag": "figure",
-                          "attrs": {
-                            "builder-data-element": "figure"
-                          },
-                          "children": [
-                            {
-                              "id": "img-mx8ypfvc-52",
-                              "tag": "img",
-                              "attrs": {
-                                "builder-data-element": "image",
-                                "src": "/uploads/recents006.jpg",
-                                "alt": "",
-                                "data-image-widths": "auto",
-                                "sizes": "100vw"
-                              },
-                              "classes": [
-                                "gallery-item__media"
-                              ],
-                              "name": "Gallery Media"
-                            }
-                          ],
-                          "classes": [
-                            "gallery-item"
-                          ],
-                          "name": "Gallery Item"
-                        }
-                      ],
-                      "classes": [
-                        "gallery-item__wrapper"
-                      ],
-                      "name": "Gallery List Item"
+                      "id": "cmp-mx8zz775-62",
+                      "tag": "div",
+                      "component": "cmp-mx8zz775-2",
+                      "props": {
+                        "src": "/uploads/recents007.jpg"
+                      }
+                    },
+                    {
+                      "id": "div-mx8zzhse-66",
+                      "tag": "div",
+                      "component": "cmp-mx8zz775-2",
+                      "props": {
+                        "src": "/uploads/recents006.jpg",
+                        "showCaption": "false",
+                        "caption": "and bingo was his name",
+                        "description": "and bingo was his name"
+                      }
+                    },
+                    {
+                      "id": "div-mx90wz0n-68",
+                      "tag": "div",
+                      "component": "cmp-mx8zz775-2",
+                      "props": {
+                        "src": "/uploads/recents008.jpg",
+                        "showCaption": "false",
+                        "caption": "and bingo was his name",
+                        "description": "and bingo was his name",
+                        "videoLink": "https://staging.natterings.ca/tucked/2026-09-11-quebec-vacation004.mp4"
+                      }
                     }
                   ]
                 }
@@ -3443,6 +3496,7 @@
     "src/components/GalleryGridFour.astro": "c4554db837185835*b3aed1b5b711fb9f",
     "src/components/GalleryItem.astro": "d4444edcb421e002*f1c2bc570c73b6fd",
     "src/components/GalleryItemImage.astro": "cd0ae32bc5b32e1c",
+    "src/components/GalleryItemSimple.astro": "908cad56a9ca5857+",
     "src/components/GalleryList.astro": "2578669dc8ac1de2+",
     "src/components/SchemeSwitch.astro": "ae991a800bee7fce+",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
@@ -3454,7 +3508,7 @@
     "src/pages/index.astro": "029b420f6e5f643f",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "2318142aa0ed9114",
-    "src/pages/news/quebec-2026.astro": "9cea5f93156b88f0",
+    "src/pages/news/quebec-2026.astro": "671bbccbe7581df6",
     "src/styles/generated/framework.css": "3fef1f10e009ebed",
     "src/styles/generated/global.css": "56adec22f35f5674",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "c84fdaf2ecf1f79f"
