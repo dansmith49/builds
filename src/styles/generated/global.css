@@ -255,7 +255,8 @@ body {
   inline-size: var(--site-page-width);
   max-inline-size: var(--site-page-max-width);
   & ul {
-
+    margin-block: 0;
+    padding-inline-start: 0px;
   }
 }
 
