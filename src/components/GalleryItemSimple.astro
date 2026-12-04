@@ -5,9 +5,10 @@ interface Props {
   description?: string;
   videoLink?: string;
   ytLink?: string;
+  focal?: string;
 }
-const { src = "/images/gallery-placeholder.jpg", alt = "", description = "", videoLink = "", ytLink = "" } = Astro.props;
-const props = { src, alt, description, videoLink, ytLink };
+const { src = "/images/gallery-placeholder.jpg", alt = "", description = "", videoLink = "", ytLink = "", focal = "center" } = Astro.props;
+const props = { src, alt, description, videoLink, ytLink, focal };
 ---
 <li class="gallery-item__wrapper" builder-data-element="div">
   <figure
@@ -25,6 +26,30 @@ const props = { src, alt, description, videoLink, ytLink };
       loading="lazy"
       decoding="async"
       data-description={props.description}
+      data-focal={props.focal}
     />
   </figure>
 </li>
+<style>
+  /* Gallery Item Simple */
+  .gallery-item__media {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    overflow: hidden;
+    object-position: 50% 50%;
+    &[data-focal="top"] {
+      object-position: 50% 0%;
+    }
+    &[data-focal="bottom"] {
+      object-position: 50% 100%;
+    }
+    &[data-focal="left"] {
+      object-position: 0% 50%;
+    }
+    &[data-focal="right"] {
+      object-position: 100% 50%;
+    }
+  }
+</style>

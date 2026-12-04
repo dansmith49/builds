@@ -376,6 +376,7 @@ body {
 .site-page-upper__container--news {
   text-align: left;
   inline-size: 900px;
+  gap: 0;
 }
 
 .gallery-grid {
@@ -534,4 +535,24 @@ body {
 .gallery-item {
   position: relative;
   inline-size: 100%;
+}
+
+.new__text-content--desc {
+  padding-block-end: 15px;
+}
+
+.page-title--news {
+  padding-block-end: var(--container-spacing);
+}
+
+.categories__date-categories-wrapper--news {
+  padding-block-end: calc(var(--container-spacing) / 2);
+}
+
+.news__description {
+  padding-block-end: calc(var(--container-spacing) / 2);
+}
+
+.new__text-content {
+  padding-block-end: calc(var(--container-spacing) / 4);
 }
