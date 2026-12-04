@@ -553,3 +553,7 @@ body {
   padding-block-start: var(--container-spacing);
   padding-block-end: calc(var(--container-spacing) / 4);
 }
+
+.news__description--wo {
+  padding-block-end: calc(var(--container-spacing) / 4);
+}
