@@ -47,7 +47,13 @@ let beattheheatEntries: Record<string, any>[] = [...(await beatTheHeat())];
         <p class="news__description news__description--wo" builder-data-element="text">Odessa with Cora, fun day at the beach, Arrowhead Park.</p>
         <GalleryList maxWidth="700px">
           {beattheheatEntries.map((item) => (
-            <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+            <>
+              {((item.group) === 'group001') && (
+                <>
+                  <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+                </>
+              )}
+            </>
           ))}
         </GalleryList>
         <p class="news__text-content" builder-data-element="text">A couple of days later she was at Hutcheson Beach with Judy</p>
