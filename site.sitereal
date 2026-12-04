@@ -2206,6 +2206,10 @@
       {
         "id": "c-2weaha",
         "name": "news"
+      },
+      {
+        "id": "c-r2grxm",
+        "name": "news-2026"
       }
     ],
     "assets": {
@@ -2270,7 +2274,7 @@
         "collection": "c-2weaha"
       },
       "uploads/2026-09-11-quebec-vacation001.jpg": {
-        "collection": "c-2weaha"
+        "collection": "c-r2grxm"
       },
       "uploads/2024-04-30-pei-vacation001.jpg": {
         "collection": "c-2weaha"
