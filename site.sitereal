@@ -2835,6 +2835,48 @@
           "type": "list"
         }
       ]
+    },
+    {
+      "id": "srcqqdd4vs",
+      "name": "Beat the Heat",
+      "slug": "beat-the-heat",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/beat-the-heat.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "group",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "image"
+        },
+        {
+          "key": "image_alt",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "type": "text"
+        },
+        {
+          "key": "videoLink",
+          "type": "text"
+        },
+        {
+          "key": "ytLink",
+          "type": "text"
+        },
+        {
+          "key": "focal",
+          "type": "text"
+        }
+      ]
     }
   ],
   "media": {
@@ -4799,16 +4841,22 @@
                           "tag": "div",
                           "component": "cmp-mx8zz775-2",
                           "props": {
-                            "src": "/tucked/2026/2026-09-11-quebec-vacation002.jpg",
-                            "focal": "bottom"
+                            "src": "{item.permalink}",
+                            "focal": "{item.focal}bottom",
+                            "alt": "{item.image_alt}",
+                            "description": "{item.description}",
+                            "videoLink": "{item.videoLink}",
+                            "ytLink": "{item.ytLink}"
                           }
                         }
                       ],
                       "loop": {
-                        "source": "collection",
+                        "source": "api",
                         "collection": "",
                         "itemName": "item",
-                        "sortDir": "desc"
+                        "sortDir": "desc",
+                        "api": "srcqqdd4vs",
+                        "apiSlug": "beat-the-heat"
                       }
                     }
                   ],
@@ -5848,6 +5896,7 @@
     "src/components/GalleryList.astro": "facfbd3c5a90be3d+",
     "src/components/SchemeSwitch.astro": "ae991a800bee7fce+",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
+    "src/data/sources/beat-the-heat.js": "f16ad4622be0805b",
     "src/data/sources/news.js": "8afa465aede6f82b",
     "src/layouts/MainLayout.astro": "e1a998a91e0db3e7",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
@@ -5855,7 +5904,7 @@
     "src/pages/gallery.astro": "f7fa8ea72226ae25",
     "src/pages/index.astro": "029b420f6e5f643f",
     "src/pages/news.astro": "aa18de3333f4c589",
-    "src/pages/news/beat-the-heat.astro": "b45841b6b87d80c1",
+    "src/pages/news/beat-the-heat.astro": "2848b1fff5b4d2eb",
     "src/pages/news/quebec-2026.astro": "41fb6801e331a74e",
     "src/styles/generated/framework.css": "3fef1f10e009ebed",
     "src/styles/generated/global.css": "5c1b0b7bb15e551b",
