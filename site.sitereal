@@ -2854,6 +2854,10 @@
       {
         "id": "c-r2grxm",
         "name": "news-2026"
+      },
+      {
+        "id": "c-r9ruz3",
+        "name": "news-2024"
       }
     ],
     "assets": {
@@ -2912,13 +2916,13 @@
         "collection": "c-1tju5w"
       },
       "uploads/2024-05-09-walk-arrowhead-park001.jpg": {
-        "collection": "c-2weaha"
+        "collection": "c-r9ruz3"
       },
       "uploads/2024-06-15-odessa-at-arrowhead-park02.jpg": {
-        "collection": "c-2weaha"
+        "collection": "c-r9ruz3"
       },
       "uploads/2024-04-30-pei-vacation001.jpg": {
-        "collection": "c-2weaha"
+        "collection": "c-r9ruz3"
       },
       "uploads/2023-12-28-christmas-gather001.jpg": {
         "collection": "c-2weaha"
@@ -3426,6 +3430,210 @@
       },
       "tucked/2026/2026-09-11-quebec-vacation004.jpg": {
         "collection": "c-r2grxm"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park001.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park004.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park003.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park005.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park006.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park007.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park008.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park009.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park010.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park011.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-15-odessa-at-arrowhead-park01.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-09-walk-arrowhead-park002a.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-15-odessa-at-arrowhead-park02.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-15-odessa-at-arrowhead-park03a.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach001.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach002.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach003.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach004.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach007.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach008.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach006.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach005.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach009.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach010.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach011.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach013.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach012.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach014.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-06-17-hutcheson-beach015.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation001.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation002.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation004.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation005.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation003.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation007.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation006.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation008.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation009.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation011.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation010.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-04-30-pei-vacation012.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation013.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation014.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation015.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation016.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation017.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation019.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation018.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation020.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation021.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation022.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation023.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation025.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation024.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation026.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation027.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation028.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation029.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation030.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation031.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation032.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation033.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation034.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation035.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation036.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation038a.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation037a.jpg": {
+        "collection": "c-r9ruz3"
+      },
+      "tucked/2024/2024-05-01-pei-vacation039a.jpg": {
+        "collection": "c-r9ruz3"
       }
     }
   },
