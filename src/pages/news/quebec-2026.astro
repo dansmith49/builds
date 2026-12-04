@@ -6,6 +6,13 @@ import GalleryItemSimple from '../../components/GalleryItemSimple.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mwzigfx8-1.css';
+import { quebec2026 } from "../../data/sources/quebec2026.js";
+let quebec2026Entries: Record<string, any>[] = [...(await quebec2026())];
+let quebec20262Entries: Record<string, any>[] = [...(await quebec2026())];
+let quebec20263Entries: Record<string, any>[] = [...(await quebec2026())];
+let quebec20264Entries: Record<string, any>[] = [...(await quebec2026())];
+let quebec20265Entries: Record<string, any>[] = [...(await quebec2026())];
+let quebec20266Entries: Record<string, any>[] = [...(await quebec2026())];
 ---
 <Base title="Quebec 2026" siteName="theodore" canonical="https://staging.natterings.ca/news/quebec-2026" lang="en-CA">
   <Fragment slot="head">
@@ -45,93 +52,75 @@ import '../../styles/generated/templates/tpl-mwzigfx8-1.css';
         <p class="news__description" builder-data-element="text">Fantastic early fall vacation in Quebec with a visit to Quebec City and some great hikes in Beaupré.</p>
         <p class="news__text-content" builder-data-element="text">Day 1: On our way to Beaupré we stopped in at the old section of Quebec City which we found very busy with the Grands Prix Cyclistes De Québec bike race.</p>
         <GalleryList maxWidth="700px">
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation002.jpg" focal="bottom" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation003.jpg" description="and bingo was his name" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation004.jpg" alt="and bingo was his name" description="and bingo was his name" videoLink="/tucked/2026/2026-09-11-quebec-vacation004.mp4" focal="bottom" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation005.jpg" description="and bingo was his name" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation006.jpg" description="and bingo was his name" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation007.jpg" description="and bingo was his name" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation008.jpg" description="and bingo was his name" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation009.jpg" description="and bingo was his name" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation010.jpg" description="and bingo was his name" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation011.jpg" description="and bingo was his name" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation012.jpg" description="and bingo was his name" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation013.jpg" description="and bingo was his name" />
+          {quebec2026Entries.map((item) => (
+            <>
+              {((item.group) === 'group001') && (
+                <>
+                  <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+                </>
+              )}
+            </>
+          ))}
         </GalleryList>
         <p class="news__text-content" builder-data-element="text">Day 2: Another beautiful day! We hiked Canyon Sainte-Anne</p>
-        <GalleryList>
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation014.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation015.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation016.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation017.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation018.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation019.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation020.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation021.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation022.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation023.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation024.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation025.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation026.jpg" videoLink="/tucked/2026/2026-09-11-quebec-vacation026.mp4" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation027.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation028.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation029.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation030.jpg" videoLink="/tucked/2026/2026-09-11-quebec-vacation030.mp4" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation031.jpg" />
+        <GalleryList maxWidth="700px">
+          {quebec20262Entries.map((item) => (
+            <>
+              {((item.group) === 'group002') && (
+                <>
+                  <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+                </>
+              )}
+            </>
+          ))}
         </GalleryList>
         <p class="news__text-content" builder-data-element="text">Day 3: Réserve nationale de faune du Cap-Tourmente</p>
-        <GalleryList>
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation032.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation033.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation034.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation036.jpg" />
+        <GalleryList maxWidth="700px">
+          {quebec20263Entries.map((item) => (
+            <>
+              {((item.group) === 'group003') && (
+                <>
+                  <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+                </>
+              )}
+            </>
+          ))}
         </GalleryList>
         <p class="news__text-content" builder-data-element="text">Day 4: Scenic drive east towards the Fjord on hwy 138</p>
-        <GalleryList>
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation037.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation038.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation039.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation040.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation041.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation042.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation043.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation044.jpg" />
+        <GalleryList maxWidth="700px">
+          {quebec20264Entries.map((item) => (
+            <>
+              {((item.group) === 'group004') && (
+                <>
+                  <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+                </>
+              )}
+            </>
+          ))}
         </GalleryList>
         <p class="news__text-content" builder-data-element="text">Day 5: Parc De La Chute-Montmorency</p>
-        <GalleryList>
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation045.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation046.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation047.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation048.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation049.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation050.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation052.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation053.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation055.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation056.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation058.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation059.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation060.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation061.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation062.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation063.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation064.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation065.jpg" />
+        <GalleryList maxWidth="700px">
+          {quebec20265Entries.map((item) => (
+            <>
+              {((item.group) === 'group005') && (
+                <>
+                  <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+                </>
+              )}
+            </>
+          ))}
         </GalleryList>
         <p class="news__text-content" builder-data-element="text">Day 6: Back to Quebec City and a few pictures from the deck while on a river cruise</p>
-        <GalleryList>
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation068.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation069.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation070.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation071.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation073.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation074.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation075.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation076.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation077.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation078.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation079.jpg" />
-          <GalleryItemSimple src="/tucked/2026/2026-09-11-quebec-vacation080.jpg" />
+        <GalleryList maxWidth="700px">
+          {quebec20266Entries.map((item) => (
+            <>
+              {((item.group) === 'group006') && (
+                <>
+                  <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+                </>
+              )}
+            </>
+          ))}
         </GalleryList>
       </div>
     </section>

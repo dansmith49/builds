@@ -2877,6 +2877,14 @@
           "type": "text"
         }
       ]
+    },
+    {
+      "id": "srclmwrrpf",
+      "name": "Quebec2026",
+      "slug": "quebec2026",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/quebec2026.json"
     }
   ],
   "media": {
@@ -5211,119 +5219,51 @@
                   ]
                 },
                 {
-                  "id": "cmp-mx8yncid-27",
+                  "id": "div-mx9maavq-2346",
                   "tag": "div",
                   "component": "cmp-mx8yncic-1",
                   "children": [
                     {
-                      "id": "cmp-mx8zz775-62",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation002.jpg",
-                        "focal": "bottom"
-                      }
-                    },
-                    {
-                      "id": "div-mx8zzhse-66",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation003.jpg",
-                        "description": "and bingo was his name"
-                      }
-                    },
-                    {
-                      "id": "div-mx90wz0n-68",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation004.jpg",
-                        "description": "and bingo was his name",
-                        "videoLink": "/tucked/2026/2026-09-11-quebec-vacation004.mp4",
-                        "alt": "and bingo was his name",
-                        "focal": "bottom"
-                      }
-                    },
-                    {
-                      "id": "div-mx94w4zb-72",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation005.jpg",
-                        "description": "and bingo was his name"
-                      }
-                    },
-                    {
-                      "id": "div-mx99ls7u-91",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation006.jpg",
-                        "description": "and bingo was his name"
-                      }
-                    },
-                    {
-                      "id": "div-mx99ltzp-92",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation007.jpg",
-                        "description": "and bingo was his name"
-                      }
-                    },
-                    {
-                      "id": "div-mx99lvva-93",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation008.jpg",
-                        "description": "and bingo was his name"
-                      }
-                    },
-                    {
-                      "id": "div-mx99ly7k-94",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation009.jpg",
-                        "description": "and bingo was his name"
-                      }
-                    },
-                    {
-                      "id": "div-mx99m04z-95",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation010.jpg",
-                        "description": "and bingo was his name"
-                      }
-                    },
-                    {
-                      "id": "div-mx99m2ac-96",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation011.jpg",
-                        "description": "and bingo was his name"
-                      }
-                    },
-                    {
-                      "id": "div-mx99m45w-97",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation012.jpg",
-                        "description": "and bingo was his name"
-                      }
-                    },
-                    {
-                      "id": "div-mx99m68w-98",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation013.jpg",
-                        "description": "and bingo was his name"
+                      "id": "loop-mx9maavq-2347",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mx9maavq-2348",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mx9maavq-2349",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}bottom",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group001'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srclmwrrpf",
+                        "apiSlug": "quebec2026"
                       }
                     }
                   ],
@@ -5345,158 +5285,58 @@
                   ]
                 },
                 {
-                  "id": "cmp-mx99odi6-100",
+                  "id": "div-mx9mid0h-2378",
                   "tag": "div",
                   "component": "cmp-mx8yncic-1",
                   "children": [
                     {
-                      "id": "cmp-mx99oh3c-101",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation014.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9a8jp1-105",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation015.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9a8ly2-106",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation016.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9a8oeg-107",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation017.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9a8sq0-108",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation018.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9a8v4l-109",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation019.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9a8yuu-110",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation020.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9aarjj-111",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation021.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9aatkp-112",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation022.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9aavgq-113",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation023.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9aaypv-114",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation024.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9ab1gz-115",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation025.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9ab3p1-116",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation026.jpg",
-                        "videoLink": "/tucked/2026/2026-09-11-quebec-vacation026.mp4"
-                      }
-                    },
-                    {
-                      "id": "div-mx9ab6dd-117",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation027.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9aba0u-118",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation028.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9abcab-119",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation029.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9abet2-120",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation030.jpg",
-                        "videoLink": "/tucked/2026/2026-09-11-quebec-vacation030.mp4"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b38ot-121",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation031.jpg",
-                        "videoLink": ""
+                      "id": "loop-mx9mid0h-2379",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mx9mid0h-2380",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mx9mid0h-2381",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}bottom",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group002'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srclmwrrpf",
+                        "apiSlug": "quebec2026"
                       }
                     }
-                  ]
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
                 },
                 {
                   "id": "p-mx9b57gi-122",
@@ -5511,43 +5351,58 @@
                   ]
                 },
                 {
-                  "id": "cmp-mx9b5ox7-123",
+                  "id": "div-mx9mx00c-2386",
                   "tag": "div",
                   "component": "cmp-mx8yncic-1",
                   "children": [
                     {
-                      "id": "cmp-mx9b5rhr-124",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation032.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b6gx2-125",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation033.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b6ixp-126",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation034.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b6l7o-127",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation036.jpg"
+                      "id": "loop-mx9mx00c-2387",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mx9mx00c-2388",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mx9mx00c-2389",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}bottom",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group003'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srclmwrrpf",
+                        "apiSlug": "quebec2026"
                       }
                     }
-                  ]
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
                 },
                 {
                   "id": "p-mx9b8368-128",
@@ -5562,75 +5417,58 @@
                   ]
                 },
                 {
-                  "id": "div-mx9b88mj-129",
+                  "id": "div-mx9my673-2390",
                   "tag": "div",
                   "component": "cmp-mx8yncic-1",
                   "children": [
                     {
-                      "id": "div-mx9b88mj-131",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation037.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b88mj-132",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation038.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b88mj-133",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation039.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b93ao-134",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation040.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b9car-135",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation041.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b9en0-136",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation042.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b9gqh-137",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation043.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9b88mj-130",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation044.jpg"
+                      "id": "loop-mx9my673-2391",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mx9my673-2392",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mx9my673-2393",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}bottom",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group004'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srclmwrrpf",
+                        "apiSlug": "quebec2026"
                       }
                     }
-                  ]
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
                 },
                 {
                   "id": "p-mx9baf5d-139",
@@ -5645,155 +5483,58 @@
                   ]
                 },
                 {
-                  "id": "cmp-mx9bausc-140",
+                  "id": "div-mx9mypjk-2394",
                   "tag": "div",
                   "component": "cmp-mx8yncic-1",
                   "children": [
                     {
-                      "id": "div-mx9b9jjf-138",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation045.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9bqh9a-144",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation046.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9bqjht-145",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation047.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9bqwst-147",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation048.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9bqzmk-148",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation049.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9br02d-149",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation050.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9br0xa-151",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation052.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9br1ey-152",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation053.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9br4fh-154",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation055.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9br51l-155",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation056.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9br5xa-157",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation058.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9br6bi-158",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation059.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9br6t5-159",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation060.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9brah3-160",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation061.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9bras3-161",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation062.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9brb50-162",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation063.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9brbgn-163",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation064.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9br0ii-150",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation065.jpg"
+                      "id": "loop-mx9mypjk-2395",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mx9mypjk-2396",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mx9mypjk-2397",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}bottom",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group005'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srclmwrrpf",
+                        "apiSlug": "quebec2026"
                       }
                     }
-                  ]
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
                 },
                 {
                   "id": "p-mx9bcm90-141",
@@ -5808,107 +5549,58 @@
                   ]
                 },
                 {
-                  "id": "div-mx9bcz9z-142",
+                  "id": "div-mx9mzcjl-2398",
                   "tag": "div",
                   "component": "cmp-mx8yncic-1",
                   "children": [
                     {
-                      "id": "div-mx9bcz9z-143",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation068.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9ccrxy-165",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation069.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9ccucz-166",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation070.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9cddbt-168",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation071.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9cde6c-169",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation073.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9cdem1-170",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation074.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9cdeuk-171",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation075.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9cfm5u-174",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation076.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9cfnnu-175",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation077.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9cfogn-176",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation078.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9cfpa7-177",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation079.jpg"
-                      }
-                    },
-                    {
-                      "id": "div-mx9cfq4x-178",
-                      "tag": "div",
-                      "component": "cmp-mx8zz775-2",
-                      "props": {
-                        "src": "/tucked/2026/2026-09-11-quebec-vacation080.jpg"
+                      "id": "loop-mx9mzcjl-2399",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mx9mzcjl-2400",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mx9mzcjl-2401",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}bottom",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group006'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srclmwrrpf",
+                        "apiSlug": "quebec2026"
                       }
                     }
-                  ]
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
                 }
               ],
               "classes": [
@@ -5945,6 +5637,7 @@
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
     "src/data/sources/beat-the-heat.js": "f16ad4622be0805b",
     "src/data/sources/news.js": "8afa465aede6f82b",
+    "src/data/sources/quebec2026.js": "9fa0bcdca182d6fc",
     "src/layouts/MainLayout.astro": "e1a998a91e0db3e7",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "0044222013301102",
@@ -5952,7 +5645,7 @@
     "src/pages/index.astro": "029b420f6e5f643f",
     "src/pages/news.astro": "aa18de3333f4c589",
     "src/pages/news/beat-the-heat.astro": "39dd7ee677fb0a8b",
-    "src/pages/news/quebec-2026.astro": "41fb6801e331a74e",
+    "src/pages/news/quebec-2026.astro": "91f1cecfba153883",
     "src/styles/generated/framework.css": "3fef1f10e009ebed",
     "src/styles/generated/global.css": "5c1b0b7bb15e551b",
     "src/styles/generated/templates/tpl-mwzigfx8-1.css": "c84fdaf2ecf1f79f"
